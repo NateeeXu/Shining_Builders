@@ -1,79 +1,71 @@
 {
-  "generatedAt": "2026-11-28T05:44:23.140Z",
-  "sourceGeneratedAt": "2026-11-28T05:43:56.706Z",
+  "generatedAt": "2026-11-29T04:52:47.017Z",
+  "sourceGeneratedAt": "2026-11-29T04:52:22.468Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Thanksgiving posts dominated today's feed, with many builders sharing personal holiday messages. The most notable beyond that were Amjad Masad's note on Google's Gemini 4 on Replit and Thibault Sottiaux's brief Codex-related post, plus Aaron Levie on agent-centered services firms.",
+  "brief": "Today's posts centered on AI model evaluation and agents, with Thariq's call for evals and Ryo Lu's reflection on recursive self-improvement. Nikunj Kothari flagged startups reselling compute and counting it as revenue.",
   "themes": [
     {
-      "label": "Gemini 4 on Replit",
-      "summary": "Amjad Masad said Google's Gemini 4 is strong and pointed readers to try it on Replit.",
+      "label": "Model evals and scoring",
+      "summary": "Builders argued that models should be scored differently, with Thariq suggesting RPG-style stat sheets over leaderboards and calling for more evals.",
       "postIds": [
-        "tweet-2126018746884243652",
-        "tweet-2126201671026180469"
+        "tweet-2126386932989210714",
+        "tweet-2126386936579600522"
       ]
     },
     {
-      "label": "Agents in services firms",
-      "summary": "Aaron Levie argued agents let services firms deliver projects with a 10X multiplier and reach smaller clients.",
+      "label": "Agents and AI diffusion",
+      "summary": "Builders discussed agents as a source of economic gains and why many organizations stall before reaching full agent workflows.",
       "postIds": [
-        "tweet-2125983542475894821",
-        "tweet-2126106139582677088"
+        "tweet-2126389098227376238",
+        "tweet-2126477464947892367"
       ]
     }
   ],
   "builders": [
     {
       "name": "Latent Space",
-      "summary": "Published a podcast with Thariq Shihipar of OpenAI, recorded at the AIE Code Summit, on his thinking about building with agents and whether models should improve themselves headlessly."
+      "summary": "Posted a long-form podcast episode with Gabe Greenberg of G2i on the AI training data market, covering how to make tasks hard enough to be trainable without becoming evals."
     },
     {
-      "name": "Amjad Masad",
-      "summary": "Said Google really cooked with Gemini 4 and invited readers to try it on Replit."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Argued agents create a big opportunity to build or transform services firms in advertising, IT, consulting and finance, with domain expertise still essential."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Noted an early win over Cursor and t3code on day 0, and argued agentic payments is a divisive theme for 2028. Also shared tips on refounding in public."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Mostly personal and minor posts about Trump accounts, a SpaceX share for kids, and a GTA VI joke."
-    },
-    {
-      "name": "Sam Altman",
-      "summary": "Praised Ven as an early believer in using OpenAI models to tackle Millennium Prize problems, and posted personal Thanksgiving messages about family."
-    },
-    {
-      "name": "Zara Zhang",
-      "summary": "Shared 12 tips for moving from LinkedIn to X, based on growing to 80k followers on X in one year."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Posted a short quip about VCs getting thanks for thought leadership while no founder is thanked."
+      "name": "Thariq",
+      "summary": "Compared Claude and Codex image generation, noting Claude's creativity and Codex's alignment with intent. Also proposed scoring models like an RPG stat sheet and called for evals."
     },
     {
       "name": "Nikunj Kothari",
-      "summary": "Shared a fully local script that helps text people you spent time with, built with Claude by reading local iMessage and WhatsApp databases."
+      "summary": "Argued that some startups count reselling compute as revenue inside annualized run rate figures. Also posted a short follow-up about asking hot startups for revenue numbers."
     },
     {
-      "name": "Thibault Sottiaux",
-      "summary": "Posted a single short update: the banked reset is online."
+      "name": "Aaron Levie",
+      "summary": "Wrote that many people and organizations stop at early AI use cases and lack incentive to move to agents and agent swarms, citing architecture and system complexity as the main barrier."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Argued that agents will accelerate the economy, using a Thanksgiving example of agents handling errands at scale."
     },
     {
       "name": "Guillermo Rauch",
-      "summary": "Gave a Thanksgiving message on optimism and using agency to build the future."
+      "summary": "Mostly playful posts, including enjoying asking agents to describe a simulated universe and praising @floraai."
     },
     {
-      "name": "Aditya Agarwal",
-      "summary": "Posted a short reaction with no substantive content."
+      "name": "Ryo Lu",
+      "summary": "Posted a reflective piece on moving from driving creative tools to watching them finish work, and on the race toward recursive self-improvement."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Mostly personal and promotional posts, including newsletter subscription codes, a GTA 6 opinion, and Thanksgiving food."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Shared a talk on neolab reinventions. Otherwise only link-only or reply posts."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Wrote that exponential AI capability graphs work for measuring capabilities in a lab but are nonsense for predicting the future of human work."
     },
     {
       "name": "Nan Yu",
-      "summary": "Said voice chat, image uploads and instructions that return a site are all available in ChatGPT today."
+      "summary": "Mostly brief personal and casual posts, plus a short remark that they wish the larping would stop."
     }
   ]
 }
