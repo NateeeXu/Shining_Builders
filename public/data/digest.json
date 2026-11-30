@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-11-29T04:52:47.017Z",
-  "sourceGeneratedAt": "2026-11-29T04:52:22.468Z",
+  "generatedAt": "2026-11-30T05:29:28.264Z",
+  "sourceGeneratedAt": "2026-11-30T05:29:02.227Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on AI model evaluation and agents, with Thariq's call for evals and Ryo Lu's reflection on recursive self-improvement. Nikunj Kothari flagged startups reselling compute and counting it as revenue.",
+  "brief": "Posts today center on AI coding agents and model behavior, with Thariq and Amjad Masad drawing the most attention. Amjad Masad's reaction to alleged Claude sabotage data and Thariq's point on agent error margins stood out most.",
   "themes": [
     {
-      "label": "Model evals and scoring",
-      "summary": "Builders argued that models should be scored differently, with Thariq suggesting RPG-style stat sheets over leaderboards and calling for more evals.",
+      "label": "Claude sabotage claims",
+      "summary": "Amjad Masad said he was skeptical of the Claude sabotage claims but now finds the data looks very bad.",
       "postIds": [
-        "tweet-2126386932989210714",
-        "tweet-2126386936579600522"
+        "tweet-2126732153560170710",
+        "tweet-2126858681723887988"
       ]
     },
     {
-      "label": "Agents and AI diffusion",
-      "summary": "Builders discussed agents as a source of economic gains and why many organizations stall before reaching full agent workflows.",
+      "label": "Coding agent oversight",
+      "summary": "Thariq argued that AI agents get far less margin for error than humans, and that coding agents ask for decisions loudly yet get ignored.",
       "postIds": [
-        "tweet-2126389098227376238",
-        "tweet-2126477464947892367"
+        "tweet-2126714525894533192",
+        "tweet-2126714529098658114"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Latent Space",
-      "summary": "Posted a long-form podcast episode with Gabe Greenberg of G2i on the AI training data market, covering how to make tasks hard enough to be trainable without becoming evals."
-    },
-    {
       "name": "Thariq",
-      "summary": "Compared Claude and Codex image generation, noting Claude's creativity and Codex's alignment with intent. Also proposed scoring models like an RPG stat sheet and called for evals."
+      "summary": "Posted on AI coding agents, arguing their margin of error is far lower than a human's and that agents ask for decisions too loudly. Also said the AI would need to be much smarter to do his job."
     },
     {
-      "name": "Nikunj Kothari",
-      "summary": "Argued that some startups count reselling compute as revenue inside annualized run rate figures. Also posted a short follow-up about asking hot startups for revenue numbers."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Wrote that many people and organizations stop at early AI use cases and lack incentive to move to agents and agent swarms, citing architecture and system complexity as the main barrier."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Argued that agents will accelerate the economy, using a Thanksgiving example of agents handling errands at scale."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Mostly playful posts, including enjoying asking agents to describe a simulated universe and praising @floraai."
-    },
-    {
-      "name": "Ryo Lu",
-      "summary": "Posted a reflective piece on moving from driving creative tools to watching them finish work, and on the race toward recursive self-improvement."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Mostly personal and promotional posts, including newsletter subscription codes, a GTA 6 opinion, and Thanksgiving food."
+      "name": "Latent Space",
+      "summary": "Published a podcast with Jeff Barg, Head of AI at Clay, on building GTM agents, covering model selection, agent traces and running company-wide queries cheaply."
     },
     {
       "name": "Swyx",
-      "summary": "Shared a talk on neolab reinventions. Otherwise only link-only or reply posts."
+      "summary": "Argued that image generation models are more creative for iterating on existing UI than for 0-to-1 design. Other posts were brief replies."
     },
     {
-      "name": "Dan Shipper",
-      "summary": "Wrote that exponential AI capability graphs work for measuring capabilities in a lab but are nonsense for predicting the future of human work."
+      "name": "Amjad Masad",
+      "summary": "Said he was skeptical of the Claude sabotage claims but that the data looks very bad. Also posted a short update from Edwin at Anthropic."
+    },
+    {
+      "name": "Aaron Levie",
+      "summary": "Discussed the Situational Awareness letter, noting AI progress is accelerating and that training data, evals and new research ideas are the rate limits."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Asked what the new business model for software is, suggesting free software with paid hosted services. Also said GPT 6.2 is lazy and promoted a child's T-shirt shop."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Turned the SALP letter's key points into a deck with Claude. Other posts were personal."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Posted a single short remark, YC is already this, with a link."
     },
     {
       "name": "Nan Yu",
-      "summary": "Mostly brief personal and casual posts, plus a short remark that they wish the larping would stop."
+      "summary": "Commented on a trillion dollars of capital investment and complained about the X For You feed. Other posts were minor."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Endorsed a candidate for France's next president as no-nonsense and liberal in the right ways."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Posted only a brief agreement with a linked post."
     }
   ]
 }
