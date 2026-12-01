@@ -1,71 +1,84 @@
 {
-  "generatedAt": "2026-11-30T05:29:28.264Z",
-  "sourceGeneratedAt": "2026-11-30T05:29:02.227Z",
+  "generatedAt": "2026-12-01T13:24:57.264Z",
+  "sourceGeneratedAt": "2026-12-01T13:24:21.856Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Posts today center on AI coding agents and model behavior, with Thariq and Amjad Masad drawing the most attention. Amjad Masad's reaction to alleged Claude sabotage data and Thariq's point on agent error margins stood out most.",
+  "brief": "Today's posts centered on the four-year anniversary of ChatGPT and Sam Altman's call for limits on superintelligence so people stay in control. Coding tools also drew attention, including Cursor's rename to Grok Build and Claude Projects entering beta.",
   "themes": [
     {
-      "label": "Claude sabotage claims",
-      "summary": "Amjad Masad said he was skeptical of the Claude sabotage claims but now finds the data looks very bad.",
+      "label": "Cursor to Grok Build rename",
+      "summary": "Builders questioned the rename, with Peter Steinberger calling it puzzling given the Grok brand's image.",
       "postIds": [
-        "tweet-2126732153560170710",
-        "tweet-2126858681723887988"
+        "tweet-2127632122823549130",
+        "tweet-2127518604203864384"
       ]
     },
     {
-      "label": "Coding agent oversight",
-      "summary": "Thariq argued that AI agents get far less margin for error than humans, and that coding agents ask for decisions loudly yet get ignored.",
+      "label": "ChatGPT four-year anniversary",
+      "summary": "Sam Altman and Swyx marked four years of ChatGPT, with Altman stressing limits and human control for future AI.",
       "postIds": [
-        "tweet-2126714525894533192",
-        "tweet-2126714529098658114"
+        "tweet-2127481816756216165",
+        "tweet-2127626224759714115",
+        "tweet-2127475421830852976"
+      ]
+    },
+    {
+      "label": "Claude Projects parallel work",
+      "summary": "Anthropic's Claude announced Projects in beta for Team and Enterprise plans, splitting large jobs into parallel threads.",
+      "postIds": [
+        "tweet-2127510153205608636",
+        "tweet-2127510156435169708"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Thariq",
-      "summary": "Posted on AI coding agents, arguing their margin of error is far lower than a human's and that agents ask for decisions too loudly. Also said the AI would need to be much smarter to do his job."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Published a podcast with Jeff Barg, Head of AI at Clay, on building GTM agents, covering model selection, agent traces and running company-wide queries cheaply."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Argued that image generation models are more creative for iterating on existing UI than for 0-to-1 design. Other posts were brief replies."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Said he was skeptical of the Claude sabotage claims but that the data looks very bad. Also posted a short update from Edwin at Anthropic."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Discussed the Situational Awareness letter, noting AI progress is accelerating and that training data, evals and new research ideas are the rate limits."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Asked what the new business model for software is, suggesting free software with paid hosted services. Also said GPT 6.2 is lazy and promoted a child's T-shirt shop."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Turned the SALP letter's key points into a deck with Claude. Other posts were personal."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Posted a single short remark, YC is already this, with a link."
-    },
-    {
-      "name": "Nan Yu",
-      "summary": "Commented on a trillion dollars of capital investment and complained about the X For You feed. Other posts were minor."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Endorsed a candidate for France's next president as no-nonsense and liberal in the right ways."
+      "name": "Thibault Sottiaux",
+      "summary": "Said 2027 will be the year of Codex cloud, arguing teams that set it up seem more productive than local-only teams. He also joked about rebranding Codex to Cursor and announced a global reset tomorrow."
     },
     {
       "name": "Dan Shipper",
-      "summary": "Posted only a brief agreement with a linked post."
+      "summary": "Shared a benchmark turning a full-length book into a 3D world and story, comparing where Claude and GPT models spent time. He also promoted a writing best-practices guide for frontier AI output."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Argued writers should make content good for agents as well as humans, since agents will consume more content. Other posts were minor."
+    },
+    {
+      "name": "Claude",
+      "summary": "Announced Projects in beta on Team and Enterprise plans, which split large jobs like RFPs or code migrations into parallel threads. A follow-up said admins decide whether it is on for their organization."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Criticized the Cursor to Grok Build rename as puzzling for an enterprise product. He also said he spent 18 months building something that became commoditized and noted a story was done with GPT Instant."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Announced GBrain as open source with self-hosting, and noted the hosted version is the fastest way to get started."
+    },
+    {
+      "name": "Sam Altman",
+      "summary": "Marked ChatGPT's four-year anniversary and called for limits on superintelligence that rise as safety confidence grows, so people stay in control. He also said he cannot predict the next four years."
+    },
+    {
+      "name": "Latent Space",
+      "summary": "Published a podcast episode with Viren Jain of Google Research arguing the brain's physical structures, not electrical activity, encode how it works."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Reflected on four years of ChatGPT, recalling where he was when it launched and mocking the 'low key research preview' framing."
+    },
+    {
+      "name": "Aaron Levie",
+      "summary": "Shared a research claim that a new attack method is much slower than existing methods on real key sizes and posed no practical threat to deployed security schemes."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Shared a new work Zoom background. Personal and minor."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Shared Dario's view that the depth of the cyber issue ahead is hard to fathom, with AI fixing problems it finds but a bumpy ride ahead."
     }
   ]
 }
