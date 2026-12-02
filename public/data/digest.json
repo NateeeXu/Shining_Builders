@@ -1,84 +1,94 @@
 {
-  "generatedAt": "2026-12-01T13:24:57.264Z",
-  "sourceGeneratedAt": "2026-12-01T13:24:21.856Z",
+  "generatedAt": "2026-12-02T19:29:18.367Z",
+  "sourceGeneratedAt": "2026-12-02T19:28:35.836Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on the four-year anniversary of ChatGPT and Sam Altman's call for limits on superintelligence so people stay in control. Coding tools also drew attention, including Cursor's rename to Grok Build and Claude Projects entering beta.",
+  "brief": "Gemini Neon and the Gemini 4 discussion dominated today's posts, with Swyx and Garry Tan praising Neon as a performance engineer and a Latent Space podcast covering Gemini 4 posttraining. Peter Steinberger and Ryo Lu also drew attention with posts on software compatibility and software as a medium.",
   "themes": [
     {
-      "label": "Cursor to Grok Build rename",
-      "summary": "Builders questioned the rename, with Peter Steinberger calling it puzzling given the Grok brand's image.",
+      "label": "Gemini Neon and Gemini 4",
+      "summary": "Builders praised Gemini Neon as a performance engineer, and a podcast covered Gemini 4 posttraining at Google DeepMind.",
       "postIds": [
-        "tweet-2127632122823549130",
-        "tweet-2127518604203864384"
+        "tweet-2127851987467444559",
+        "tweet-2127914838685061517",
+        "podcast-01a23329-d529-7732-a524-03b750980c12",
+        "tweet-2127866793515688334"
       ]
     },
     {
-      "label": "ChatGPT four-year anniversary",
-      "summary": "Sam Altman and Swyx marked four years of ChatGPT, with Altman stressing limits and human control for future AI.",
+      "label": "Agents and aligned design intent",
+      "summary": "Thariq argued that agents need the philosophy and core ideas behind a product, not only specific instructions, to make design decisions.",
       "postIds": [
-        "tweet-2127481816756216165",
-        "tweet-2127626224759714115",
-        "tweet-2127475421830852976"
+        "tweet-2127804892097994848",
+        "tweet-2127804890743193701",
+        "tweet-2127804889002566007"
       ]
     },
     {
-      "label": "Claude Projects parallel work",
-      "summary": "Anthropic's Claude announced Projects in beta for Team and Enterprise plans, splitting large jobs into parallel threads.",
+      "label": "OpenAI browser and computer use",
+      "summary": "Builders said OpenAI models remain the best at browser and computer use, with Peter Yang using Codex to book travel.",
       "postIds": [
-        "tweet-2127510153205608636",
-        "tweet-2127510156435169708"
+        "tweet-2127991805526634948",
+        "tweet-2127875894249480476"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Thibault Sottiaux",
-      "summary": "Said 2027 will be the year of Codex cloud, arguing teams that set it up seem more productive than local-only teams. He also joked about rebranding Codex to Cursor and announced a global reset tomorrow."
-    },
-    {
-      "name": "Dan Shipper",
-      "summary": "Shared a benchmark turning a full-length book into a 3D world and story, comparing where Claude and GPT models spent time. He also promoted a writing best-practices guide for frontier AI output."
-    },
-    {
       "name": "Peter Yang",
-      "summary": "Argued writers should make content good for agents as well as humans, since agents will consume more content. Other posts were minor."
-    },
-    {
-      "name": "Claude",
-      "summary": "Announced Projects in beta on Team and Enterprise plans, which split large jobs like RFPs or code migrations into parallel threads. A follow-up said admins decide whether it is on for their organization."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Criticized the Cursor to Grok Build rename as puzzling for an enterprise product. He also said he spent 18 months building something that became commoditized and noted a story was done with GPT Instant."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Announced GBrain as open source with self-hosting, and noted the hosted version is the fastest way to get started."
-    },
-    {
-      "name": "Sam Altman",
-      "summary": "Marked ChatGPT's four-year anniversary and called for limits on superintelligence that rise as safety confidence grows, so people stay in control. He also said he cannot predict the next four years."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Published a podcast episode with Viren Jain of Google Research arguing the brain's physical structures, not electrical activity, encode how it works."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Reflected on four years of ChatGPT, recalling where he was when it launched and mocking the 'low key research preview' framing."
+      "summary": "Said OpenAI models are still the best at browser and computer use and that Codex helped book Japan travel. Also called the labs' standing in AI a rotating hot take and praised GTA 6 craftsmanship."
     },
     {
       "name": "Aaron Levie",
-      "summary": "Shared a research claim that a new attack method is much slower than existing methods on real key sizes and posed no practical threat to deployed security schemes."
+      "summary": "Announced Box Q3 earnings of $333 million in revenue, $1.7 billion in RPO, and guidance of $1.3 billion for the year. Said AI agents are now far better at reasoning and computer use."
     },
     {
-      "name": "Nikunj Kothari",
-      "summary": "Shared a new work Zoom background. Personal and minor."
+      "name": "Latent Space",
+      "summary": "Published a podcast with Melvin Johnson and Omar Sanseviero on how Gemini 4 put Google DeepMind back at the frontier, recorded at AIE Code."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Shared a post calling for joint regulation calls from Anthropic, OpenAI, and Google, and a post on software compatibility veto power. Also posted a light joke about Codex and handwritten code."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Plugged a podcast on GDM's Gemini 4 posttraining and praised Gemini Neon as the best performance engineer he has seen. Also posted a detailed list of eight recurring app performance patterns."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Argued that fair access to frontier models, app stores, ad networks, and search keeps Little Tech possible. Also called Gemini Neon A+++ and pointed to AsideAI."
+    },
+    {
+      "name": "Ryo Lu",
+      "summary": "Wrote that software as a medium outlives individual features, describing ideas as a kind of mind virus that persists after code is replaced."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Wrote that Agents.MD now holds product philosophy and core ideas so agents can make design decisions aligned with the goal. Also said building forces you to understand the tensions in an idea."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Said Amazon is the most China-coded US tech company and that its move into open-weight models makes sense. Also pointed to Replit for government-related research."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Urged teams to run a security scan on their code bases and make security the top priority. Otherwise posted brief items, including a correction to 3,000."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Announced that a reset has finished propagating and that another reset will happen tomorrow by end of day."
     },
     {
       "name": "Matt Turck",
-      "summary": "Shared Dario's view that the depth of the cyber issue ahead is hard to fathom, with AI fixing problems it finds but a bumpy ride ahead."
+      "summary": "Questioned why Quiet Capital is not leading an investment round and posted lighter remarks about private meetings and technical founders."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Criticized large X accounts that become paid promoters and noted Grok has helped find them via paid partnership tags. Otherwise shared a link-only post."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Asked for suggestions for cafes in SF that could host a popup event of about 30 people on a weekend. Nothing else of note posted."
     }
   ]
 }
