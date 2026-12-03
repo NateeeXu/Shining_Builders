@@ -1,94 +1,99 @@
 {
-  "generatedAt": "2026-12-02T19:29:18.367Z",
-  "sourceGeneratedAt": "2026-12-02T19:28:35.836Z",
+  "generatedAt": "2026-12-03T23:03:12.609Z",
+  "sourceGeneratedAt": "2026-12-03T23:02:37.463Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Gemini Neon and the Gemini 4 discussion dominated today's posts, with Swyx and Garry Tan praising Neon as a performance engineer and a Latent Space podcast covering Gemini 4 posttraining. Peter Steinberger and Ryo Lu also drew attention with posts on software compatibility and software as a medium.",
+  "brief": "Today's posts centered on model access and deployment, with Claude on AWS AI Factories and new Claude models in AWS Regions leading the feed. Thariq and Amjad Masad discussed tying internal model access and RSI to public deployment, a notable point beyond product news.",
   "themes": [
     {
-      "label": "Gemini Neon and Gemini 4",
-      "summary": "Builders praised Gemini Neon as a performance engineer, and a podcast covered Gemini 4 posttraining at Google DeepMind.",
+      "label": "Claude on AWS",
+      "summary": "Builders noted Claude now runs on premises through AWS AI Factories and launches in AWS Regions, with prompts and outputs staying in customer data centers.",
       "postIds": [
-        "tweet-2127851987467444559",
-        "tweet-2127914838685061517",
-        "podcast-01a23329-d529-7732-a524-03b750980c12",
-        "tweet-2127866793515688334"
+        "tweet-2128280613883162826",
+        "tweet-2128280617129275698"
       ]
     },
     {
-      "label": "Agents and aligned design intent",
-      "summary": "Thariq argued that agents need the philosophy and core ideas behind a product, not only specific instructions, to make design decisions.",
+      "label": "Dots in ChatGPT",
+      "summary": "Sam Altman and Thibault Sottiaux announced dots arriving for Plus users and the EU, alongside a ChatGPT app redesign.",
       "postIds": [
-        "tweet-2127804892097994848",
-        "tweet-2127804890743193701",
-        "tweet-2127804889002566007"
+        "tweet-2128248766792618217",
+        "tweet-2128180097371021400"
       ]
     },
     {
-      "label": "OpenAI browser and computer use",
-      "summary": "Builders said OpenAI models remain the best at browser and computer use, with Peter Yang using Codex to book travel.",
+      "label": "Gemini free tasks expansion",
+      "summary": "Josh Woodward said Gemini task handoff is now free in 184 more countries, with Europe planned next.",
       "postIds": [
-        "tweet-2127991805526634948",
-        "tweet-2127875894249480476"
+        "tweet-2128229982975689048",
+        "tweet-2128229984515006638"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Peter Yang",
-      "summary": "Said OpenAI models are still the best at browser and computer use and that Codex helped book Japan travel. Also called the labs' standing in AI a rotating hot take and praised GTA 6 craftsmanship."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Announced Box Q3 earnings of $333 million in revenue, $1.7 billion in RPO, and guidance of $1.3 billion for the year. Said AI agents are now far better at reasoning and computer use."
-    },
-    {
       "name": "Latent Space",
-      "summary": "Published a podcast with Melvin Johnson and Omar Sanseviero on how Gemini 4 put Google DeepMind back at the frontier, recorded at AIE Code."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Shared a post calling for joint regulation calls from Anthropic, OpenAI, and Google, and a post on software compatibility veto power. Also posted a light joke about Codex and handwritten code."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Plugged a podcast on GDM's Gemini 4 posttraining and praised Gemini Neon as the best performance engineer he has seen. Also posted a detailed list of eight recurring app performance patterns."
+      "summary": "Posted a podcast episode with Sri Kosuri of Octant on why LLMs may master the scientific method before biology, arguing drug discovery fails because of bad models."
     },
     {
       "name": "Garry Tan",
-      "summary": "Argued that fair access to frontier models, app stores, ad networks, and search keeps Little Tech possible. Also called Gemini Neon A+++ and pointed to AsideAI."
+      "summary": "Discussed frontier models unavailable to the public and gstack contributors. His most-liked post urged Asian Americans in NYC to organize."
     },
     {
-      "name": "Ryo Lu",
-      "summary": "Wrote that software as a medium outlives individual features, describing ideas as a kind of mind virus that persists after code is replaced."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Wrote that Agents.MD now holds product philosophy and core ideas so agents can make design decisions aligned with the goal. Also said building forces you to understand the tensions in an idea."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Said Amazon is the most China-coded US tech company and that its move into open-weight models makes sense. Also pointed to Replit for government-related research."
+      "name": "Claude",
+      "summary": "Announced Claude on premises through AWS AI Factories and new models launching in AWS Regions. Also shared a post on Claude use at the Garvan Institute in Sydney."
     },
     {
       "name": "Guillermo Rauch",
-      "summary": "Urged teams to run a security scan on their code bases and make security the top priority. Otherwise posted brief items, including a correction to 3,000."
+      "summary": "Shipped AI Gateway MCP tools in Vercel MCP, letting coding agents generate images, and experimental native Go routes plus a faster compiler in Next.js."
     },
     {
-      "name": "Thibault Sottiaux",
-      "summary": "Announced that a reset has finished propagating and that another reset will happen tomorrow by end of day."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Questioned why Quiet Capital is not leading an investment round and posted lighter remarks about private meetings and technical founders."
+      "name": "Dan Shipper",
+      "summary": "Shared a conversation with Andrew Ambrosino on the Codex app having too many features, since newer models can make features obsolete."
     },
     {
       "name": "Nikunj Kothari",
-      "summary": "Criticized large X accounts that become paid promoters and noted Grok has helped find them via paid partnership tags. Otherwise shared a link-only post."
+      "summary": "Urged founders to read model traces, especially raw reasoning from open source models, and shared posts from an infra talk and a light e/acc joke."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Said internal models more powerful than public ones go against fairness and abundance, while supporting tying RSI pacing to public deployment."
+    },
+    {
+      "name": "Josh Woodward",
+      "summary": "Announced Gemini tasks free in 184 more countries in 15 days, with Europe coming next, and encouraged users to hand off tasks to Gemini."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Mostly personal and minor posts, including a math joke and a short reply offering an interview."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Only a short personal post, nature is healing."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Argued the best AI safety proposals harness industry competition, calling tying RSI to public deployment an elegant example."
+    },
+    {
+      "name": "Sam Altman",
+      "summary": "Announced dots coming to Plus today and to the EU, plus a redesign of the ChatGPT app."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Announced dots for EU users and Plus users, included in the plan, and invited people to try them on hard tasks."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Posted light, joking commentary, including a remark about the future CEO of Microsoft and a Torment Nexus joke."
     },
     {
       "name": "Zara Zhang",
-      "summary": "Asked for suggestions for cafes in SF that could host a popup event of about 30 people on a weekend. Nothing else of note posted."
+      "summary": "Shared a personal design-era taste quiz, a minor post."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Welcomed HMadan_24 to spc as a partner, a brief announcement."
     }
   ]
 }
