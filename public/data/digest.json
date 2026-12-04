@@ -1,99 +1,98 @@
 {
-  "generatedAt": "2026-12-03T23:03:12.609Z",
-  "sourceGeneratedAt": "2026-12-03T23:02:37.463Z",
+  "generatedAt": "2026-12-04T12:18:26.400Z",
+  "sourceGeneratedAt": "2026-12-04T12:17:56.260Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on model access and deployment, with Claude on AWS AI Factories and new Claude models in AWS Regions leading the feed. Thariq and Amjad Masad discussed tying internal model access and RSI to public deployment, a notable point beyond product news.",
+  "brief": "Post-quantum security dominated today's posts, with Vercel, Replit, Box and Aaron Levie all pointing to P-384 certificates and post-quantum encryption. Anthropic's Claude added Apple Watch support and Personal Finance beta, and Google Labs launched the Pillowfort game creation canvas.",
   "themes": [
     {
-      "label": "Claude on AWS",
-      "summary": "Builders noted Claude now runs on premises through AWS AI Factories and launches in AWS Regions, with prompts and outputs staying in customer data centers.",
+      "label": "Post-quantum security rollout",
+      "summary": "Builders are moving to post-quantum security, with Vercel testing P-384 certificates, Replit encrypting hosted apps by default, and Box accelerating its move.",
       "postIds": [
-        "tweet-2128280613883162826",
-        "tweet-2128280617129275698"
+        "tweet-2128710373033619560",
+        "tweet-2128619417483592118",
+        "tweet-2128588951602811012",
+        "tweet-2128393047834816869",
+        "tweet-2128654817367363949"
       ]
     },
     {
-      "label": "Dots in ChatGPT",
-      "summary": "Sam Altman and Thibault Sottiaux announced dots arriving for Plus users and the EU, alongside a ChatGPT app redesign.",
+      "label": "Grok Bot 1.0 deep dive",
+      "summary": "Swyx and Latent Space shared a deep dive on Grok Bot 1.0, where a bot takes a Slack request to a coworker's bot and returns with a PR.",
       "postIds": [
-        "tweet-2128248766792618217",
-        "tweet-2128180097371021400"
+        "tweet-2128724609763877013",
+        "podcast-01a23f3d-c179-714f-b133-e0927c964c0d"
       ]
     },
     {
-      "label": "Gemini free tasks expansion",
-      "summary": "Josh Woodward said Gemini task handoff is now free in 184 more countries, with Europe planned next.",
+      "label": "Claude consumer features",
+      "summary": "Anthropic's Claude rolled out Apple Watch voice conversations and Personal Finance in beta, drawing large engagement.",
       "postIds": [
-        "tweet-2128229982975689048",
-        "tweet-2128229984515006638"
+        "tweet-2128507514912407674",
+        "tweet-2128554320027066723"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Latent Space",
-      "summary": "Posted a podcast episode with Sri Kosuri of Octant on why LLMs may master the scientific method before biology, arguing drug discovery fails because of bad models."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Discussed frontier models unavailable to the public and gstack contributors. His most-liked post urged Asian Americans in NYC to organize."
-    },
-    {
-      "name": "Claude",
-      "summary": "Announced Claude on premises through AWS AI Factories and new models launching in AWS Regions. Also shared a post on Claude use at the Garvan Institute in Sydney."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Shipped AI Gateway MCP tools in Vercel MCP, letting coding agents generate images, and experimental native Go routes plus a faster compiler in Next.js."
-    },
-    {
-      "name": "Dan Shipper",
-      "summary": "Shared a conversation with Andrew Ambrosino on the Codex app having too many features, since newer models can make features obsolete."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Urged founders to read model traces, especially raw reasoning from open source models, and shared posts from an infra talk and a light e/acc joke."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Said internal models more powerful than public ones go against fairness and abundance, while supporting tying RSI pacing to public deployment."
-    },
-    {
-      "name": "Josh Woodward",
-      "summary": "Announced Gemini tasks free in 184 more countries in 15 days, with Europe coming next, and encouraged users to hand off tasks to Gemini."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Mostly personal and minor posts, including a math joke and a short reply offering an interview."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Only a short personal post, nature is healing."
+      "name": "Swyx",
+      "summary": "Shared a deep dive on Grok Bot 1.0 from AI Engineer CODE, and posted a hiring call for reporters, producers and researchers at Latent Space."
     },
     {
       "name": "Amjad Masad",
-      "summary": "Argued the best AI safety proposals harness industry competition, calling tying RSI to public deployment an elegant example."
+      "summary": "Announced that Replit-hosted apps now come with post-quantum encryption by default, and said Replit users are running Agent on week-long projects."
     },
     {
-      "name": "Sam Altman",
-      "summary": "Announced dots coming to Plus today and to the EU, plus a redesign of the ChatGPT app."
+      "name": "Latent Space",
+      "summary": "Published a podcast episode on Grok Bot 1.0, covering the Cursor and Grok Bot story as part of its AIE code coverage."
     },
     {
-      "name": "Thibault Sottiaux",
-      "summary": "Announced dots for EU users and Plus users, included in the plan, and invited people to try them on hard tasks."
+      "name": "Guillermo Rauch",
+      "summary": "Announced testing of P-384 certificates on Vercel CDN and wrote a field guide on post-quantum impact across the web, data, auth and cryptocurrencies."
     },
     {
-      "name": "Swyx",
-      "summary": "Posted light, joking commentary, including a remark about the future CEO of Microsoft and a Torment Nexus joke."
+      "name": "Matt Turck",
+      "summary": "Posted a conversation with Nathan Lambert on Google's comeback, US vs. China and open research, plus a short note on Pangram and an investment."
     },
     {
-      "name": "Zara Zhang",
-      "summary": "Shared a personal design-era taste quiz, a minor post."
+      "name": "Peter Yang",
+      "summary": "Wrote an essay on how AI is disrupting media, arguing creators must now write for both people and AI agents, and noted that paywalls have a churn problem."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Posted about founders confusing ARR with contracted and live revenue, and noted that 4% of businesses using Ramp use Railway."
+    },
+    {
+      "name": "Claude",
+      "summary": "Announced Claude on Apple Watch for all plans and Personal Finance in beta for Pro, Max and Ultra users in the US."
     },
     {
       "name": "Aditya Agarwal",
-      "summary": "Welcomed HMadan_24 to spc as a partner, a brief announcement."
+      "summary": "Congratulated Baseten on its start at SPC in 2019 and said inference will be the biggest market ever created."
+    },
+    {
+      "name": "Aaron Levie",
+      "summary": "Urged enterprises to move to post-quantum security and said Box is accelerating its own move."
+    },
+    {
+      "name": "Nan Yu",
+      "summary": "Posted short, personal replies with no substantive content."
+    },
+    {
+      "name": "Google Labs",
+      "summary": "Launched Pillowfort, an experimental game creation canvas, and invited players to build holiday-themed games and reset user credits."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted a short reply raising a figure to $1M and a personal note confirming a reset is done."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Posted a brief joke and a note on YC Demo Day stories about seed rounds."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Posted a short personal invitation to join an event."
     }
   ]
 }
