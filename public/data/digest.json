@@ -1,98 +1,99 @@
 {
-  "generatedAt": "2026-12-04T12:18:26.400Z",
-  "sourceGeneratedAt": "2026-12-04T12:17:56.260Z",
+  "generatedAt": "2026-12-05T05:29:36.121Z",
+  "sourceGeneratedAt": "2026-12-05T05:29:10.483Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Post-quantum security dominated today's posts, with Vercel, Replit, Box and Aaron Levie all pointing to P-384 certificates and post-quantum encryption. Anthropic's Claude added Apple Watch support and Personal Finance beta, and Google Labs launched the Pillowfort game creation canvas.",
+  "brief": "Post-quantum security dominated today's posts, with Vercel, Replit, Box and Aaron Levie all moving to P-384 or post-quantum encryption. Also notable: Grok Bot 1.0, where Cursor's Lauren and Latent Space describe a team bot that handles coding tasks and meetings.",
   "themes": [
     {
       "label": "Post-quantum security rollout",
-      "summary": "Builders are moving to post-quantum security, with Vercel testing P-384 certificates, Replit encrypting hosted apps by default, and Box accelerating its move.",
+      "summary": "Builders are moving to post-quantum encryption, with Vercel testing P-384 certificates and Replit making post-quantum encryption default for hosted apps.",
       "postIds": [
-        "tweet-2128710373033619560",
         "tweet-2128619417483592118",
-        "tweet-2128588951602811012",
+        "tweet-2128710373033619560",
         "tweet-2128393047834816869",
+        "tweet-2128588951602811012",
         "tweet-2128654817367363949"
       ]
     },
     {
-      "label": "Grok Bot 1.0 deep dive",
-      "summary": "Swyx and Latent Space shared a deep dive on Grok Bot 1.0, where a bot takes a Slack request to a coworker's bot and returns with a PR.",
+      "label": "Grok Bot 1.0",
+      "summary": "Swyx and Latent Space posted a deep dive on Grok Bot 1.0, where a team's bots coordinate in Slack and one bot turns feedback into pull requests.",
       "postIds": [
         "tweet-2128724609763877013",
         "podcast-01a23f3d-c179-714f-b133-e0927c964c0d"
       ]
     },
     {
-      "label": "Claude consumer features",
-      "summary": "Anthropic's Claude rolled out Apple Watch voice conversations and Personal Finance in beta, drawing large engagement.",
+      "label": "Google Pillowfort game canvas",
+      "summary": "Google Labs launched Pillowfort, an experimental game creation canvas, and invited players to build and share games.",
       "postIds": [
-        "tweet-2128507514912407674",
-        "tweet-2128554320027066723"
+        "tweet-2128554301614420249",
+        "tweet-2128600927053758801",
+        "tweet-2128643929201586491"
       ]
     }
   ],
   "builders": [
     {
       "name": "Swyx",
-      "summary": "Shared a deep dive on Grok Bot 1.0 from AI Engineer CODE, and posted a hiring call for reporters, producers and researchers at Latent Space."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Announced that Replit-hosted apps now come with post-quantum encryption by default, and said Replit users are running Agent on week-long projects."
+      "summary": "Shared a deep dive on Grok Bot 1.0 from AI Engineer CODE, and posted a hiring call for reporters, producers and researchers for Latent Space."
     },
     {
       "name": "Latent Space",
-      "summary": "Published a podcast episode on Grok Bot 1.0, covering the Cursor and Grok Bot story as part of its AIE code coverage."
+      "summary": "Published a podcast episode on Grok Bot 1.0, covering how the team uses bots to attend meetings and write pull requests."
     },
     {
       "name": "Guillermo Rauch",
-      "summary": "Announced testing of P-384 certificates on Vercel CDN and wrote a field guide on post-quantum impact across the web, data, auth and cryptocurrencies."
+      "summary": "Announced Vercel's P-384 certificate rollout, scoring 96/100 on post-quantum readiness, and wrote a field guide on post-quantum risks for the web, data, auth and cryptocurrencies."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Said Replit users are running Agent on week-long projects and that Replit-hosted apps now default to post-quantum encryption."
     },
     {
       "name": "Matt Turck",
-      "summary": "Posted a conversation with Nathan Lambert on Google's comeback, US vs. China and open research, plus a short note on Pangram and an investment."
+      "summary": "Released a podcast conversation with Nathan Lambert on Google's comeback, US versus China and open post-training research, plus a brief note on Pangram and an investment."
     },
     {
       "name": "Peter Yang",
-      "summary": "Wrote an essay on how AI is disrupting media, arguing creators must now write for both people and AI agents, and noted that paywalls have a churn problem."
+      "summary": "Wrote an essay on how AI is disrupting media, arguing creators must serve both human readers and AI agents and that paywalls have a churn problem."
     },
     {
       "name": "Nikunj Kothari",
-      "summary": "Posted about founders confusing ARR with contracted and live revenue, and noted that 4% of businesses using Ramp use Railway."
+      "summary": "Shared a post on founders overstating ARR and runway, and noted that 4% of businesses using Ramp also use Railway."
     },
     {
       "name": "Claude",
-      "summary": "Announced Claude on Apple Watch for all plans and Personal Finance in beta for Pro, Max and Ultra users in the US."
+      "summary": "Announced Claude on Apple Watch for voice conversations on all plans, and Personal Finance in beta for US Pro, Max and Ultra users."
     },
     {
       "name": "Aditya Agarwal",
-      "summary": "Congratulated Baseten on its start at SPC in 2019 and said inference will be the biggest market ever created."
+      "summary": "Congratulated Baseten on its start at SPC in 2019, calling inference the biggest market ever created."
     },
     {
       "name": "Aaron Levie",
       "summary": "Urged enterprises to move to post-quantum security and said Box is accelerating its own move."
     },
     {
-      "name": "Nan Yu",
-      "summary": "Posted short, personal replies with no substantive content."
+      "name": "Google Labs",
+      "summary": "Launched Pillowfort, an experimental game creation canvas for 18+ users, then invited game challenges and reset credits."
     },
     {
-      "name": "Google Labs",
-      "summary": "Launched Pillowfort, an experimental game creation canvas, and invited players to build holiday-themed games and reset user credits."
+      "name": "Nan Yu",
+      "summary": "Posted short personal remarks about Claude and a 3-timer, with no substantive content."
     },
     {
       "name": "Thibault Sottiaux",
-      "summary": "Posted a short reply raising a figure to $1M and a personal note confirming a reset is done."
+      "summary": "Posted brief personal updates, including a reset confirmation and a reply about making it $1M."
     },
     {
       "name": "Garry Tan",
-      "summary": "Posted a brief joke and a note on YC Demo Day stories about seed rounds."
+      "summary": "Posted about YC Demo Day stories and the seed round pitch, plus a short reply about Jackie Fielder."
     },
     {
       "name": "Dan Shipper",
-      "summary": "Posted a short personal invitation to join an event."
+      "summary": "Posted a short personal invitation to hang out, with no substantive content."
     }
   ]
 }
