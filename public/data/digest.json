@@ -1,99 +1,92 @@
 {
-  "generatedAt": "2026-12-05T05:29:36.121Z",
-  "sourceGeneratedAt": "2026-12-05T05:29:10.483Z",
+  "generatedAt": "2026-12-06T05:06:46.428Z",
+  "sourceGeneratedAt": "2026-12-06T05:06:19.480Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Post-quantum security dominated today's posts, with Vercel, Replit, Box and Aaron Levie all moving to P-384 or post-quantum encryption. Also notable: Grok Bot 1.0, where Cursor's Lauren and Latent Space describe a team bot that handles coding tasks and meetings.",
+  "brief": "Today's posts centered on AI agents changing how companies and work get done, plus the Latent Space and Ode podcast on an AI services business. Google Labs' Project Genie also drew attention, with access now open to AI Ultra subscribers.",
   "themes": [
     {
-      "label": "Post-quantum security rollout",
-      "summary": "Builders are moving to post-quantum encryption, with Vercel testing P-384 certificates and Replit making post-quantum encryption default for hosted apps.",
+      "label": "Project Genie rollout",
+      "summary": "Google Labs said Project Genie is available to Google AI Ultra subscribers, with a waitlist for AI Pro members and creative work with filmmakers shown behind the scenes.",
       "postIds": [
-        "tweet-2128619417483592118",
-        "tweet-2128710373033619560",
-        "tweet-2128393047834816869",
-        "tweet-2128588951602811012",
-        "tweet-2128654817367363949"
+        "tweet-2128938416318677249",
+        "tweet-2128937977393095009"
       ]
     },
     {
-      "label": "Grok Bot 1.0",
-      "summary": "Swyx and Latent Space posted a deep dive on Grok Bot 1.0, where a team's bots coordinate in Slack and one bot turns feedback into pull requests.",
+      "label": "Ode and Anthropic services bet",
+      "summary": "Swyx and Latent Space covered Ode's founding story and its $1.5B raise as a services business of about 100 people, with forward deployed engineering as the topic.",
       "postIds": [
-        "tweet-2128724609763877013",
-        "podcast-01a23f3d-c179-714f-b133-e0927c964c0d"
+        "tweet-2128964891298144590",
+        "podcast-01a2427a-14b8-79a0-a673-7dbadc6cdc64"
       ]
     },
     {
-      "label": "Google Pillowfort game canvas",
-      "summary": "Google Labs launched Pillowfort, an experimental game creation canvas, and invited players to build and share games.",
+      "label": "Agents running companies",
+      "summary": "Builders described agents as the central driver of work, with Aaron Levie arguing small teams can act like much larger companies and Garry Tan citing a fleet of agents.",
       "postIds": [
-        "tweet-2128554301614420249",
-        "tweet-2128600927053758801",
-        "tweet-2128643929201586491"
+        "tweet-2129092696388354389",
+        "tweet-2128996104624832709",
+        "tweet-2128920435064816074"
       ]
     }
   ],
   "builders": [
     {
+      "name": "Dan Shipper",
+      "summary": "Published a podcast with Jason Fried of Basecamp on how cheap AI-written code affects SaaS and how HEY is being rebuilt. Also recommended DSPy for writing prompts from examples and scores."
+    },
+    {
       "name": "Swyx",
-      "summary": "Shared a deep dive on Grok Bot 1.0 from AI Engineer CODE, and posted a hiring call for reporters, producers and researchers for Latent Space."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Published a podcast episode on Grok Bot 1.0, covering how the team uses bots to attend meetings and write pull requests."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Announced Vercel's P-384 certificate rollout, scoring 96/100 on post-quantum readiness, and wrote a field guide on post-quantum risks for the web, data, auth and cryptocurrencies."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Said Replit users are running Agent on week-long projects and that Replit-hosted apps now default to post-quantum encryption."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Released a podcast conversation with Nathan Lambert on Google's comeback, US versus China and open post-training research, plus a brief note on Pangram and an investment."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Wrote an essay on how AI is disrupting media, arguing creators must serve both human readers and AI agents and that paywalls have a churn problem."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Shared a post on founders overstating ARR and runway, and noted that 4% of businesses using Ramp also use Railway."
-    },
-    {
-      "name": "Claude",
-      "summary": "Announced Claude on Apple Watch for voice conversations on all plans, and Personal Finance in beta for US Pro, Max and Ultra users."
-    },
-    {
-      "name": "Aditya Agarwal",
-      "summary": "Congratulated Baseten on its start at SPC in 2019, calling inference the biggest market ever created."
+      "summary": "Launched the new FDE podcast on Latent Space with Ode and Anthropic, covering the services business's founding and funding. Also posted a few short replies."
     },
     {
       "name": "Aaron Levie",
-      "summary": "Urged enterprises to move to post-quantum security and said Box is accelerating its own move."
-    },
-    {
-      "name": "Google Labs",
-      "summary": "Launched Pillowfort, an experimental game creation canvas for 18+ users, then invited game challenges and reset credits."
-    },
-    {
-      "name": "Nan Yu",
-      "summary": "Posted short personal remarks about Claude and a 3-timer, with no substantive content."
-    },
-    {
-      "name": "Thibault Sottiaux",
-      "summary": "Posted brief personal updates, including a reset confirmation and a reply about making it $1M."
+      "summary": "Argued that knowledge-work companies designed around agents have a major advantage, letting 10-person companies act like 100-person ones."
     },
     {
       "name": "Garry Tan",
-      "summary": "Posted about YC Demo Day stories and the seed round pitch, plus a short reply about Jackie Fielder."
+      "summary": "Shared a company reaching a $80M annualized run rate in seven months with three cofounders and a fleet of agents, which he called agentmaxxing."
     },
     {
-      "name": "Dan Shipper",
-      "summary": "Posted a short personal invitation to hang out, with no substantive content."
+      "name": "Peter Yang",
+      "summary": "Said his workday now means starting ambitious agent tasks from vague prompts. Also questioned cloud threads for everyday knowledge work, citing browser sign-ins and large video files."
+    },
+    {
+      "name": "Latent Space",
+      "summary": "Released an episode with Eddie Siegel and Hugh Wimberly on Ode and Anthropic's $1.5B AI services bet."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Announced free tokens on AI Gateway using US inference from a major lab, and praised the 2.0 release. Other posts were personal."
+    },
+    {
+      "name": "Google Labs",
+      "summary": "Opened Project Genie to Google AI Ultra subscribers with a waitlist for Pro, and shared behind-the-scenes work with filmmakers and artists."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Talked with swyx about why many pretraining and RL leads came from guild leadership and games. Also praised AI companies for recent transparency."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Announced Temporary Ventures with a single link and no further detail."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Posts were about hosting an SF pop-up cafe for design makeovers using a product she has been working on."
+    },
+    {
+      "name": "Nan Yu",
+      "summary": "Posted a short personal note about WoW and Magic players."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Posted a short personal reaction with no substance."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Described his lead investments and the long walks and drives that came with them. Also posted a short note urging people to pay attention to something."
     }
   ]
 }
