@@ -1,92 +1,75 @@
 {
-  "generatedAt": "2026-12-06T05:06:46.428Z",
-  "sourceGeneratedAt": "2026-12-06T05:06:19.480Z",
+  "generatedAt": "2026-12-07T05:32:09.272Z",
+  "sourceGeneratedAt": "2026-12-07T05:31:40.188Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on AI agents changing how companies and work get done, plus the Latent Space and Ode podcast on an AI services business. Google Labs' Project Genie also drew attention, with access now open to AI Ultra subscribers.",
+  "brief": "Posts today centered on AI models and agents, led by Peter Steinberger saying newer models no longer need his CLIs and Josh Woodward's Gemini iOS rewrite that cut a chat view controller from 64k to 6k lines. Beyond that, the AI & I podcast with Basecamp CEO Jason Fried discussed how agents can now one-shot simple versions of established software.",
   "themes": [
     {
-      "label": "Project Genie rollout",
-      "summary": "Google Labs said Project Genie is available to Google AI Ultra subscribers, with a waitlist for AI Pro members and creative work with filmmakers shown behind the scenes.",
+      "label": "Agents and verification loops",
+      "summary": "Builders described agents depending on strong verification and grounding tools, with Guillermo Rauch citing 20,000 core tests and the X MCP.",
       "postIds": [
-        "tweet-2128938416318677249",
-        "tweet-2128937977393095009"
+        "tweet-2129406860239520128",
+        "tweet-2129347953827668189"
       ]
     },
     {
-      "label": "Ode and Anthropic services bet",
-      "summary": "Swyx and Latent Space covered Ode's founding story and its $1.5B raise as a services business of about 100 people, with forward deployed engineering as the topic.",
+      "label": "Newer models replacing tooling",
+      "summary": "Builders said latest models need less scaffolding, such as Peter Steinberger's CLIs, and Gemini's iOS rewrite used Gemini 4 models.",
       "postIds": [
-        "tweet-2128964891298144590",
-        "podcast-01a2427a-14b8-79a0-a673-7dbadc6cdc64"
-      ]
-    },
-    {
-      "label": "Agents running companies",
-      "summary": "Builders described agents as the central driver of work, with Aaron Levie arguing small teams can act like much larger companies and Garry Tan citing a fleet of agents.",
-      "postIds": [
-        "tweet-2129092696388354389",
-        "tweet-2128996104624832709",
-        "tweet-2128920435064816074"
+        "tweet-2129344796506657146",
+        "tweet-2129386299610267982"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Dan Shipper",
-      "summary": "Published a podcast with Jason Fried of Basecamp on how cheap AI-written code affects SaaS and how HEY is being rebuilt. Also recommended DSPy for writing prompts from examples and scores."
+      "name": "Guillermo Rauch",
+      "summary": "Said the Vercel test suite passes 20,000 core tests of about 30,000 verifications per release, arguing stronger verification speeds agent PRs. Also praised the X MCP for letting agents ground on current events."
     },
     {
-      "name": "Swyx",
-      "summary": "Launched the new FDE podcast on Latent Space with Ode and Anthropic, covering the services business's founding and funding. Also posted a few short replies."
+      "name": "Josh Woodward",
+      "summary": "Announced Gemini iOS app speed and layout fixes, including a rewrite of the chat view controller from 64k to 6k lines. Said more rewrites are coming across the app."
     },
     {
-      "name": "Aaron Levie",
-      "summary": "Argued that knowledge-work companies designed around agents have a major advantage, letting 10-person companies act like 100-person ones."
+      "name": "AI & I by Every",
+      "summary": "Released a podcast episode with Basecamp CEO Jason Fried on whether the SaaSpocalypse is real, covering how agents can one-shot simple versions of software."
     },
     {
-      "name": "Garry Tan",
-      "summary": "Shared a company reaching a $80M annualized run rate in seven months with three cofounders and a fleet of agents, which he called agentmaxxing."
+      "name": "Peter Steinberger",
+      "summary": "Said latest models no longer need his CLIs because they open sqlite directly. Also shared a personal note about his dot playing music at the gym."
     },
     {
       "name": "Peter Yang",
-      "summary": "Said his workday now means starting ambitious agent tasks from vague prompts. Also questioned cloud threads for everyday knowledge work, citing browser sign-ins and large video files."
+      "summary": "Posted policy views on violent crime, repeat offenders and cameras, plus a call to donate to a victim's family. No product or AI content today."
     },
     {
-      "name": "Latent Space",
-      "summary": "Released an episode with Eddie Siegel and Hugh Wimberly on Ode and Anthropic's $1.5B AI services bet."
+      "name": "Sam Altman",
+      "summary": "Posted two short notes, one thanking Anthropic and one on an interesting phenomenon, both with links. Otherwise minor."
     },
     {
-      "name": "Guillermo Rauch",
-      "summary": "Announced free tokens on AI Gateway using US inference from a major lab, and praised the 2.0 release. Other posts were personal."
+      "name": "Garry Tan",
+      "summary": "Called one item a real canary for true ASI and argued the University of California should bring back the SAT. Otherwise minor."
     },
     {
-      "name": "Google Labs",
-      "summary": "Opened Project Genie to Google AI Ultra subscribers with a waitlist for Pro, and shared behind-the-scenes work with filmmakers and artists."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Talked with swyx about why many pretraining and RL leads came from guild leadership and games. Also praised AI companies for recent transparency."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Announced Temporary Ventures with a single link and no further detail."
-    },
-    {
-      "name": "Zara Zhang",
-      "summary": "Posts were about hosting an SF pop-up cafe for design makeovers using a product she has been working on."
-    },
-    {
-      "name": "Nan Yu",
-      "summary": "Posted a short personal note about WoW and Magic players."
-    },
-    {
-      "name": "Aditya Agarwal",
-      "summary": "Posted a short personal reaction with no substance."
+      "name": "Amjad Masad",
+      "summary": "Said Nuance Labs avatars have barely crossed the uncanny valley and are unlocking a new level of AI psychosis."
     },
     {
       "name": "Nikunj Kothari",
-      "summary": "Described his lead investments and the long walks and drives that came with them. Also posted a short note urging people to pay attention to something."
+      "summary": "Shared a personal recommendation for a Burlingame park and a short link labeled Exhibit 34. Personal and minor."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Shared a link on American AI with Chinese roots and questions of distillation, and a light post on France's missiles. Minor."
+    },
+    {
+      "name": "Amanda Askell",
+      "summary": "Asked what she missed after a stretch of focused work. Personal and minor."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Compared food quality on Indigo airlines in India with US airlines, calling the difference huge. Personal and minor."
     }
   ]
 }
