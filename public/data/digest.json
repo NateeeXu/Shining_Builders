@@ -1,75 +1,89 @@
 {
-  "generatedAt": "2026-12-07T05:32:09.272Z",
-  "sourceGeneratedAt": "2026-12-07T05:31:40.188Z",
+  "generatedAt": "2026-12-08T09:14:21.679Z",
+  "sourceGeneratedAt": "2026-12-08T09:13:47.596Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Posts today centered on AI models and agents, led by Peter Steinberger saying newer models no longer need his CLIs and Josh Woodward's Gemini iOS rewrite that cut a chat view controller from 64k to 6k lines. Beyond that, the AI & I podcast with Basecamp CEO Jason Fried discussed how agents can now one-shot simple versions of established software.",
+  "brief": "Today's posts centered on AI agents and AI coding, with Google Labs launching Pomelli video formats and Pillowfort remix tools. The most notable beyond that: Guillermo Rauch said agents building autonomous companies are already here, and Aaron Levie argued agents make enterprise knowledge management newly important.",
   "themes": [
     {
-      "label": "Agents and verification loops",
-      "summary": "Builders described agents depending on strong verification and grounding tools, with Guillermo Rauch citing 20,000 core tests and the X MCP.",
+      "label": "Agents for enterprise work",
+      "summary": "Builders argued agents will make context and data access central to enterprise leverage, and that agents can do work once requiring many people.",
       "postIds": [
-        "tweet-2129406860239520128",
-        "tweet-2129347953827668189"
+        "tweet-2130181274728046692",
+        "tweet-2130105107627102466",
+        "tweet-2130009338416951585"
       ]
     },
     {
-      "label": "Newer models replacing tooling",
-      "summary": "Builders said latest models need less scaffolding, such as Peter Steinberger's CLIs, and Gemini's iOS rewrite used Gemini 4 models.",
+      "label": "Pomelli video formats",
+      "summary": "Google Labs and Josh Woodward announced Pomelli adds video formats that turn camera roll photos and clips into promo videos for small businesses.",
       "postIds": [
-        "tweet-2129344796506657146",
-        "tweet-2129386299610267982"
+        "tweet-2129999575306187070",
+        "tweet-2130022205451026576"
+      ]
+    },
+    {
+      "label": "AI coding and the craft of writing code",
+      "summary": "Builders discussed Replit's enterprise vibe coding, Codex and Antigravity user numbers, and whether writing code by hand still matters.",
+      "postIds": [
+        "tweet-2130134221817802837",
+        "tweet-2130149628951793938",
+        "tweet-2130021644710396273"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Guillermo Rauch",
-      "summary": "Said the Vercel test suite passes 20,000 core tests of about 30,000 verifications per release, arguing stronger verification speeds agent PRs. Also praised the X MCP for letting agents ground on current events."
-    },
-    {
-      "name": "Josh Woodward",
-      "summary": "Announced Gemini iOS app speed and layout fixes, including a rewrite of the chat view controller from 64k to 6k lines. Said more rewrites are coming across the app."
-    },
-    {
-      "name": "AI & I by Every",
-      "summary": "Released a podcast episode with Basecamp CEO Jason Fried on whether the SaaSpocalypse is real, covering how agents can one-shot simple versions of software."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Said latest models no longer need his CLIs because they open sqlite directly. Also shared a personal note about his dot playing music at the gym."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Posted policy views on violent crime, repeat offenders and cameras, plus a call to donate to a victim's family. No product or AI content today."
-    },
-    {
-      "name": "Sam Altman",
-      "summary": "Posted two short notes, one thanking Anthropic and one on an interesting phenomenon, both with links. Otherwise minor."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Called one item a real canary for true ASI and argued the University of California should bring back the SAT. Otherwise minor."
+      "name": "Aaron Levie",
+      "summary": "Argued that context will determine whether companies get real leverage from AI, and that agents make enterprise knowledge management newly important."
     },
     {
       "name": "Amjad Masad",
-      "summary": "Said Nuance Labs avatars have barely crossed the uncanny valley and are unlocking a new level of AI psychosis."
+      "summary": "Noted Enterprise Vibe Coding with Replit is a number one business best seller in a large Japanese bookstore. Also shared a historical post on the 1956 first AI theorem prover."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Said agents that build autonomous companies are already here. Also reported Vercel is adding more deployments every three months than in its first ten years combined."
     },
     {
       "name": "Nikunj Kothari",
-      "summary": "Shared a personal recommendation for a Burlingame park and a short link labeled Exhibit 34. Personal and minor."
+      "summary": "Posted on agents reading calendars causing phones to panic, and on developers feeling loss as writing code by hand matters less than abstractions above it."
     },
     {
-      "name": "Matt Turck",
-      "summary": "Shared a link on American AI with Chinese roots and questions of distillation, and a light post on France's missiles. Minor."
+      "name": "Peter Yang",
+      "summary": "Shared a Spawn episode where the founder says agents can do about a thousand people's work and companies can IPO with fewer than 20 people. Other posts are personal or minor."
     },
     {
-      "name": "Amanda Askell",
-      "summary": "Asked what she missed after a stretch of focused work. Personal and minor."
+      "name": "Swyx",
+      "summary": "Noted Codex stopped reporting daily growth numbers while Antigravity reported 5 million users. Other posts are minor or about his keynote."
+    },
+    {
+      "name": "Latent Space",
+      "summary": "Published a podcast episode with Fred Parietti of Multiply Labs on building a factory for one patient and robot training from video data versus teleoperation."
+    },
+    {
+      "name": "Ryo Lu",
+      "summary": "Launched ryOS on the App Store with high density UI on phones, and shared a Taiwanese podcast appearance about his life story."
+    },
+    {
+      "name": "Josh Woodward",
+      "summary": "Announced Pomelli video formats for small businesses and Pillowfort remix creation tools from Google Labs, and said Neon unlocks a new era of coding."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Posted that AI means if you can talk, you can build, and that AI is already delivering real benefits in healthcare."
     },
     {
       "name": "Aditya Agarwal",
-      "summary": "Compared food quality on Indigo airlines in India with US airlines, calling the difference huge. Personal and minor."
+      "summary": "Posted a brief reaction praising a young mathematician. No other substantive posts."
+    },
+    {
+      "name": "Google Labs",
+      "summary": "Announced Pomelli adds three video formats: multi-scene promo videos, highlight reels, and hands-on product demos."
+    },
+    {
+      "name": "Nan Yu",
+      "summary": "Posted a short remark on muting things. Minor post."
     }
   ]
 }
