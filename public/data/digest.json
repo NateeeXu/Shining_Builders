@@ -1,89 +1,84 @@
 {
-  "generatedAt": "2026-12-08T09:14:21.679Z",
-  "sourceGeneratedAt": "2026-12-08T09:13:47.596Z",
+  "generatedAt": "2026-12-09T08:51:57.594Z",
+  "sourceGeneratedAt": "2026-12-09T08:51:24.574Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on AI agents and AI coding, with Google Labs launching Pomelli video formats and Pillowfort remix tools. The most notable beyond that: Guillermo Rauch said agents building autonomous companies are already here, and Aaron Levie argued agents make enterprise knowledge management newly important.",
+  "brief": "Today's posts centered on Claude's QuickBooks integration and Josh Woodward's Nano Banana 3 image model in Flow, alongside agent workflows like Garry Tan's skill files. The most notable item beyond that was Amjad Masad's Knuth error-bounty post, which drew 533 likes.",
   "themes": [
     {
-      "label": "Agents for enterprise work",
-      "summary": "Builders argued agents will make context and data access central to enterprise leverage, and that agents can do work once requiring many people.",
+      "label": "QuickBooks in Claude",
+      "summary": "Builders noted Claude's QuickBooks integration, which categorizes transactions, reconciles accounts and manages bills, with changes reviewed before saving.",
       "postIds": [
-        "tweet-2130181274728046692",
-        "tweet-2130105107627102466",
-        "tweet-2130009338416951585"
+        "tweet-2130290328305565878",
+        "tweet-2130290330486337765"
       ]
     },
     {
-      "label": "Pomelli video formats",
-      "summary": "Google Labs and Josh Woodward announced Pomelli adds video formats that turn camera roll photos and clips into promo videos for small businesses.",
+      "label": "Nano Banana 3 in Flow",
+      "summary": "Josh Woodward introduced Nano Banana 3 in Flow as the team's best image model, with transparency, object segmentation and annotate-to-edit features.",
       "postIds": [
-        "tweet-2129999575306187070",
-        "tweet-2130022205451026576"
+        "tweet-2130413153288876277",
+        "tweet-2130430619574542407",
+        "tweet-2130413862252097937"
       ]
     },
     {
-      "label": "AI coding and the craft of writing code",
-      "summary": "Builders discussed Replit's enterprise vibe coding, Codex and Antigravity user numbers, and whether writing code by hand still matters.",
+      "label": "Agents that learn skills",
+      "summary": "Garry Tan described telling agents to 'skillify' a task so they save it to a skill file and repeat it, and said agent swarms are good at building hardware.",
       "postIds": [
-        "tweet-2130134221817802837",
-        "tweet-2130149628951793938",
-        "tweet-2130021644710396273"
+        "tweet-2130360804856004849",
+        "tweet-2130361115351928932"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Aaron Levie",
-      "summary": "Argued that context will determine whether companies get real leverage from AI, and that agents make enterprise knowledge management newly important."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Noted Enterprise Vibe Coding with Replit is a number one business best seller in a large Japanese bookstore. Also shared a historical post on the 1956 first AI theorem prover."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Said agents that build autonomous companies are already here. Also reported Vercel is adding more deployments every three months than in its first ten years combined."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Posted on agents reading calendars causing phones to panic, and on developers feeling loss as writing code by hand matters less than abstractions above it."
-    },
-    {
       "name": "Peter Yang",
-      "summary": "Shared a Spawn episode where the founder says agents can do about a thousand people's work and companies can IPO with fewer than 20 people. Other posts are personal or minor."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Noted Codex stopped reporting daily growth numbers while Antigravity reported 5 million users. Other posts are minor or about his keynote."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Published a podcast episode with Fred Parietti of Multiply Labs on building a factory for one patient and robot training from video data versus teleoperation."
-    },
-    {
-      "name": "Ryo Lu",
-      "summary": "Launched ryOS on the App Store with high density UI on phones, and shared a Taiwanese podcast appearance about his life story."
-    },
-    {
-      "name": "Josh Woodward",
-      "summary": "Announced Pomelli video formats for small businesses and Pillowfort remix creation tools from Google Labs, and said Neon unlocks a new era of coding."
+      "summary": "Posted that many leaders may not know what agents and teams are shipping after AI. Also shared a tribute to Jia Cai Jacky Liang and a personal note about Jim at Roblox."
     },
     {
       "name": "Garry Tan",
-      "summary": "Posted that AI means if you can talk, you can build, and that AI is already delivering real benefits in healthcare."
+      "summary": "Described teaching agents with a 'skillify' command so they store improvements in a skill file. Also posted that agent swarms now build hardware well and a note on bringing AI capabilities to government."
     },
     {
-      "name": "Aditya Agarwal",
-      "summary": "Posted a brief reaction praising a young mathematician. No other substantive posts."
+      "name": "Claude",
+      "summary": "Announced QuickBooks in Claude for categorizing transactions, reconciling accounts and managing bills, available on all US Claude plans, and explained how to set up QuickBooks with bank and sales connections."
     },
     {
-      "name": "Google Labs",
-      "summary": "Announced Pomelli adds three video formats: multi-scene promo videos, highlight reels, and hands-on product demos."
+      "name": "Latent Space",
+      "summary": "Published a podcast episode, The State of Agentic Commerce, with Apify CEO Jan Čurn, covering agent payments and the cost of creator payouts."
     },
     {
       "name": "Nan Yu",
-      "summary": "Posted a short remark on muting things. Minor post."
+      "summary": "Argued that as agents get smarter, software should get simpler, and called dropping features loved by legacy users the biggest test for incumbents."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Posted that the best is yet to come, with progress accelerating faster than before. Also shared a Jolly release and a quip that Kimi mogged Kimi."
+    },
+    {
+      "name": "Josh Woodward",
+      "summary": "Launched Nano Banana 3 in Flow as the best image model yet, with transparency, object segmentation, font control and drag-to-move editing."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Posted a short line about stage 5 of the simulation and a notable bench he had not known about, with little other detail."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Shared a widely liked Mechanical Turk post and a story about Donald Knuth suspending his error bounty after a flood of reported mistakes."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Posted brief reactions, including lfg and many such cases, with no substantive detail."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Described the problem of scattered inspiration across Pinterest, bookmarks and screenshots, and asked to talk with heavy Pinterest users about AI image workflows."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted a single short remark, Someone said big on slack, and I agree, with no further detail."
     }
   ]
 }
