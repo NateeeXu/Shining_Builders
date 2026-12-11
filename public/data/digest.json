@@ -1,102 +1,107 @@
 {
-  "generatedAt": "2026-12-10T12:21:33.983Z",
-  "sourceGeneratedAt": "2026-12-10T12:21:00.718Z",
+  "generatedAt": "2026-12-11T13:01:43.000Z",
+  "sourceGeneratedAt": "2026-12-11T13:01:05.456Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Anthropic's Claude launched Explore, a page for browsing and remixing shared artifacts, which drew the most attention today. Builders also shared Claude artifacts they made, and Google AI Ultra subscriptions were opened up for use with Vercel tooling.",
+  "brief": "Claude Duet, a new app for coordinating work across Claude, dominated today's posts from Boris Cherny and Claude. The most notable thing beyond it was a renewed debate over open-weight models, with Amjad Masad making a T-shirt that holds a full language model's weights.",
   "themes": [
     {
-      "label": "Claude Explore page",
-      "summary": "Builders shared Claude artifacts and noted the new Explore page for finding and remixing them, with company pages on Team and Enterprise plans.",
+      "label": "Claude Duet launch",
+      "summary": "Builders described Duet as a separate app for coordinating Claude work, now out of research preview on iOS, Android, Mac and web.",
       "postIds": [
-        "tweet-2130738235211129256",
-        "tweet-2130738238063354047",
-        "tweet-2130738241930481735",
-        "tweet-2130769744773132656",
-        "tweet-2130746135551914223"
+        "tweet-2131105499487887415",
+        "tweet-2131090980371575010",
+        "tweet-2131090978971033981",
+        "tweet-2131090975585914994"
       ]
     },
     {
-      "label": "Google AI Ultra access",
-      "summary": "Builders welcomed Google AI opening its subscription, with Vercel adding a way to bring a Google AI Ultra subscription.",
+      "label": "Open-weight model access",
+      "summary": "Posts argued that pretrained base models should stay public, with Garry Tan calling to keep open weight models legal.",
       "postIds": [
-        "tweet-2130797506183467454",
-        "tweet-2130803316179484681"
+        "tweet-2131273343470915880",
+        "tweet-2131265227027312837",
+        "tweet-2131109776130252818"
       ]
     },
     {
-      "label": "Slop detection experiments",
-      "summary": "Dan Shipper's team reported AI can detect slop chop and context leaks in AI writing, with one test reaching 84% accuracy.",
+      "label": "Software rewriting with AI",
+      "summary": "Matt Turck's conversation with Factory's CEO argued that all software will be continuously rewritten, and Guillermo Rauch said pre-AI engineering will look like it was all done by hand.",
       "postIds": [
-        "tweet-2130712074187657332",
-        "tweet-2130750427490578507"
+        "tweet-2131126601186189373",
+        "tweet-2131026567585521758",
+        "tweet-2131126602989760644"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Claude",
-      "summary": "Introduced Explore, a new Claude page for finding and making versions of shared artifacts, in beta on web and desktop. Follow-up posts covered public page ideas and how to show artifacts on Explore."
+      "name": "Amjad Masad",
+      "summary": "Argued that AI trained on public data should be a public good, and that pretrained base models should be public while private post-training stays private. He also made a T-shirt holding a language model's full weights."
     },
     {
-      "name": "Ryo Lu",
-      "summary": "Announced custom views in Notion, which he said he prototyped in 2024 with Cursor and Claude 3.5."
-    },
-    {
-      "name": "AI & I by Every",
-      "summary": "Published a podcast episode asking whether AI is a bubble, with a VC and a hedge fund CEO weighing in."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Posted that his agent usually finds and recommends a different vendor, and praised Google AI for opening up their subscription. Also posted a joke about registering every AI with the Turing Registry."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Argued startups may need a skunk works AI team to disrupt their own codebase every 18 months, and proposed quantified eval benches with real stakes. Also posted on crimes against Asian-Americans in the Bay Area."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Argued the bottleneck in product development is human attention, not code, and praised Linear's new direction. Also shared five Claude artifacts he built over a weekend."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Announced Vercel support for two organizations with $300,000 in AI Gateway and v0 credits, and a Google AI Ultra subscription integration. Also noted Apple's ECDSA P-256 certificate deprecation and Vercel's P-384 rollout."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Discussed an Apple Podcasts ranking update that reranks shows by listening patterns and completion rates. Also shared a post on visual perception examples."
-    },
-    {
-      "name": "Boris Cherny",
-      "summary": "Wrote a New York Times piece about a 2024 Sonnet 3.5 drawing and his grandfather's punch cards, and where he thinks AI is headed."
-    },
-    {
-      "name": "Josh Woodward",
-      "summary": "Posted a short reaction with a link, with no further detail."
-    },
-    {
-      "name": "Amanda Askell",
-      "summary": "Joked about a moratorium on personal and interpersonal problems until AI is sorted out."
-    },
-    {
-      "name": "Aditya Agarwal",
-      "summary": "Promoted Moby, a robot built for job sites, and Noble Machines, which his firm invested in. Other posts were a bare link and a follow-up on the investment."
+      "name": "Latent Space",
+      "summary": "Published a podcast episode with Fabian Hadin, CTO and co-founder of Lovable, on the company's engineering and growth."
     },
     {
       "name": "Matt Turck",
-      "summary": "Clarified that Nscale is not buying Anyscale, and noted Scaleway is European like Nscale."
+      "summary": "Shared a conversation with matanSF, CEO of Factory, covering AI versus encryption, software factories and continuous software rewriting, plus a link to the episode on podcast platforms and YouTube."
     },
     {
-      "name": "Dan Shipper",
-      "summary": "Ran two experiments on AI detecting slop chop and context leaks in writing, with the Jev model reaching 84% accuracy."
+      "name": "Boris Cherny",
+      "summary": "Described using Duet to manage to-do lists on walks and announced it is out of research preview, with no waitlist on Pro, Max, Ultra and Team plans."
+    },
+    {
+      "name": "Claude",
+      "summary": "Announced Claude Duet on iOS, Android, Mac and web, with enterprise private beta access. Said it now asks about a third less often before email, calendar and document work."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Described harder stealth Next.js evals built from hard Vercel codebase problems, and said the team's job has shifted from DX engineering to eval engineering."
+    },
+    {
+      "name": "Aaron Levie",
+      "summary": "Argued that bridging the AI frontier with real work inside companies is valuable because the pace of change keeps shifting best practices."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Called to keep open weight models legal and said speech to speech is a huge deal for multimodal models doing real work."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Mostly casual posts: recommended an email app and complained about AI slop on LinkedIn. He also said the antigravity team is building harness changes after a dinner conversation."
     },
     {
       "name": "Nan Yu",
-      "summary": "Posted a personal joke that they do not have a real job."
+      "summary": "Said the design team simplified the Codex app after user feedback about complexity, and will keep pushing quality and usability."
+    },
+    {
+      "name": "Madhu Guru",
+      "summary": "A short joke post about whether people can keep up their strong opinions as AI progresses into biology, medicine and materials science."
     },
     {
       "name": "Nikunj Kothari",
-      "summary": "Shared a prompt for checking whether the end of an essay reads well, saying it worked better than alternatives in his limited evals."
+      "summary": "Personal post about heading home to Ahmedabad after a long trip, sent from a flight on Starlink."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Criticized pushing releases while ignoring security reports, citing 238 million downloads per month."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted brief messages asking what to improve next and saying the field is entering an era of leaps and breakthroughs."
+    },
+    {
+      "name": "Josh Woodward",
+      "summary": "Announced the glasses are out, with 41g weight, up to 9 hours of battery, live translation in 70+ languages and a physical off switch."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Mostly minor posts about hosting a NeurIPS 2027 satellite event in San Francisco."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Short posts: congratulated Nicole on @every's early investment and said every company needs a frontier team."
     }
   ]
 }
