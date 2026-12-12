@@ -1,107 +1,111 @@
 {
-  "generatedAt": "2026-12-11T13:01:43.000Z",
-  "sourceGeneratedAt": "2026-12-11T13:01:05.456Z",
+  "generatedAt": "2026-12-12T13:10:42.336Z",
+  "sourceGeneratedAt": "2026-12-12T13:10:13.498Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Claude Duet, a new app for coordinating work across Claude, dominated today's posts from Boris Cherny and Claude. The most notable thing beyond it was a renewed debate over open-weight models, with Amjad Masad making a T-shirt that holds a full language model's weights.",
+  "brief": "GPT-6.3 Astra, OpenAI's new model, dominated today's posts, with builders praising its progress and testing its writing, time-constraint behavior and project results. Beyond it, builders debated agent product design, with Aaron Levie noting that agents now need fewer hand-built workflows.",
   "themes": [
     {
-      "label": "Claude Duet launch",
-      "summary": "Builders described Duet as a separate app for coordinating Claude work, now out of research preview on iOS, Android, Mac and web.",
+      "label": "GPT-6.3 Astra model",
+      "summary": "Builders reported strong results from GPT-6.3 Astra, including a plateau broken on an ML project, and noted its concise, casual writing style and confusing model picker.",
       "postIds": [
-        "tweet-2131105499487887415",
-        "tweet-2131090980371575010",
-        "tweet-2131090978971033981",
-        "tweet-2131090975585914994"
+        "tweet-2131487204321202420",
+        "tweet-2131605451796275568",
+        "tweet-2131471281119977977",
+        "tweet-2131602423676641488",
+        "tweet-2131634402371518654",
+        "tweet-2131534965041205721",
+        "tweet-2131471022029160857",
+        "tweet-2131582821026369825"
       ]
     },
     {
-      "label": "Open-weight model access",
-      "summary": "Posts argued that pretrained base models should stay public, with Garry Tan calling to keep open weight models legal.",
+      "label": "Agents replacing scaffolding",
+      "summary": "Builders described agents needing fewer hand-built rules as models improve, and used agents for docs and software distribution.",
       "postIds": [
-        "tweet-2131273343470915880",
-        "tweet-2131265227027312837",
-        "tweet-2131109776130252818"
-      ]
-    },
-    {
-      "label": "Software rewriting with AI",
-      "summary": "Matt Turck's conversation with Factory's CEO argued that all software will be continuously rewritten, and Guillermo Rauch said pre-AI engineering will look like it was all done by hand.",
-      "postIds": [
-        "tweet-2131126601186189373",
-        "tweet-2131026567585521758",
-        "tweet-2131126602989760644"
+        "tweet-2131605029044044078",
+        "tweet-2131499527731589212",
+        "tweet-2131527015643902347",
+        "tweet-2131598959835853265"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Amjad Masad",
-      "summary": "Argued that AI trained on public data should be a public good, and that pretrained base models should be public while private post-training stays private. He also made a T-shirt holding a language model's full weights."
+      "name": "Aaron Levie",
+      "summary": "Argued that agent product work now means removing old workarounds and safely expanding what agents can access. Also said GPT-6.3 Astra's progress will speed up fields adjacent to coding."
     },
     {
-      "name": "Latent Space",
-      "summary": "Published a podcast episode with Fabian Hadin, CTO and co-founder of Lovable, on the company's engineering and growth."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Shared a conversation with matanSF, CEO of Factory, covering AI versus encryption, software factories and continuous software rewriting, plus a link to the episode on podcast platforms and YouTube."
-    },
-    {
-      "name": "Boris Cherny",
-      "summary": "Described using Duet to manage to-do lists on walks and announced it is out of research preview, with no waitlist on Pro, Max, Ultra and Team plans."
-    },
-    {
-      "name": "Claude",
-      "summary": "Announced Claude Duet on iOS, Android, Mac and web, with enterprise private beta access. Said it now asks about a third less often before email, calendar and document work."
+      "name": "The MAD Podcast with Matt Turck",
+      "summary": "Posted an episode with Matan Grinberg of Factory, arguing that most software will need to be rewritten within the next six to twelve months."
     },
     {
       "name": "Guillermo Rauch",
-      "summary": "Described harder stealth Next.js evals built from hard Vercel codebase problems, and said the team's job has shifted from DX engineering to eval engineering."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Argued that bridging the AI frontier with real work inside companies is valuable because the pace of change keeps shifting best practices."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Called to keep open weight models legal and said speech to speech is a huge deal for multimodal models doing real work."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Mostly casual posts: recommended an email app and complained about AI slop on LinkedIn. He also said the antigravity team is building harness changes after a dinner conversation."
+      "summary": "Said Vercel's shipping speed is accelerating as it uses Vercel to build Vercel. Also shared a Vercel store demo based on NeDO cloth physics research from Nvidia and Dalian University."
     },
     {
       "name": "Nan Yu",
-      "summary": "Said the design team simplified the Codex app after user feedback about complexity, and will keep pushing quality and usability."
+      "summary": "Argued that the best way to distribute single-player software is to send a full specification for someone's Codex to build locally. Other posts were personal."
     },
     {
-      "name": "Madhu Guru",
-      "summary": "A short joke post about whether people can keep up their strong opinions as AI progresses into biology, medicine and materials science."
+      "name": "Alex Albert",
+      "summary": "Invited questions for a podcast he hosts at Anthropic and promoted its first episodes. Posts were promotional."
     },
     {
       "name": "Nikunj Kothari",
-      "summary": "Personal post about heading home to Ahmedabad after a long trip, sent from a flight on Starlink."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Criticized pushing releases while ignoring security reports, citing 238 million downloads per month."
-    },
-    {
-      "name": "Thibault Sottiaux",
-      "summary": "Posted brief messages asking what to improve next and saying the field is entering an era of leaps and breakthroughs."
-    },
-    {
-      "name": "Josh Woodward",
-      "summary": "Announced the glasses are out, with 41g weight, up to 9 hours of battery, live translation in 70+ languages and a physical off switch."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Mostly minor posts about hosting a NeurIPS 2027 satellite event in San Francisco."
+      "summary": "Said he is excited for GPT-6.3 Astra but finds OpenAI's model picker confusing, with default, latest and Astra options unclear."
     },
     {
       "name": "Dan Shipper",
-      "summary": "Short posts: congratulated Nicole on @every's early investment and said every company needs a frontier team."
+      "summary": "Shared analysis of GPT-6.3 Astra's writing, noting short sentences, concrete language and direct address. Also shared a perspective from Katie on the model."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Announced that the GPT-6.3 Astra usage reset had landed and shared tips on time-based prompts for the model. Posts were mostly launch-day updates."
+    },
+    {
+      "name": "Madhu Guru",
+      "summary": "Posted a satirical take on writing docs with parallel agents versus writing them by hand."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Praised Capy Captains for agentic coding and said it changed how he thinks about his software factory. Also posted on protecting general purpose technologies from monopoly capture."
+    },
+    {
+      "name": "Sam Altman",
+      "summary": "Marked the one-year anniversary of GPT-5.2 and shared a GPT-6.3 Astra wave simulation. Posts were brief reactions."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Said GPT-6.3 Astra broke through a plateau on his ML project that earlier models had not. Also said Replit seeks the best token at the cheapest price for customers."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Said persistent reasoning works better than /goal. Brief post."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Posted brief thoughts on nonprofits and encouraged backing diverse community causes in SF. Other posts were short and personal."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Posted a short joke about success in tech. Minor post."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Tested GPT-6.3 Astra by recreating GTA 6 trailer scenes with threeJS and Blender, calling the result decent but below expectations. Also questioned whether AI game demos become playable products."
+    },
+    {
+      "name": "Google Labs",
+      "summary": "Said Project Genie can be used live without a subscription or invite, and that Google AI Ultra subscribers can host livestream sessions."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Argued that AI is making everyone similar and people need better ways to express individuality. Also shared a personal website exploration."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Shared a few AI takes and announced an AI tracker. Other posts were minor."
     }
   ]
 }
