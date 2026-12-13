@@ -1,111 +1,99 @@
 {
-  "generatedAt": "2026-12-12T13:10:42.336Z",
-  "sourceGeneratedAt": "2026-12-12T13:10:13.498Z",
+  "generatedAt": "2026-12-13T11:01:33.289Z",
+  "sourceGeneratedAt": "2026-12-13T11:01:06.421Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "GPT-6.3 Astra, OpenAI's new model, dominated today's posts, with builders praising its progress and testing its writing, time-constraint behavior and project results. Beyond it, builders debated agent product design, with Aaron Levie noting that agents now need fewer hand-built workflows.",
+  "brief": "Today's posts centered on GPT-6.3 Astra, OpenAI's newest model, with builders showing demos, persistent-mode tests and claims about its range of tasks. Beyond that, Sam Altman's list of what Astra can do and a No Priors episode with Cognition CEO Scott Wu on Devin stood out.",
   "themes": [
     {
-      "label": "GPT-6.3 Astra model",
-      "summary": "Builders reported strong results from GPT-6.3 Astra, including a plateau broken on an ML project, and noted its concise, casual writing style and confusing model picker.",
+      "label": "GPT-6.3 Astra capabilities",
+      "summary": "Builders shared demos and tests of Astra, including a browser-based WebGPU build, a persistent-mode rewrite comparison, and a claim it can build software, find math results and control robots.",
       "postIds": [
-        "tweet-2131487204321202420",
-        "tweet-2131605451796275568",
-        "tweet-2131471281119977977",
-        "tweet-2131602423676641488",
-        "tweet-2131634402371518654",
-        "tweet-2131534965041205721",
-        "tweet-2131471022029160857",
-        "tweet-2131582821026369825"
+        "tweet-2131953317786083708",
+        "tweet-2131880392089075846",
+        "tweet-2131870791688175710",
+        "tweet-2131944016975696273",
+        "tweet-2131933774892118036"
       ]
     },
     {
-      "label": "Agents replacing scaffolding",
-      "summary": "Builders described agents needing fewer hand-built rules as models improve, and used agents for docs and software distribution.",
+      "label": "Agents fixing real work",
+      "summary": "Builders described using current models to handle everyday tasks, from home network repairs to fixing their own projects, and Aaron Levie argued the leverage from software engineering will spread to other fields.",
       "postIds": [
-        "tweet-2131605029044044078",
-        "tweet-2131499527731589212",
-        "tweet-2131527015643902347",
-        "tweet-2131598959835853265"
+        "tweet-2131728344714772732",
+        "tweet-2131805294619676965",
+        "tweet-2131862450823905352"
       ]
     }
   ],
   "builders": [
     {
+      "name": "Peter Yang",
+      "summary": "Posted a long review of GTA 6 after beating the game in 70 hours, plus a satirical essay test comparing GPT-6.3 Astra and Gemini 4 Neon. Other posts were brief."
+    },
+    {
       "name": "Aaron Levie",
-      "summary": "Argued that agent product work now means removing old workarounds and safely expanding what agents can access. Also said GPT-6.3 Astra's progress will speed up fields adjacent to coding."
-    },
-    {
-      "name": "The MAD Podcast with Matt Turck",
-      "summary": "Posted an episode with Matan Grinberg of Factory, arguing that most software will need to be rewritten within the next six to twelve months."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Said Vercel's shipping speed is accelerating as it uses Vercel to build Vercel. Also shared a Vercel store demo based on NeDO cloth physics research from Nvidia and Dalian University."
-    },
-    {
-      "name": "Nan Yu",
-      "summary": "Argued that the best way to distribute single-player software is to send a full specification for someone's Codex to build locally. Other posts were personal."
-    },
-    {
-      "name": "Alex Albert",
-      "summary": "Invited questions for a podcast he hosts at Anthropic and promoted its first episodes. Posts were promotional."
+      "summary": "Argued that AI leverage in software engineering will extend to gaming, film, manufacturing, robotics, life sciences and finance as agents learn to use digital tools."
     },
     {
       "name": "Nikunj Kothari",
-      "summary": "Said he is excited for GPT-6.3 Astra but finds OpenAI's model picker confusing, with default, latest and Astra options unclear."
+      "summary": "Described using the latest models at his parents' house to fix a network cable, speed up internet 3x, and build a security camera app. Also posted a personal family note."
     },
     {
-      "name": "Dan Shipper",
-      "summary": "Shared analysis of GPT-6.3 Astra's writing, noting short sentences, concrete language and direct address. Also shared a perspective from Katie on the model."
+      "name": "Ryo Lu",
+      "summary": "Built a browser demo of GPT-6.3 Astra running in real time with WebGPU, shared alongside a personal travel post."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Shared a report with the takeaway that open models get used while closed models get paid."
     },
     {
       "name": "Thibault Sottiaux",
-      "summary": "Announced that the GPT-6.3 Astra usage reset had landed and shared tips on time-based prompts for the model. Posts were mostly launch-day updates."
+      "summary": "Had Astra make a video of ten examples from a thread, announced speeds are back within target, and offered free Pro access to GPT-6.3 Astra."
     },
     {
-      "name": "Madhu Guru",
-      "summary": "Posted a satirical take on writing docs with parallel agents versus writing them by hand."
+      "name": "Dan Shipper",
+      "summary": "Visualized GPT-6.3 Astra's Persistent mode on a codebase rewrite task compared with high and xhigh settings, and linked the full experiment writeup on the @every frontier feed."
+    },
+    {
+      "name": "Josh Woodward",
+      "summary": "Noted that users have spawned 500M bananas on the home screen and asked how to clean them up."
     },
     {
       "name": "Garry Tan",
-      "summary": "Praised Capy Captains for agentic coding and said it changed how he thinks about his software factory. Also posted on protecting general purpose technologies from monopoly capture."
+      "summary": "Said the model is the core engine and the surrounding mechanisms still matter, and that using Astra 6.3 to fix his projects is more fun than playing GTA6."
     },
     {
-      "name": "Sam Altman",
-      "summary": "Marked the one-year anniversary of GPT-5.2 and shared a GPT-6.3 Astra wave simulation. Posts were brief reactions."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Said GPT-6.3 Astra broke through a plateau on his ML project that earlier models had not. Also said Replit seeks the best token at the cheapest price for customers."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Said persistent reasoning works better than /goal. Brief post."
+      "name": "Guillermo Rauch",
+      "summary": "Posted a single short remark, Generational cloud, with a link. Nothing else substantive."
     },
     {
       "name": "Thariq",
-      "summary": "Posted brief thoughts on nonprofits and encouraged backing diverse community causes in SF. Other posts were short and personal."
+      "summary": "Said he would like more high quality short form games that he would play for 30 to 60 minutes for $5."
     },
     {
-      "name": "Matt Turck",
-      "summary": "Posted a short joke about success in tech. Minor post."
+      "name": "Sam Altman",
+      "summary": "Said GPT-6.3 Astra can create complex software systems, discover new math, automate boring work, control robots and order a lobster salad."
     },
     {
-      "name": "Peter Yang",
-      "summary": "Tested GPT-6.3 Astra by recreating GTA 6 trailer scenes with threeJS and Blender, calling the result decent but below expectations. Also questioned whether AI game demos become playable products."
-    },
-    {
-      "name": "Google Labs",
-      "summary": "Said Project Genie can be used live without a subscription or invite, and that Google AI Ultra subscribers can host livestream sessions."
-    },
-    {
-      "name": "Zara Zhang",
-      "summary": "Argued that AI is making everyone similar and people need better ways to express individuality. Also shared a personal website exploration."
+      "name": "Nan Yu",
+      "summary": "Posted only a short link-only reply. Nothing substantive."
     },
     {
       "name": "Swyx",
-      "summary": "Shared a few AI takes and announced an AI tracker. Other posts were minor."
+      "summary": "Recommended that anyone building apps with search use @bramus' component, and otherwise posted link-only replies."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Posted a light joke about an account named Dario Amodei's Horse outperforming hot takes on X. Nothing substantive."
+    },
+    {
+      "name": "No Priors",
+      "summary": "Published a podcast with Cognition CEO Scott Wu on Agentic AI, covering Devin's growth to $1.3B in two years and his view that organizations should be moving much faster."
+    },
+    {
+      "name": "Madhu Guru",
+      "summary": "Posted a joke about formalizing a toddler's statements into Lean. Personal and minor."
     }
   ]
 }
