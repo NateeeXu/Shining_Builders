@@ -1,99 +1,95 @@
 {
-  "generatedAt": "2026-12-13T11:01:33.289Z",
-  "sourceGeneratedAt": "2026-12-13T11:01:06.421Z",
+  "generatedAt": "2026-12-14T11:49:06.768Z",
+  "sourceGeneratedAt": "2026-12-14T11:48:38.101Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on GPT-6.3 Astra, OpenAI's newest model, with builders showing demos, persistent-mode tests and claims about its range of tasks. Beyond that, Sam Altman's list of what Astra can do and a No Priors episode with Cognition CEO Scott Wu on Devin stood out.",
+  "brief": "Today's posts centered on AI coding and agents, with Codex and vibecoding drawing the most engagement. Thibault Sottiaux's giveaway of 500 codes and Thariq's Codex streaming jokes stood out, while Garry Tan promoted an open source, self-hostable agent tool.",
   "themes": [
     {
-      "label": "GPT-6.3 Astra capabilities",
-      "summary": "Builders shared demos and tests of Astra, including a browser-based WebGPU build, a persistent-mode rewrite comparison, and a claim it can build software, find math results and control robots.",
+      "label": "Vibecoding and Codex",
+      "summary": "Builders joked about vibecoding culture and Codex, with Thariq's streamer mode post and Sottiaux's code giveaway drawing the most likes.",
       "postIds": [
-        "tweet-2131953317786083708",
-        "tweet-2131880392089075846",
-        "tweet-2131870791688175710",
-        "tweet-2131944016975696273",
-        "tweet-2131933774892118036"
+        "tweet-2132287860523118694",
+        "tweet-2132281813284602212",
+        "tweet-2132288181903212677",
+        "tweet-2132339476580172101",
+        "tweet-2132339597275463889",
+        "tweet-2132270030339580035"
       ]
     },
     {
-      "label": "Agents fixing real work",
-      "summary": "Builders described using current models to handle everyday tasks, from home network repairs to fixing their own projects, and Aaron Levie argued the leverage from software engineering will spread to other fields.",
+      "label": "Agents and personal workflow",
+      "summary": "Builders argued that agents shift where lasting advantage lies, pointing to taste, skill files and context, and to how people track what agents actually accomplish.",
       "postIds": [
-        "tweet-2131728344714772732",
-        "tweet-2131805294619676965",
-        "tweet-2131862450823905352"
+        "tweet-2132175412239483178",
+        "tweet-2132175574269607979",
+        "tweet-2132279447936254228",
+        "tweet-2132154384587100174",
+        "tweet-2132346105824502059"
+      ]
+    },
+    {
+      "label": "Software economics and the SaaSpocalypse",
+      "summary": "Posts discussed how agents change software costs, from Basecamp's product vision to AI reshaping legacy infrastructure and patching.",
+      "postIds": [
+        "podcast-flightcast:01M8YG05PW7WNP53KK12D62GD3",
+        "tweet-2132195021084610570",
+        "tweet-2132287124024303811"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Peter Yang",
-      "summary": "Posted a long review of GTA 6 after beating the game in 70 hours, plus a satirical essay test comparing GPT-6.3 Astra and Gemini 4 Neon. Other posts were brief."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Argued that AI leverage in software engineering will extend to gaming, film, manufacturing, robotics, life sciences and finance as agents learn to use digital tools."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Described using the latest models at his parents' house to fix a network cable, speed up internet 3x, and build a security camera app. Also posted a personal family note."
-    },
-    {
-      "name": "Ryo Lu",
-      "summary": "Built a browser demo of GPT-6.3 Astra running in real time with WebGPU, shared alongside a personal travel post."
-    },
-    {
-      "name": "Aditya Agarwal",
-      "summary": "Shared a report with the takeaway that open models get used while closed models get paid."
-    },
-    {
-      "name": "Thibault Sottiaux",
-      "summary": "Had Astra make a video of ten examples from a thread, announced speeds are back within target, and offered free Pro access to GPT-6.3 Astra."
-    },
-    {
-      "name": "Dan Shipper",
-      "summary": "Visualized GPT-6.3 Astra's Persistent mode on a codebase rewrite task compared with high and xhigh settings, and linked the full experiment writeup on the @every frontier feed."
-    },
-    {
-      "name": "Josh Woodward",
-      "summary": "Noted that users have spawned 500M bananas on the home screen and asked how to clean them up."
-    },
-    {
       "name": "Garry Tan",
-      "summary": "Said the model is the core engine and the surrounding mechanisms still matter, and that using Astra 6.3 to fix his projects is more fun than playing GTA6."
+      "summary": "Said agent builders still have moats like taste, agency and their own skill files, urging people to build their own gstack and use gbrain. He also shared a hosted and self-hostable open source product."
     },
     {
       "name": "Guillermo Rauch",
-      "summary": "Posted a single short remark, Generational cloud, with a link. Nothing else substantive."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Said he would like more high quality short form games that he would play for 30 to 60 minutes for $5."
-    },
-    {
-      "name": "Sam Altman",
-      "summary": "Said GPT-6.3 Astra can create complex software systems, discover new math, automate boring work, control robots and order a lobster salad."
-    },
-    {
-      "name": "Nan Yu",
-      "summary": "Posted only a short link-only reply. Nothing substantive."
+      "summary": "Argued that people who have never coded are already building impressive things and that outspoken experts will object. He also praised X's auto-translate feature for surfacing content from Japanese and Chinese posters."
     },
     {
       "name": "Swyx",
-      "summary": "Recommended that anyone building apps with search use @bramus' component, and otherwise posted link-only replies."
+      "summary": "Said his book on coding career matters more now that coding may be solved, and made it free in book and audiobook form. Other posts were minor, including a podcast reference."
     },
     {
-      "name": "Matt Turck",
-      "summary": "Posted a light joke about an account named Dario Amodei's Horse outperforming hot takes on X. Nothing substantive."
+      "name": "Thariq",
+      "summary": "Posted about vibecoding and Codex, including a joke about building streamer mode into Codex that drew strong engagement. Other posts were brief and personal."
     },
     {
-      "name": "No Priors",
-      "summary": "Published a podcast with Cognition CEO Scott Wu on Agentic AI, covering Devin's growth to $1.3B in two years and his view that organizations should be moving much faster."
+      "name": "Peter Yang",
+      "summary": "Shared Linear CEO Karri Saarinen's view that a workbench of project context helps people feel they accomplished something with agents. He also tested GPT-6.3 Astra Ultra on GTA 6 trailer shots."
     },
     {
-      "name": "Madhu Guru",
-      "summary": "Posted a joke about formalizing a toddler's statements into Lean. Personal and minor."
+      "name": "AI & I by Every",
+      "summary": "Published a podcast episode with Basecamp CEO Jason Fried on whether the SaaSpocalypse is real and how agents can one-shot simple versions of software like Basecamp."
+    },
+    {
+      "name": "Aaron Levie",
+      "summary": "Argued that agents will transform gaming, animation, film, architecture, product design and marketing, with software lessons likely to carry over. The post is a substantive long-form take."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Predicted that 2027 will bring token-driven rewrites of technical architecture alongside token spend on security patching, and that markets have not fully priced this in. He also asked about an image model."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Gave away 500 Codex codes, reopening DMs for entries and randomly selecting winners. He also shared fun things people said or tried with the product."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Noted a 25% drop in Harvard computer science majors from 2025 to 2026 while philosophy majors grew. She also shared two favorite books of the year."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Posted mostly brief items, including a pointer to experiment details on the @every frontier feed. Other posts were personal or minor."
+    },
+    {
+      "name": "Nan Yu",
+      "summary": "Posted a single short personal remark with a link. No substantive post today."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Wrote in Semafor that AI is changing software economics and favoring cyber defenders, through a case for self-healing software. His other post was a brief emoji reply."
     }
   ]
 }
