@@ -1,95 +1,119 @@
 {
-  "generatedAt": "2026-12-14T11:49:06.768Z",
-  "sourceGeneratedAt": "2026-12-14T11:48:38.101Z",
+  "generatedAt": "2026-12-15T17:50:12.687Z",
+  "sourceGeneratedAt": "2026-12-15T17:49:35.623Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on AI coding and agents, with Codex and vibecoding drawing the most engagement. Thibault Sottiaux's giveaway of 500 codes and Thariq's Codex streaming jokes stood out, while Garry Tan promoted an open source, self-hostable agent tool.",
+  "brief": "Today's posts centered on OpenAI's Skydive, a fast computer-use model that understands video and audio, with Sam Altman and others reacting to it. Claude's new Home Screen widgets for iOS and Android were the other major launch, and Google's Gemini agent began rolling out free.",
   "themes": [
     {
-      "label": "Vibecoding and Codex",
-      "summary": "Builders joked about vibecoding culture and Codex, with Thariq's streamer mode post and Sottiaux's code giveaway drawing the most likes.",
+      "label": "Skydive from OpenAI",
+      "summary": "Builders said Skydive is much faster at computer use because it understands video and audio natively, though one tester found it weak at micro in StarCraft 2.",
       "postIds": [
-        "tweet-2132287860523118694",
-        "tweet-2132281813284602212",
-        "tweet-2132288181903212677",
-        "tweet-2132339476580172101",
-        "tweet-2132339597275463889",
-        "tweet-2132270030339580035"
+        "tweet-2132699950538805428",
+        "tweet-2132570587646365909",
+        "tweet-2132643502832169199",
+        "tweet-2132579380165849579",
+        "tweet-2132570430586376613",
+        "tweet-2132636143149887702",
+        "tweet-2132709803478905193",
+        "tweet-2132694300727406712"
       ]
     },
     {
-      "label": "Agents and personal workflow",
-      "summary": "Builders argued that agents shift where lasting advantage lies, pointing to taste, skill files and context, and to how people track what agents actually accomplish.",
+      "label": "Claude Home Screen widgets",
+      "summary": "Claude users can describe a widget and Claude builds it, with widgets that pull from connected apps; now in beta on Pro, Max, and Ultra plans.",
       "postIds": [
-        "tweet-2132175412239483178",
-        "tweet-2132175574269607979",
-        "tweet-2132279447936254228",
-        "tweet-2132154384587100174",
-        "tweet-2132346105824502059"
+        "tweet-2132534213522149429",
+        "tweet-2132521071551402326",
+        "tweet-2132534218920202273",
+        "tweet-2132534216324006208"
       ]
     },
     {
-      "label": "Software economics and the SaaSpocalypse",
-      "summary": "Posts discussed how agents change software costs, from Basecamp's product vision to AI reshaping legacy infrastructure and patching.",
+      "label": "Gemini agent rollout",
+      "summary": "Josh Woodward announced a new Gemini agent that runs as one continuous thread, free and rolling out in the US, Canada, Australia, and South Korea.",
       "postIds": [
-        "podcast-flightcast:01M8YG05PW7WNP53KK12D62GD3",
-        "tweet-2132195021084610570",
-        "tweet-2132287124024303811"
+        "tweet-2132521071551402326",
+        "tweet-2132556447838007673"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Garry Tan",
-      "summary": "Said agent builders still have moats like taste, agency and their own skill files, urging people to build their own gstack and use gbrain. He also shared a hosted and self-hostable open source product."
+      "name": "Josh Woodward",
+      "summary": "Announced the launch of a new Gemini agent, a single continuous thread that is free and rolling out across four countries. Said it was turned off briefly and users asked for it back."
+    },
+    {
+      "name": "Unsupervised Learning",
+      "summary": "Published Ep 99 on AI training data, covering synthetic data, RL, and owning your model, with Ari from Datalogy discussing data work."
+    },
+    {
+      "name": "Claude",
+      "summary": "Launched Home Screen widgets in beta on iOS and Android, where users describe a widget and Claude builds it. Also posted an Android note on scrolling and typing into widgets."
     },
     {
       "name": "Guillermo Rauch",
-      "summary": "Argued that people who have never coded are already building impressive things and that outspoken experts will object. He also praised X's auto-translate feature for surfacing content from Japanese and Chinese posters."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Said his book on coding career matters more now that coding may be solved, and made it free in book and audiobook form. Other posts were minor, including a podcast reference."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Posted about vibecoding and Codex, including a joke about building streamer mode into Codex that drew strong engagement. Other posts were brief and personal."
+      "summary": "Said @bot, an agent interface, now runs on Vercel so a team of bots can build and operate an online business of any kind and scale. Other posts were minor."
     },
     {
       "name": "Peter Yang",
-      "summary": "Shared Linear CEO Karri Saarinen's view that a workbench of project context helps people feel they accomplished something with agents. He also tested GPT-6.3 Astra Ultra on GTA 6 trailer shots."
+      "summary": "Said Skydive's speed comes from models that understand video and audio, and credited FarzaTV and heyclicky for pioneering this. Also reported Skydive beats easy and medium StarCraft 2 bots but loses to hard."
     },
     {
-      "name": "AI & I by Every",
-      "summary": "Published a podcast episode with Basecamp CEO Jason Fried on whether the SaaSpocalypse is real and how agents can one-shot simple versions of software like Basecamp."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Argued that agents will transform gaming, animation, film, architecture, product design and marketing, with software lessons likely to carry over. The post is a substantive long-form take."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Predicted that 2027 will bring token-driven rewrites of technical architecture alongside token spend on security patching, and that markets have not fully priced this in. He also asked about an image model."
+      "name": "Swyx",
+      "summary": "Noted that six months ago computer use was seen as too slow for a new training paradigm. Other posts were brief replies."
     },
     {
       "name": "Thibault Sottiaux",
-      "summary": "Gave away 500 Codex codes, reopening DMs for entries and randomly selecting winners. He also shared fun things people said or tried with the product."
+      "summary": "Said the new product is on all Pro and Business 100 plans, starting on macOS with Windows to follow, and that it is compute intensive. Also posted a 48 days later reply."
     },
     {
-      "name": "Zara Zhang",
-      "summary": "Noted a 25% drop in Harvard computer science majors from 2025 to 2026 while philosophy majors grew. She also shared two favorite books of the year."
+      "name": "Aaron Levie",
+      "summary": "Argued that AI speeds up digital output by at least 100X, so long-run moats must rest on things that cannot be accelerated, like physics, network effects, or customers."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Said the magic box has arrived, crediting AriX and the Sky team, and linked back to an Oct 24 post."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Said Astra now understands audio and video natively, making many use cases faster and cheaper without transcription."
+    },
+    {
+      "name": "Sam Altman",
+      "summary": "Posted that Skydive is very fast and feels like a superhero when it works, and teased something as magic. Other posts were brief reactions."
     },
     {
       "name": "Dan Shipper",
-      "summary": "Posted mostly brief items, including a pointer to experiment details on the @every frontier feed. Other posts were personal or minor."
+      "summary": "Shared a vibe check of Skydive from OpenAI and a note that op eds by famous people were largely ghost written, now cheaper. Also linked a full take from Every."
+    },
+    {
+      "name": "Google Labs",
+      "summary": "Shared behind-the-scenes work with ustwo on the game Hoard, built with Pillowfort, and linked to the showcase."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Promoted a free event tonight at the Commonwealth Club on justice for Jacky Liang and protection of Asian Americans."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Posted a video with a YouTube link and a step-by-step tutorial on how it was made. Otherwise only links."
+    },
+    {
+      "name": "Alex Albert",
+      "summary": "Said an AI that watches you work and coaches you in real time will soon be normal, from soldering to golf swing."
     },
     {
       "name": "Nan Yu",
-      "summary": "Posted a single short personal remark with a link. No substantive post today."
+      "summary": "Posted only links with no commentary."
     },
     {
-      "name": "Amjad Masad",
-      "summary": "Wrote in Semafor that AI is changing software economics and favoring cyber defenders, through a case for self-healing software. His other post was a brief emoji reply."
+      "name": "Aditya Agarwal",
+      "summary": "Said Apple does not seem to grasp how much its software stack is being disrupted, noting Siri cannot do speech-to-text. Also said tech commentary on timing is unknowable."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Observed that candidates now ask AI to list every term to ask for in job offers, inflating compensation. Also congratulated ClickHouse on compounding growth."
     }
   ]
 }
