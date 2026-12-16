@@ -1,119 +1,108 @@
 {
-  "generatedAt": "2026-12-15T17:50:12.687Z",
-  "sourceGeneratedAt": "2026-12-15T17:49:35.623Z",
+  "generatedAt": "2026-12-16T10:43:17.572Z",
+  "sourceGeneratedAt": "2026-12-16T10:42:47.932Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on OpenAI's Skydive, a fast computer-use model that understands video and audio, with Sam Altman and others reacting to it. Claude's new Home Screen widgets for iOS and Android were the other major launch, and Google's Gemini agent began rolling out free.",
+  "brief": "Today's posts centered on agents and AI coding tools, with Replit, Claude and Gemini product news. The most notable beyond that is Latent Space's podcast on Harbor, which Manifest is now hosting as an agent evals company.",
   "themes": [
     {
-      "label": "Skydive from OpenAI",
-      "summary": "Builders said Skydive is much faster at computer use because it understands video and audio natively, though one tester found it weak at micro in StarCraft 2.",
+      "label": "Replit building itself",
+      "summary": "Amjad Masad said Replit Missions optimized Replit's own billing and that nearly all Replit work is now done in Replit.",
       "postIds": [
-        "tweet-2132699950538805428",
-        "tweet-2132570587646365909",
-        "tweet-2132643502832169199",
-        "tweet-2132579380165849579",
-        "tweet-2132570430586376613",
-        "tweet-2132636143149887702",
-        "tweet-2132709803478905193",
-        "tweet-2132694300727406712"
+        "tweet-2132894608556486732",
+        "tweet-2132897122131612024"
       ]
     },
     {
-      "label": "Claude Home Screen widgets",
-      "summary": "Claude users can describe a widget and Claude builds it, with widgets that pull from connected apps; now in beta on Pro, Max, and Ultra plans.",
+      "label": "Harbor and agent evals",
+      "summary": "Latent Space and Swyx discussed Harbor as a standard for agent evals, with Manifest announced as its hosted company.",
       "postIds": [
-        "tweet-2132534213522149429",
-        "tweet-2132521071551402326",
-        "tweet-2132534218920202273",
-        "tweet-2132534216324006208"
+        "podcast-01a27bac-5d03-711c-b979-513824f283c2",
+        "tweet-2132969891343090109"
       ]
     },
     {
-      "label": "Gemini agent rollout",
-      "summary": "Josh Woodward announced a new Gemini agent that runs as one continuous thread, free and rolling out in the US, Canada, Australia, and South Korea.",
+      "label": "Gemini and Lyria launches",
+      "summary": "Josh Woodward announced Gemini Decision 2 and Lyria 4 for music editing, with Google Labs adding Lyria 4 to Google Flow Music.",
       "postIds": [
-        "tweet-2132521071551402326",
-        "tweet-2132556447838007673"
+        "tweet-2132967719947633087",
+        "tweet-2132899782121365980",
+        "tweet-2132900886397796709"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Josh Woodward",
-      "summary": "Announced the launch of a new Gemini agent, a single continuous thread that is free and rolling out across four countries. Said it was turned off briefly and users asked for it back."
-    },
-    {
-      "name": "Unsupervised Learning",
-      "summary": "Published Ep 99 on AI training data, covering synthetic data, RL, and owning your model, with Ari from Datalogy discussing data work."
+      "name": "Aaron Levie",
+      "summary": "Argued that most AI use still has agents working through tools built for people, and that new tools built for agents as the main user will change many categories."
     },
     {
       "name": "Claude",
-      "summary": "Launched Home Screen widgets in beta on iOS and Android, where users describe a widget and Claude builds it. Also posted an Android note on scrolling and typing into widgets."
+      "summary": "Announced Salesforce in Claude as generally available, Claude Science moving into Claude, and Claude usernames and profiles for Max users."
     },
     {
-      "name": "Guillermo Rauch",
-      "summary": "Said @bot, an agent interface, now runs on Vercel so a team of bots can build and operate an online business of any kind and scale. Other posts were minor."
+      "name": "Latent Space",
+      "summary": "Published a podcast on how Harbor became the standard for AI agent evals, with Manifest announced as its hosted company."
     },
     {
-      "name": "Peter Yang",
-      "summary": "Said Skydive's speed comes from models that understand video and audio, and credited FarzaTV and heyclicky for pioneering this. Also reported Skydive beats easy and medium StarCraft 2 bots but loses to hard."
+      "name": "Amjad Masad",
+      "summary": "Said Replit Missions made billing 9x faster and cut database writes 77%, and that nearly all Replit work is now done in Replit."
     },
     {
-      "name": "Swyx",
-      "summary": "Noted that six months ago computer use was seen as too slow for a new training paradigm. Other posts were brief replies."
+      "name": "Thariq",
+      "summary": "Posted a single brief observation that the top two streams on Twitch are vibe coding."
     },
     {
-      "name": "Thibault Sottiaux",
-      "summary": "Said the new product is on all Pro and Business 100 plans, starting on macOS with Windows to follow, and that it is compute intensive. Also posted a 48 days later reply."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Argued that AI speeds up digital output by at least 100X, so long-run moats must rest on things that cannot be accelerated, like physics, network effects, or customers."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Said the magic box has arrived, crediting AriX and the Sky team, and linked back to an Oct 24 post."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Said Astra now understands audio and video natively, making many use cases faster and cheaper without transcription."
-    },
-    {
-      "name": "Sam Altman",
-      "summary": "Posted that Skydive is very fast and feels like a superhero when it works, and teased something as magic. Other posts were brief reactions."
-    },
-    {
-      "name": "Dan Shipper",
-      "summary": "Shared a vibe check of Skydive from OpenAI and a note that op eds by famous people were largely ghost written, now cheaper. Also linked a full take from Every."
+      "name": "Josh Woodward",
+      "summary": "Announced Gemini Decision 2 and Lyria 4, and reported fixing two bugs while holding a rollout under 50%."
     },
     {
       "name": "Google Labs",
-      "summary": "Shared behind-the-scenes work with ustwo on the game Hoard, built with Pillowfort, and linked to the showcase."
+      "summary": "Announced Lyria 4 is available in Google Flow Music."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Shared a guide to vibe coding Roblox games, starting with a core loop and progression, plus minor posts."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted a short note on Skydive with GPT-6.3 Astra in persistent mode."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Praised a published article experience and mentioned joining a podcast to talk about Skydive; other posts are brief replies."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Posted a one-word reaction, 'slick', with a link."
     },
     {
       "name": "Garry Tan",
-      "summary": "Promoted a free event tonight at the Commonwealth Club on justice for Jacky Liang and protection of Asian Americans."
+      "summary": "Shared a video analysis result and a political post on drug treatment funding; mostly personal or minor posts."
     },
     {
-      "name": "Zara Zhang",
-      "summary": "Posted a video with a YouTube link and a step-by-step tutorial on how it was made. Otherwise only links."
+      "name": "Ryo Lu",
+      "summary": "Added ferries and towns to a scene and shared it as a Mac screensaver download."
     },
     {
-      "name": "Alex Albert",
-      "summary": "Said an AI that watches you work and coaches you in real time will soon be normal, from soldering to golf swing."
+      "name": "Sam Altman",
+      "summary": "Posted a short joke about math updates and Dan's adjective choices."
     },
     {
-      "name": "Nan Yu",
-      "summary": "Posted only links with no commentary."
+      "name": "Swyx",
+      "summary": "Said he is excited to cover TerminalBench, Harbor and Manifest on the podcast."
     },
     {
-      "name": "Aditya Agarwal",
-      "summary": "Said Apple does not seem to grasp how much its software stack is being disrupted, noting Siri cannot do speech-to-text. Also said tech commentary on timing is unknowable."
+      "name": "Nikunj Kothari",
+      "summary": "Shared a personal post about textile shopping in Ahmedabad; mostly personal."
     },
     {
       "name": "Matt Turck",
-      "summary": "Observed that candidates now ask AI to list every term to ask for in job offers, inflating compensation. Also congratulated ClickHouse on compounding growth."
+      "summary": "Posted a joke definition of enterprise sales involving Anthropic."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Posted a short link with no added text."
     }
   ]
 }
