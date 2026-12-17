@@ -1,108 +1,111 @@
 {
-  "generatedAt": "2026-12-16T10:43:17.572Z",
-  "sourceGeneratedAt": "2026-12-16T10:42:47.932Z",
+  "generatedAt": "2026-12-17T04:05:28.072Z",
+  "sourceGeneratedAt": "2026-12-17T04:04:58.980Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on agents and AI coding tools, with Replit, Claude and Gemini product news. The most notable beyond that is Latent Space's podcast on Harbor, which Manifest is now hosting as an agent evals company.",
+  "brief": "Today's posts centered on AI coding and agent tools, with Replit, Claude and Google product launches leading the feed. The most notable item beyond that was Latent Space's report that Harbor, a standard for agent evals, is becoming a company called Manifest.",
   "themes": [
     {
-      "label": "Replit building itself",
-      "summary": "Amjad Masad said Replit Missions optimized Replit's own billing and that nearly all Replit work is now done in Replit.",
+      "label": "Claude product updates",
+      "summary": "Builders noted Salesforce in Claude becoming generally available, Claude Science moving into Claude, and Max users claiming Claude usernames and profiles.",
+      "postIds": [
+        "tweet-2132962348159676551",
+        "tweet-2132915468659052919",
+        "tweet-2132933995763511721"
+      ]
+    },
+    {
+      "label": "Google Lyria 4 and Gemini Decision 2",
+      "summary": "Google posts covered Lyria 4 music editing in Google Flow Music and the Gemini Decision 2 model for grading text, audio and PDFs.",
+      "postIds": [
+        "tweet-2132899782121365980",
+        "tweet-2132900886397796709",
+        "tweet-2132967719947633087"
+      ]
+    },
+    {
+      "label": "Vibe coding",
+      "summary": "Builders discussed vibe coding, including Replit being built with Replit and advice on designing games before vibe coding them.",
       "postIds": [
         "tweet-2132894608556486732",
-        "tweet-2132897122131612024"
-      ]
-    },
-    {
-      "label": "Harbor and agent evals",
-      "summary": "Latent Space and Swyx discussed Harbor as a standard for agent evals, with Manifest announced as its hosted company.",
-      "postIds": [
-        "podcast-01a27bac-5d03-711c-b979-513824f283c2",
-        "tweet-2132969891343090109"
-      ]
-    },
-    {
-      "label": "Gemini and Lyria launches",
-      "summary": "Josh Woodward announced Gemini Decision 2 and Lyria 4 for music editing, with Google Labs adding Lyria 4 to Google Flow Music.",
-      "postIds": [
-        "tweet-2132967719947633087",
-        "tweet-2132899782121365980",
-        "tweet-2132900886397796709"
+        "tweet-2132897122131612024",
+        "tweet-2132996647269605812",
+        "tweet-2133000468104413515"
       ]
     }
   ],
   "builders": [
     {
       "name": "Aaron Levie",
-      "summary": "Argued that most AI use still has agents working through tools built for people, and that new tools built for agents as the main user will change many categories."
+      "summary": "Argued that current AI gains come from agents using tools built for people, and that tools built for agents as the main user will change many categories."
     },
     {
       "name": "Claude",
-      "summary": "Announced Salesforce in Claude as generally available, Claude Science moving into Claude, and Claude usernames and profiles for Max users."
+      "summary": "Posted product updates: Salesforce in Claude is generally available, Claude Science is moving into Claude, and Max users can claim a username and profile."
     },
     {
       "name": "Latent Space",
-      "summary": "Published a podcast on how Harbor became the standard for AI agent evals, with Manifest announced as its hosted company."
+      "summary": "Published a podcast on Harbor becoming the standard for agent evals, with the company Manifest announced as hosted Harbor."
     },
     {
       "name": "Amjad Masad",
-      "summary": "Said Replit Missions made billing 9x faster and cut database writes 77%, and that nearly all Replit work is now done in Replit."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Posted a single brief observation that the top two streams on Twitch are vibe coding."
+      "summary": "Reported that Replit Missions made billing 9x faster and cut database writes by 77%, with billing math proved in Lean. Also noted nearly all Replit work is done in Replit."
     },
     {
       "name": "Josh Woodward",
-      "summary": "Announced Gemini Decision 2 and Lyria 4, and reported fixing two bugs while holding a rollout under 50%."
+      "summary": "Announced Gemini Decision 2 and Lyria 4 rollouts with feature details, and noted two bugs fixed while holding at under 50% rollout."
     },
     {
       "name": "Google Labs",
-      "summary": "Announced Lyria 4 is available in Google Flow Music."
+      "summary": "Announced Lyria 4 availability in Google Flow Music."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Posted that the top two streams on Twitch are vibe coding."
     },
     {
       "name": "Peter Yang",
-      "summary": "Shared a guide to vibe coding Roblox games, starting with a core loop and progression, plus minor posts."
+      "summary": "Shared advice on core loops and progression before vibe coding a Roblox-style game, drawing on three years of analytics work."
     },
     {
       "name": "Thibault Sottiaux",
-      "summary": "Posted a short note on Skydive with GPT-6.3 Astra in persistent mode."
+      "summary": "Posted a short note: Skydive with GPT-6.3 Astra in persistent mode."
     },
     {
       "name": "Dan Shipper",
-      "summary": "Praised a published article experience and mentioned joining a podcast to talk about Skydive; other posts are brief replies."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Posted a one-word reaction, 'slick', with a link."
+      "summary": "Praised a new Every article experience with Atlassian and said he went on a podcast to talk about Skydive."
     },
     {
       "name": "Garry Tan",
-      "summary": "Shared a video analysis result and a political post on drug treatment funding; mostly personal or minor posts."
-    },
-    {
-      "name": "Ryo Lu",
-      "summary": "Added ferries and towns to a scene and shared it as a Mac screensaver download."
+      "summary": "Said a tool has been amazing for analyzing video, and posted several personal and political remarks."
     },
     {
       "name": "Sam Altman",
       "summary": "Posted a short joke about math updates and Dan's adjective choices."
     },
     {
+      "name": "Peter Steinberger",
+      "summary": "Posted a one-word reaction, 'slick.'"
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Personal posts only, about textile shopping in Ahmedabad and an inbox comment on quote tweets."
+    },
+    {
+      "name": "Ryo Lu",
+      "summary": "Added ferries, towns and better lighting to a project and shared a Mac screensaver download."
+    },
+    {
       "name": "Swyx",
       "summary": "Said he is excited to cover TerminalBench, Harbor and Manifest on the podcast."
     },
     {
-      "name": "Nikunj Kothari",
-      "summary": "Shared a personal post about textile shopping in Ahmedabad; mostly personal."
-    },
-    {
       "name": "Matt Turck",
-      "summary": "Posted a joke definition of enterprise sales involving Anthropic."
+      "summary": "Posted a joke defining enterprise sales as convincing corporations that Anthropic cannot do the thing you're selling out of the box."
     },
     {
       "name": "Zara Zhang",
-      "summary": "Posted a short link with no added text."
+      "summary": "Posted a single link with no text."
     }
   ]
 }
