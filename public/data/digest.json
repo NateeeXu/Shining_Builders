@@ -1,111 +1,103 @@
 {
-  "generatedAt": "2026-12-17T04:05:28.072Z",
-  "sourceGeneratedAt": "2026-12-17T04:04:58.980Z",
+  "generatedAt": "2026-12-18T03:27:37.851Z",
+  "sourceGeneratedAt": "2026-12-18T03:27:07.359Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on AI coding and agent tools, with Replit, Claude and Google product launches leading the feed. The most notable item beyond that was Latent Space's report that Harbor, a standard for agent evals, is becoming a company called Manifest.",
+  "brief": "Astra 6.3 dominated today's posts, with Sam Altman's mini flying car prompt claim drawing the most attention. Gemini and Claude product updates also featured, and Boris Cherny noted engineers deferring work until newer models can do it better.",
   "themes": [
     {
-      "label": "Claude product updates",
-      "summary": "Builders noted Salesforce in Claude becoming generally available, Claude Science moving into Claude, and Max users claiming Claude usernames and profiles.",
+      "label": "Astra 6.3 model",
+      "summary": "Builders discussed Astra 6.3, with Sam Altman showing a mini flying car made from a 140 character prompt and Dan Shipper saying Persistent mode changed how his team works.",
       "postIds": [
-        "tweet-2132962348159676551",
-        "tweet-2132915468659052919",
-        "tweet-2132933995763511721"
+        "tweet-2133329653511401622",
+        "tweet-2133338112294302061",
+        "tweet-2133338224638742597",
+        "tweet-2133336668480421945",
+        "tweet-2133403410716312054"
       ]
     },
     {
-      "label": "Google Lyria 4 and Gemini Decision 2",
-      "summary": "Google posts covered Lyria 4 music editing in Google Flow Music and the Gemini Decision 2 model for grading text, audio and PDFs.",
+      "label": "Gemini agent and API updates",
+      "summary": "Josh Woodward announced the Gemini agent can be set as default and Immersive Audio Overviews in Notebook, while Garry Tan built a voice feature with the Gemini Decisions 2 API.",
       "postIds": [
-        "tweet-2132899782121365980",
-        "tweet-2132900886397796709",
-        "tweet-2132967719947633087"
+        "tweet-2133435077417943283",
+        "tweet-2133334907284070621",
+        "tweet-2133262953063534669"
       ]
     },
     {
-      "label": "Vibe coding",
-      "summary": "Builders discussed vibe coding, including Replit being built with Replit and advice on designing games before vibe coding them.",
+      "label": "Claude for Outlook and Claude use cases",
+      "summary": "Anthropic's Claude posts covered Claude for Outlook becoming generally available on paid plans and Radical Health building a cancer second-opinion service with Claude.",
       "postIds": [
-        "tweet-2132894608556486732",
-        "tweet-2132897122131612024",
-        "tweet-2132996647269605812",
-        "tweet-2133000468104413515"
+        "tweet-2133249367868092649",
+        "tweet-2133299265791316265"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Aaron Levie",
-      "summary": "Argued that current AI gains come from agents using tools built for people, and that tools built for agents as the main user will change many categories."
-    },
-    {
-      "name": "Claude",
-      "summary": "Posted product updates: Salesforce in Claude is generally available, Claude Science is moving into Claude, and Max users can claim a username and profile."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Published a podcast on Harbor becoming the standard for agent evals, with the company Manifest announced as hosted Harbor."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Reported that Replit Missions made billing 9x faster and cut database writes by 77%, with billing math proved in Lean. Also noted nearly all Replit work is done in Replit."
-    },
-    {
       "name": "Josh Woodward",
-      "summary": "Announced Gemini Decision 2 and Lyria 4 rollouts with feature details, and noted two bugs fixed while holding at under 50% rollout."
+      "summary": "Announced that the Gemini agent can now be set as the default, delivering a requested feature within 24 hours. Also shared the rollout of Immersive Audio Overviews in Notebook with music, sound effects and up to 10 hosts."
     },
     {
-      "name": "Google Labs",
-      "summary": "Announced Lyria 4 availability in Google Flow Music."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Posted that the top two streams on Twitch are vibe coding."
+      "name": "Boris Cherny",
+      "summary": "Wrote that engineers on his team are deferring features to future models, since an hour shipping now can beat slow progress on problems better models will solve quickly. Also suggested the name tech deflation for this."
     },
     {
       "name": "Peter Yang",
-      "summary": "Shared advice on core loops and progression before vibe coding a Roblox-style game, drawing on three years of analytics work."
+      "summary": "Said the labs including OpenAI, Anthropic, Google and maybe Meta are racing for a Claude Code-style adoption moment, so shipping will not slow soon."
     },
     {
-      "name": "Thibault Sottiaux",
-      "summary": "Posted a short note: Skydive with GPT-6.3 Astra in persistent mode."
+      "name": "Thariq",
+      "summary": "Argued agents should enable new creative processes rather than automate creativity, letting people build on their own sketches, footage and music with Codex."
     },
     {
-      "name": "Dan Shipper",
-      "summary": "Praised a new Every article experience with Atlassian and said he went on a podcast to talk about Skydive."
+      "name": "Amjad Masad",
+      "summary": "Announced Cline joining Replit to bring professional developers into the same workspace. Also posted a short note about Code Reviews."
     },
     {
       "name": "Garry Tan",
-      "summary": "Said a tool has been amazing for analyzing video, and posted several personal and political remarks."
+      "summary": "Built a voice message feature for his AI agent using the Gemini Decisions 2 API. Also posted a model meta list and a note on AGI's impact across fields."
+    },
+    {
+      "name": "Claude",
+      "summary": "Announced Claude for Outlook is generally available on all paid plans, with new redlining in Word and faster deck building in PowerPoint. Also featured Radical Health building on Claude."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Announced Mark Mildenberger joining Vercel as Chief Legal Officer. Also shared a writeup on fixing a Linux kernel issue and expanding agent extensibility work with SI companies."
+    },
+    {
+      "name": "Latent Space",
+      "summary": "Shared a podcast episode with Adrian Veres and Sam Sinai of Dyno Therapeutics on building a GPU for biology, using AI to map where protein shells go in the body."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Said Astra 6.3 in Persistent mode is changing how his team at @every works, making long tasks feel natural. Otherwise posted brief reactions and a link to today's @every issue."
     },
     {
       "name": "Sam Altman",
-      "summary": "Posted a short joke about math updates and Dan's adjective choices."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Posted a one-word reaction, 'slick.'"
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Personal posts only, about textile shopping in Ahmedabad and an inbox comment on quote tweets."
-    },
-    {
-      "name": "Ryo Lu",
-      "summary": "Added ferries, towns and better lighting to a project and shared a Mac screensaver download."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Said he is excited to cover TerminalBench, Harbor and Manifest on the podcast."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Posted a joke defining enterprise sales as convincing corporations that Anthropic cannot do the thing you're selling out of the box."
+      "summary": "Posted a mini flying car demo made from a 140 character prompt with Astra 6.3, adding that it needs several hundred dollars of spend authorization for parts and motors."
     },
     {
       "name": "Zara Zhang",
-      "summary": "Posted a single link with no text."
+      "summary": "Shared an 8-minute YouTube tutorial showing how she made a project. Other posts were short links and reactions."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Flagged a YouTube bot account leaking its prompt and asked why people do this."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Announced a closed Series A and said he is glad to back exceptional people who work quietly."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Invited people working on ideas most think are impossible to apply to @spc by January 10th. Said @spc now focuses only on frontier technologies and markets."
+    },
+    {
+      "name": "Madhu Guru",
+      "summary": "Posted a short personal line in Hindi with a link. No substantive product or industry content."
     }
   ]
 }
