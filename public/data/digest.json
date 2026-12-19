@@ -1,103 +1,95 @@
 {
-  "generatedAt": "2026-12-18T03:27:37.851Z",
-  "sourceGeneratedAt": "2026-12-18T03:27:07.359Z",
+  "generatedAt": "2026-12-19T03:22:12.645Z",
+  "sourceGeneratedAt": "2026-12-19T03:21:45.845Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Astra 6.3 dominated today's posts, with Sam Altman's mini flying car prompt claim drawing the most attention. Gemini and Claude product updates also featured, and Boris Cherny noted engineers deferring work until newer models can do it better.",
+  "brief": "Claude product news dominated today, with zero data retention for platform customers, live voice translation, and dictation in 60 languages. Google Labs also pushed Nano Banana 3 and Pillowfort, now live in 63 countries.",
   "themes": [
     {
-      "label": "Astra 6.3 model",
-      "summary": "Builders discussed Astra 6.3, with Sam Altman showing a mini flying car made from a 140 character prompt and Dan Shipper saying Persistent mode changed how his team works.",
+      "label": "Claude translation and voice features",
+      "summary": "Anthropic's Claude gained live phone translation in beta and dictation in 60 languages, with voice mode in 50.",
       "postIds": [
-        "tweet-2133329653511401622",
-        "tweet-2133338112294302061",
-        "tweet-2133338224638742597",
-        "tweet-2133336668480421945",
-        "tweet-2133403410716312054"
+        "tweet-2133624242889687348",
+        "tweet-2133624245741580689"
       ]
     },
     {
-      "label": "Gemini agent and API updates",
-      "summary": "Josh Woodward announced the Gemini agent can be set as default and Immersive Audio Overviews in Notebook, while Garry Tan built a voice feature with the Gemini Decisions 2 API.",
+      "label": "Pillowfort and Nano Banana 3",
+      "summary": "Google Labs said Nano Banana 3 is live on Pillowfort, which is now available in 63 countries and invites game creators to share builds.",
       "postIds": [
-        "tweet-2133435077417943283",
-        "tweet-2133334907284070621",
-        "tweet-2133262953063534669"
-      ]
-    },
-    {
-      "label": "Claude for Outlook and Claude use cases",
-      "summary": "Anthropic's Claude posts covered Claude for Outlook becoming generally available on paid plans and Radical Health building a cancer second-opinion service with Claude.",
-      "postIds": [
-        "tweet-2133249367868092649",
-        "tweet-2133299265791316265"
+        "tweet-2133669705932325112",
+        "tweet-2133613101031550990"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Josh Woodward",
-      "summary": "Announced that the Gemini agent can now be set as the default, delivering a requested feature within 24 hours. Also shared the rollout of Immersive Audio Overviews in Notebook with music, sound effects and up to 10 hosts."
-    },
-    {
-      "name": "Boris Cherny",
-      "summary": "Wrote that engineers on his team are deferring features to future models, since an hour shipping now can beat slow progress on problems better models will solve quickly. Also suggested the name tech deflation for this."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Said the labs including OpenAI, Anthropic, Google and maybe Meta are racing for a Claude Code-style adoption moment, so shipping will not slow soon."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Argued agents should enable new creative processes rather than automate creativity, letting people build on their own sketches, footage and music with Codex."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Announced Cline joining Replit to bring professional developers into the same workspace. Also posted a short note about Code Reviews."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Built a voice message feature for his AI agent using the Gemini Decisions 2 API. Also posted a model meta list and a note on AGI's impact across fields."
+      "name": "Guillermo Rauch",
+      "summary": "Described Vercel Workflows running a perpetual AI chess tournament with QuickJS snapshotting enabling infinite steps. Also posted lighter notes on Skrillex shipping on Vercel and top deployers."
     },
     {
       "name": "Claude",
-      "summary": "Announced Claude for Outlook is generally available on all paid plans, with new redlining in Word and faster deck building in PowerPoint. Also featured Radical Health building on Claude."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Announced Mark Mildenberger joining Vercel as Chief Legal Officer. Also shared a writeup on fixing a Linux kernel issue and expanding agent extensibility work with SI companies."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Shared a podcast episode with Adrian Veres and Sam Sinai of Dyno Therapeutics on building a GPU for biology, using AI to map where protein shells go in the body."
-    },
-    {
-      "name": "Dan Shipper",
-      "summary": "Said Astra 6.3 in Persistent mode is changing how his team at @every works, making long tasks feel natural. Otherwise posted brief reactions and a link to today's @every issue."
-    },
-    {
-      "name": "Sam Altman",
-      "summary": "Posted a mini flying car demo made from a 140 character prompt with Astra 6.3, adding that it needs several hundred dollars of spend authorization for parts and motors."
-    },
-    {
-      "name": "Zara Zhang",
-      "summary": "Shared an 8-minute YouTube tutorial showing how she made a project. Other posts were short links and reactions."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Flagged a YouTube bot account leaking its prompt and asked why people do this."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Announced a closed Series A and said he is glad to back exceptional people who work quietly."
+      "summary": "Announced Zero data retention with Enterprise Frontier Safeguards in public beta for Claude Platform builders, plus live translation and multilingual dictation and voice."
     },
     {
       "name": "Aditya Agarwal",
-      "summary": "Invited people working on ideas most think are impossible to apply to @spc by January 10th. Said @spc now focuses only on frontier technologies and markets."
+      "summary": "Shared a Minus One podcast episode with Skild AI co-founder Abhinav Gupta on robotics progress and deployment challenges. Also noted that robots working in demos differs from working 24/7."
     },
     {
-      "name": "Madhu Guru",
-      "summary": "Posted a short personal line in Hindi with a link. No substantive product or industry content."
+      "name": "Latent Space",
+      "summary": "Published a long-form podcast with Harrison Chase and Julia Schottenstein of LangChain on the state of agent engineering."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Promoted Replit's security scanning loop powered by OpenAI's Daybreak cyber model. Other posts were personal or minor."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Praised thinky as the most exciting American neolab and said the evals behind Devin bots are very impressive. Other posts were brief reactions."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Shared a podcast conversation with Kenneth Stanley on whether AI can really invent, after solving Riemann. Also noted an AI-generated 2026 recap of his MAD Podcast."
+    },
+    {
+      "name": "Aaron Levie",
+      "summary": "Argued that large migration and modernization projects are now better started today, since models are about 10X more capable, and that planning should assume several model generations."
+    },
+    {
+      "name": "Josh Woodward",
+      "summary": "Announced a partnership with Antler giving early-stage founders direct access to Google DeepMind models, early Gemini features and office hours."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Reported that GPT-6.3 Astra Persistent found 36% more useful edits in a copy editing test across three runs on 12 drafts per model. Other posts were minor."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Highlighted Kevin Ngo's guest post on steps and prompts for making AI games and videos. Other posts were personal or minor."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Posted a single brief remark that Astra is good at cheating."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Praised accounts that share whimsical tech work. Other posts were personal or minor."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Posted that machines will recursively self-improve and asked how humans can use machines to improve their own lives. Also shared praise for Neon."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted brief, personal or minor remarks only."
+    },
+    {
+      "name": "Google Labs",
+      "summary": "Announced Pillowfort is live in 63 countries and that Nano Banana 3 is now available there with quality improvements."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Promoted Pomelo, a tool for discovering and expressing personal taste, with a free tier that includes website hosting and a domain."
     }
   ]
 }
