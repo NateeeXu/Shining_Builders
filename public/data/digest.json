@@ -1,95 +1,87 @@
 {
-  "generatedAt": "2026-12-19T03:22:12.645Z",
-  "sourceGeneratedAt": "2026-12-19T03:21:45.845Z",
+  "generatedAt": "2026-12-20T03:01:45.507Z",
+  "sourceGeneratedAt": "2026-12-20T03:01:20.430Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Claude product news dominated today, with zero data retention for platform customers, live voice translation, and dictation in 60 languages. Google Labs also pushed Nano Banana 3 and Pillowfort, now live in 63 countries.",
+  "brief": "Today's posts centered on new model and product launches, including Gemini Helium, ChatGPT live video and audio, and a GPT-6.3 Astra reference, alongside 2027 predictions about job displacement. The most notable item beyond that was Latent Space's podcast with Atlassian CEO Mike Cannon-Brookes, which argued against dark factories.",
   "themes": [
     {
-      "label": "Claude translation and voice features",
-      "summary": "Anthropic's Claude gained live phone translation in beta and dictation in 60 languages, with voice mode in 50.",
+      "label": "Gemini Helium and Gemini updates",
+      "summary": "Josh Woodward highlighted Gemini Helium's speed and accuracy on multi-step tasks, plus adjustable Gemini voice speaking speed.",
       "postIds": [
-        "tweet-2133624242889687348",
-        "tweet-2133624245741580689"
+        "tweet-2133966794465632637",
+        "tweet-2133975780048937262"
       ]
     },
     {
-      "label": "Pillowfort and Nano Banana 3",
-      "summary": "Google Labs said Nano Banana 3 is live on Pillowfort, which is now available in 63 countries and invites game creators to share builds.",
+      "label": "ChatGPT live video and GPT-6.3 Astra",
+      "summary": "Thibault Sottiaux announced live video and audio rolling out to ChatGPT paid plans and teased GPT-6.3 Astra with a reset.",
       "postIds": [
-        "tweet-2133669705932325112",
-        "tweet-2133613101031550990"
+        "tweet-2134009075126161575",
+        "tweet-2134162240869916889"
+      ]
+    },
+    {
+      "label": "AI and 2027 job displacement",
+      "summary": "Peter Yang argued that knowledge workers will face layoffs and loss of purpose in 2027, even as AI advances science.",
+      "postIds": [
+        "tweet-2134078960518762551",
+        "tweet-2134041191406813392"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Guillermo Rauch",
-      "summary": "Described Vercel Workflows running a perpetual AI chess tournament with QuickJS snapshotting enabling infinite steps. Also posted lighter notes on Skrillex shipping on Vercel and top deployers."
+      "name": "Swyx",
+      "summary": "Posted a long reflection on Atlassian, its AI story and $7.8B ARR, and internal dogfooding of AI-native engineering. Other posts were brief reactions."
     },
     {
       "name": "Claude",
-      "summary": "Announced Zero data retention with Enterprise Frontier Safeguards in public beta for Claude Platform builders, plus live translation and multilingual dictation and voice."
-    },
-    {
-      "name": "Aditya Agarwal",
-      "summary": "Shared a Minus One podcast episode with Skild AI co-founder Abhinav Gupta on robotics progress and deployment challenges. Also noted that robots working in demos differs from working 24/7."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Published a long-form podcast with Harrison Chase and Julia Schottenstein of LangChain on the state of agent engineering."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Promoted Replit's security scanning loop powered by OpenAI's Daybreak cyber model. Other posts were personal or minor."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Praised thinky as the most exciting American neolab and said the evals behind Devin bots are very impressive. Other posts were brief reactions."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Shared a podcast conversation with Kenneth Stanley on whether AI can really invent, after solving Riemann. Also noted an AI-generated 2026 recap of his MAD Podcast."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Argued that large migration and modernization projects are now better started today, since models are about 10X more capable, and that planning should assume several model generations."
+      "summary": "Shared Boris Acket's EINDER series edition, where he used Claude Code to build a 3D simulation of fabric movement."
     },
     {
       "name": "Josh Woodward",
-      "summary": "Announced a partnership with Antler giving early-stage founders direct access to Google DeepMind models, early Gemini features and office hours."
+      "summary": "Announced Gemini Helium for multi-step and multi-turn tasks, and added a 0.75x to 2x speaking speed setting for Gemini voice."
     },
     {
-      "name": "Dan Shipper",
-      "summary": "Reported that GPT-6.3 Astra Persistent found 36% more useful edits in a copy editing test across three runs on 12 drafts per model. Other posts were minor."
+      "name": "Amjad Masad",
+      "summary": "Promoted Replit's security reputation. Other posts were personal jokes."
     },
     {
-      "name": "Peter Yang",
-      "summary": "Highlighted Kevin Ngo's guest post on steps and prompts for making AI games and videos. Other posts were personal or minor."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Posted a single brief remark that Astra is good at cheating."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Praised accounts that share whimsical tech work. Other posts were personal or minor."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Posted that machines will recursively self-improve and asked how humans can use machines to improve their own lives. Also shared praise for Neon."
+      "name": "Latent Space",
+      "summary": "Published a podcast with Atlassian CEO Mike Cannon-Brookes titled Dark Factories Are Total Bullshit, covering teams, the Teamwork graph and AI agents."
     },
     {
       "name": "Thibault Sottiaux",
-      "summary": "Posted brief, personal or minor remarks only."
+      "summary": "Announced live video and audio for all paid ChatGPT plans with better voice quality, and teased GPT-6.3 Astra. Other posts were short."
     },
     {
-      "name": "Google Labs",
-      "summary": "Announced Pillowfort is live in 63 countries and that Nano Banana 3 is now available there with quality improvements."
+      "name": "Matt Turck",
+      "summary": "Posted short jokes about venture capital and a startup acquisition. Nothing substantive."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Announced a $5 Vercel plan and reported Vercel Security Review fixed 110,000+ vulnerabilities in its first six weeks, 27,000 critical or high."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Planned a holiday livestream with game design friends, including a TFT co-creator. Personal post."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Shared predictions for AI in 2027 and pointed to a write-up from the whole @every team. Other posts were minor."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Argued that job displacement from AI will be real in 2027, with white collar work and knowledge workers most exposed."
     },
     {
       "name": "Zara Zhang",
-      "summary": "Promoted Pomelo, a tool for discovering and expressing personal taste, with a free tier that includes website hosting and a domain."
+      "summary": "Encouraged everyone to make a 2026 wrapped. Personal post."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Shared reflections on @spc_india about working with world-class builders and frontier technologies, and opened applications for early 2027. Also shared a story about his 10-year-old attempting P=NP."
     }
   ]
 }
