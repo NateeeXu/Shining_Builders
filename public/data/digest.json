@@ -1,87 +1,96 @@
 {
-  "generatedAt": "2026-12-20T03:01:45.507Z",
-  "sourceGeneratedAt": "2026-12-20T03:01:20.430Z",
+  "generatedAt": "2026-12-21T03:24:56.324Z",
+  "sourceGeneratedAt": "2026-12-21T03:24:29.858Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on new model and product launches, including Gemini Helium, ChatGPT live video and audio, and a GPT-6.3 Astra reference, alongside 2027 predictions about job displacement. The most notable item beyond that was Latent Space's podcast with Atlassian CEO Mike Cannon-Brookes, which argued against dark factories.",
+  "brief": "Today's posts centered on agent adoption in enterprises, Vercel's holiday bundle and Node.js patch, and Thariq's streamer mode for Claude-style chat sidebars. The most notable item beyond these was Dan Shipper's post arguing that a powerful technology cannot be kept for one company's own use while calling it moral.",
   "themes": [
     {
-      "label": "Gemini Helium and Gemini updates",
-      "summary": "Josh Woodward highlighted Gemini Helium's speed and accuracy on multi-step tasks, plus adjustable Gemini voice speaking speed.",
+      "label": "Enterprise agent adoption",
+      "summary": "Builders argued that agentic workflows change productivity most in teams that design them from scratch, and that enterprises need technical talent to adopt agents.",
       "postIds": [
-        "tweet-2133966794465632637",
-        "tweet-2133975780048937262"
+        "tweet-2134492217263935788",
+        "tweet-2134193749857042681"
       ]
     },
     {
-      "label": "ChatGPT live video and GPT-6.3 Astra",
-      "summary": "Thibault Sottiaux announced live video and audio rolling out to ChatGPT paid plans and teased GPT-6.3 Astra with a reset.",
+      "label": "Vercel holiday bundle and patch",
+      "summary": "Guillermo Rauch promoted a Vercel Pro plus Token Pass bundle and announced a patch for Node.js 26.x Functions across 19 regions.",
       "postIds": [
-        "tweet-2134009075126161575",
-        "tweet-2134162240869916889"
+        "tweet-2134489649657852221",
+        "tweet-2134396859146019225",
+        "tweet-2134495279487549595"
       ]
     },
     {
-      "label": "AI and 2027 job displacement",
-      "summary": "Peter Yang argued that knowledge workers will face layoffs and loss of purpose in 2027, even as AI advances science.",
+      "label": "Streamer mode in chat app",
+      "summary": "Thariq announced streamer mode and asked for feedback on what the sidebar should hide, noting that the model rarely outputs sensitive information.",
       "postIds": [
-        "tweet-2134078960518762551",
-        "tweet-2134041191406813392"
+        "tweet-2134383291226787907",
+        "tweet-2134383293135200449"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Swyx",
-      "summary": "Posted a long reflection on Atlassian, its AI story and $7.8B ARR, and internal dogfooding of AI-native engineering. Other posts were brief reactions."
-    },
-    {
-      "name": "Claude",
-      "summary": "Shared Boris Acket's EINDER series edition, where he used Claude Code to build a 3D simulation of fabric movement."
-    },
-    {
-      "name": "Josh Woodward",
-      "summary": "Announced Gemini Helium for multi-step and multi-turn tasks, and added a 0.75x to 2x speaking speed setting for Gemini voice."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Promoted Replit's security reputation. Other posts were personal jokes."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Published a podcast with Atlassian CEO Mike Cannon-Brookes titled Dark Factories Are Total Bullshit, covering teams, the Teamwork graph and AI agents."
-    },
-    {
-      "name": "Thibault Sottiaux",
-      "summary": "Announced live video and audio for all paid ChatGPT plans with better voice quality, and teased GPT-6.3 Astra. Other posts were short."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Posted short jokes about venture capital and a startup acquisition. Nothing substantive."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Announced a $5 Vercel plan and reported Vercel Security Review fixed 110,000+ vulnerabilities in its first six weeks, 27,000 critical or high."
+      "name": "Aaron Levie",
+      "summary": "Posted two long X posts on enterprise AI: one on the productivity gap between AI-native teams and enterprises changing existing workflows, and one on the talent needed to enable agents."
     },
     {
       "name": "Thariq",
-      "summary": "Planned a holiday livestream with game design friends, including a TFT co-creator. Personal post."
+      "summary": "Announced streamer mode in his product and asked for feedback on what the sidebar should hide. Also posted a lighter remark about vibecoded game content on Instagram."
     },
     {
-      "name": "Dan Shipper",
-      "summary": "Shared predictions for AI in 2027 and pointed to a write-up from the whole @every team. Other posts were minor."
+      "name": "Garry Tan",
+      "summary": "Posted two short remarks: one about founders and scientists having Model 7, and one saying a singularity happening privately is a very bad thing."
+    },
+    {
+      "name": "Ryo Lu",
+      "summary": "Shared Ritan Lake (日月潭) as an open world multiplayer browser game built with gpt-6.3 astra, with cars, boats, and a phone with 9 apps."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Promoted a Vercel Pro plus Token Pass bundle and offered free month-long access in replies. Also announced a patch of Node.js 26.x Functions across 19 regions with no redeploy needed."
     },
     {
       "name": "Peter Yang",
-      "summary": "Argued that job displacement from AI will be real in 2027, with white collar work and knowledge workers most exposed."
+      "summary": "Posted casual remarks, including a joke about paying 2,000 yen for an image AI and a note on the age of invention. Nothing substantive."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Recapped a Communion India talk on fear of using AI in India and how people prepare for 2027. Also asked followers which apps they only use on their phone."
+    },
+    {
+      "name": "Sam Altman",
+      "summary": "Posted the rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q, and announced Skydive for Windows with some Plus access over the holidays."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted a short update saying he is back to 100% and asked what followers will do this weekend. Nothing substantive."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Said that AI appears poised to make pretraining significantly more efficient and cheaper, lowering barriers to entry, though it is gate-kept for now."
+    },
+    {
+      "name": "Unsupervised Learning",
+      "summary": "Published Ep 100 with Sail CEO Neil Movva on the state of compute, covering how NVIDIA allocates chips to smaller players and the rise of neo clouds."
+    },
+    {
+      "name": "Nan Yu",
+      "summary": "Posted one short line saying the team will reinvent remote work from first principles."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Argued that a company which built a powerful technology cannot justify keeping it for itself while calling it moral, and suggested verified developers get the same access."
     },
     {
       "name": "Zara Zhang",
-      "summary": "Encouraged everyone to make a 2026 wrapped. Personal post."
+      "summary": "Recommended a weekend or holiday project and observed that people enjoy creating software more than consuming it. Otherwise minor posts."
     },
     {
-      "name": "Aditya Agarwal",
-      "summary": "Shared reflections on @spc_india about working with world-class builders and frontier technologies, and opened applications for early 2027. Also shared a story about his 10-year-old attempting P=NP."
+      "name": "Swyx",
+      "summary": "Shared a personal update about his BOW show and recruiting singers and brass or woodwind players for 2027. Otherwise minor posts."
     }
   ]
 }
