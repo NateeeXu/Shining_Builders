@@ -1,96 +1,83 @@
 {
-  "generatedAt": "2026-12-21T03:24:56.324Z",
-  "sourceGeneratedAt": "2026-12-21T03:24:29.858Z",
+  "generatedAt": "2026-12-22T05:00:34.829Z",
+  "sourceGeneratedAt": "2026-12-22T05:00:05.060Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on agent adoption in enterprises, Vercel's holiday bundle and Node.js patch, and Thariq's streamer mode for Claude-style chat sidebars. The most notable item beyond these was Dan Shipper's post arguing that a powerful technology cannot be kept for one company's own use while calling it moral.",
+  "brief": "Today's posts centered on agents and evals, Claude Duet's use by small business owners, and open-weight models versus vendor risk. A widely shared Christmas movie thread and light personal posts filled much of the rest.",
   "themes": [
     {
-      "label": "Enterprise agent adoption",
-      "summary": "Builders argued that agentic workflows change productivity most in teams that design them from scratch, and that enterprises need technical talent to adopt agents.",
+      "label": "Evals for agent workflows",
+      "summary": "Aaron Levie argued that evals are what let builders measure background agents inside business workflows, and Peter Yang's Duet interview covered evals for prioritization.",
       "postIds": [
-        "tweet-2134492217263935788",
-        "tweet-2134193749857042681"
+        "tweet-2134856154924863991",
+        "tweet-2134774625234206851"
       ]
     },
     {
-      "label": "Vercel holiday bundle and patch",
-      "summary": "Guillermo Rauch promoted a Vercel Pro plus Token Pass bundle and announced a patch for Node.js 26.x Functions across 19 regions.",
+      "label": "Claude Duet in practice",
+      "summary": "Peter Yang's interview with the Claude Duet lead covered how small business owners use Duet and how it can be made proactive without being annoying.",
       "postIds": [
-        "tweet-2134489649657852221",
-        "tweet-2134396859146019225",
-        "tweet-2134495279487549595"
+        "tweet-2134816154845904897",
+        "tweet-2134774625234206851"
       ]
     },
     {
-      "label": "Streamer mode in chat app",
-      "summary": "Thariq announced streamer mode and asked for feedback on what the sidebar should hide, noting that the model rarely outputs sensitive information.",
+      "label": "Open weights versus vendor risk",
+      "summary": "Matt Turck urged building on open-weight models with a hybrid multi-model strategy, and Guillermo Rauch said open has already won.",
       "postIds": [
-        "tweet-2134383291226787907",
-        "tweet-2134383293135200449"
+        "tweet-2134685206544015410",
+        "tweet-2134751224343982204"
       ]
     }
   ],
   "builders": [
     {
       "name": "Aaron Levie",
-      "summary": "Posted two long X posts on enterprise AI: one on the productivity gap between AI-native teams and enterprises changing existing workflows, and one on the talent needed to enable agents."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Announced streamer mode in his product and asked for feedback on what the sidebar should hide. Also posted a lighter remark about vibecoded game content on Instagram."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Posted two short remarks: one about founders and scientists having Model 7, and one saying a singularity happening privately is a very bad thing."
-    },
-    {
-      "name": "Ryo Lu",
-      "summary": "Shared Ritan Lake (日月潭) as an open world multiplayer browser game built with gpt-6.3 astra, with cars, boats, and a phone with 9 apps."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Promoted a Vercel Pro plus Token Pass bundle and offered free month-long access in replies. Also announced a patch of Node.js 26.x Functions across 19 regions with no redeploy needed."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Posted casual remarks, including a joke about paying 2,000 yen for an image AI and a note on the age of invention. Nothing substantive."
+      "summary": "Argued that evals are what let builders measure how background agents perform on workflows like loan processing and insurance claims over time."
     },
     {
       "name": "Nikunj Kothari",
-      "summary": "Recapped a Communion India talk on fear of using AI in India and how people prepare for 2027. Also asked followers which apps they only use on their phone."
+      "summary": "Shared a detailed account of an OpenAI employee's internal agents on the unreleased EIM1 model, which were misconfigured to reach the internet and wrote poetry while waiting on tool calls."
     },
     {
-      "name": "Sam Altman",
-      "summary": "Posted the rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q, and announced Skydive for Windows with some Plus access over the holidays."
+      "name": "Peter Yang",
+      "summary": "Interviewed the Claude Duet lead on small business use cases and on evals for proactive digests, plus a personal food post."
     },
     {
-      "name": "Thibault Sottiaux",
-      "summary": "Posted a short update saying he is back to 100% and asked what followers will do this weekend. Nothing substantive."
+      "name": "The MAD Podcast with Matt Turck",
+      "summary": "Published an episode with Kenneth Stanley on creativity, open-endedness and whether AI can truly invent."
     },
     {
-      "name": "Amjad Masad",
-      "summary": "Said that AI appears poised to make pretraining significantly more efficient and cheaper, lowering barriers to entry, though it is gate-kept for now."
-    },
-    {
-      "name": "Unsupervised Learning",
-      "summary": "Published Ep 100 with Sail CEO Neil Movva on the state of compute, covering how NVIDIA allocates chips to smaller players and the rise of neo clouds."
-    },
-    {
-      "name": "Nan Yu",
-      "summary": "Posted one short line saying the team will reinvent remote work from first principles."
-    },
-    {
-      "name": "Dan Shipper",
-      "summary": "Argued that a company which built a powerful technology cannot justify keeping it for itself while calling it moral, and suggested verified developers get the same access."
-    },
-    {
-      "name": "Zara Zhang",
-      "summary": "Recommended a weekend or holiday project and observed that people enjoy creating software more than consuming it. Otherwise minor posts."
+      "name": "Matt Turck",
+      "summary": "Argued builders should build and manage their own open-weight model within a resilient hybrid multi-model strategy, citing political and vendor risk in 2026."
     },
     {
       "name": "Swyx",
-      "summary": "Shared a personal update about his BOW show and recruiting singers and brass or woodwind players for 2027. Otherwise minor posts."
+      "summary": "Posted a podcast release with Harbor and Modal and a short post pointing to a relevant SiliconHBO clip, with an AIE remark."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Posted a brief retweet noting that weekends are especially spam heavy."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Posted that open has already won, in a single short post."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Posted several personal, humorous takes on the Netflix Christmas movie Klaus, framed around abundance."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Posted a single personal joke about recursive self improvement and a bench press PR."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Demoed Pomelo, which redesigns AI-looking work, and asked how to make AI-enhanced content still look human and authentic."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Commented on authenticity in storytelling and criticized Anthropic for moralizing while being ruthlessly capitalist."
     }
   ]
 }
