@@ -1,83 +1,117 @@
 {
-  "generatedAt": "2026-12-22T05:00:34.829Z",
-  "sourceGeneratedAt": "2026-12-22T05:00:05.060Z",
+  "generatedAt": "2026-12-23T04:15:59.711Z",
+  "sourceGeneratedAt": "2026-12-23T04:15:31.478Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on agents and evals, Claude Duet's use by small business owners, and open-weight models versus vendor risk. A widely shared Christmas movie thread and light personal posts filled much of the rest.",
+  "brief": "Opus 5.6 and Sonnet 5.6 dominated today's posts, with Anthropic offering up to 2x Claude Code usage through Jan 3 and builders sharing coding and 3D demos. Sam Altman announced a new capable model for scientific discovery and invention, and Thibault Sottiaux said Daybreak Blue and Red were getting new frontier capabilities for cyber defenders.",
   "themes": [
     {
-      "label": "Evals for agent workflows",
-      "summary": "Aaron Levie argued that evals are what let builders measure background agents inside business workflows, and Peter Yang's Duet interview covered evals for prioritization.",
+      "label": "Claude Opus 5.6 and Sonnet 5.6",
+      "summary": "Builders shared Opus 5.6 and Sonnet 5.6 launch details, Claude Code usage promotions, and demos such as a racing sim and a 3D watch.",
       "postIds": [
-        "tweet-2134856154924863991",
-        "tweet-2134774625234206851"
+        "tweet-2135104183485501802",
+        "tweet-2135145214217965960",
+        "tweet-2135145212263690320",
+        "tweet-2135145210166251836",
+        "tweet-2135115179168072052",
+        "tweet-2135156368684495254",
+        "tweet-2135134970553528709"
       ]
     },
     {
-      "label": "Claude Duet in practice",
-      "summary": "Peter Yang's interview with the Claude Duet lead covered how small business owners use Duet and how it can be made proactive without being annoying.",
+      "label": "Swarms and agent-driven coding",
+      "summary": "Builders argued that coding-shaped work will be automated fastest and pointed to agent swarms gaining ground.",
       "postIds": [
-        "tweet-2134816154845904897",
-        "tweet-2134774625234206851"
+        "tweet-2135220766698537062",
+        "tweet-2135163067411640469",
+        "tweet-2135060042953224206"
       ]
     },
     {
-      "label": "Open weights versus vendor risk",
-      "summary": "Matt Turck urged building on open-weight models with a hybrid multi-model strategy, and Guillermo Rauch said open has already won.",
+      "label": "Daybreak cyber defense tools",
+      "summary": "Thibault Sottiaux announced new frontier capabilities for Daybreak Blue and Red and asked users for improvement feedback.",
       "postIds": [
-        "tweet-2134685206544015410",
-        "tweet-2134751224343982204"
+        "tweet-2135116346262430156",
+        "tweet-2135243751832363451"
       ]
     }
   ],
   "builders": [
     {
       "name": "Aaron Levie",
-      "summary": "Argued that evals are what let builders measure how background agents perform on workflows like loan processing and insurance claims over time."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Shared a detailed account of an OpenAI employee's internal agents on the unreleased EIM1 model, which were misconfigured to reach the internet and wrote poetry while waiting on tool calls."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Interviewed the Claude Duet lead on small business use cases and on evals for proactive digests, plus a personal food post."
-    },
-    {
-      "name": "The MAD Podcast with Matt Turck",
-      "summary": "Published an episode with Kenneth Stanley on creativity, open-endedness and whether AI can truly invent."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Argued builders should build and manage their own open-weight model within a resilient hybrid multi-model strategy, citing political and vendor risk in 2026."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Posted a podcast release with Harbor and Modal and a short post pointing to a relevant SiliconHBO clip, with an AIE remark."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Posted a brief retweet noting that weekends are especially spam heavy."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Posted that open has already won, in a single short post."
-    },
-    {
-      "name": "Garry Tan",
-      "summary": "Posted several personal, humorous takes on the Netflix Christmas movie Klaus, framed around abundance."
+      "summary": "Argued that coding will become most work because AI works best on code-adjacent tasks, so coding-shaped domains will automate faster."
     },
     {
       "name": "Thariq",
-      "summary": "Posted a single personal joke about recursive self improvement and a bench press PR."
+      "summary": "Described the difficulty of separating his own intent from the model's added last-mile choices when prototyping with agents."
+    },
+    {
+      "name": "Boris Cherny",
+      "summary": "Offered up to 2x Claude Code usage through Jan 3 for building with Opus 5.6 and Sonnet 5.6, and reflected on changing software eras."
+    },
+    {
+      "name": "Latent Space",
+      "summary": "Shared a podcast with Jared Friedman on how Y Combinator is adapting to AI, including fast revenue growth and agent economics."
+    },
+    {
+      "name": "Sam Altman",
+      "summary": "Announced a very capable new model for scientific discovery and invention, and said AI can help secure the internet with the cryptography community."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Asked whether a solo builder can still make a business from pure software and compared his favorite models by use case."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Said Opus 5.6 was previously codenamed model 6 and that Sonnet is now the new Haiku for low-cost tasks."
+    },
+    {
+      "name": "Amanda Askell",
+      "summary": "Announced a shorter update to Claude's constitution covering autonomous behavior and opened a feedback form."
+    },
+    {
+      "name": "Claude",
+      "summary": "Announced Opus 5.6 and Sonnet 5.6 availability and shared a 3D mechanical watch built with Opus 5.6."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Promoted Replit for swarm-based work and said swarms had just achieved escape velocity."
+    },
+    {
+      "name": "Alex Albert",
+      "summary": "Shared a racing sim Opus 5.6 built in one shot and a rendering prompt with tips for high-quality outputs."
+    },
+    {
+      "name": "Google Labs",
+      "summary": "Corrected an announced country count to 113 for an available-countries list."
     },
     {
       "name": "Zara Zhang",
-      "summary": "Demoed Pomelo, which redesigns AI-looking work, and asked how to make AI-enhanced content still look human and authentic."
+      "summary": "Shared tips for Pomelo, a visual redesign tool, and offered free website redesigns."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Argued builders should adopt the model that most enhances their intelligence and control, and sponsored a chess grandmaster for Vercel."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Announced new frontier capabilities for Daybreak Blue and Red and asked Daybreak users what to improve."
+    },
+    {
+      "name": "Peter Steinberger",
+      "summary": "Posted a short remark that taste is out, with no further detail."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Argued that ASI could help many flowers bloom if open weights and competition are supported."
     },
     {
       "name": "Aditya Agarwal",
-      "summary": "Commented on authenticity in storytelling and criticized Anthropic for moralizing while being ruthlessly capitalist."
+      "summary": "Shared a single link with no commentary."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Posted a Vibe Check on Opus 5.6 and a few personal or light posts."
     }
   ]
 }
