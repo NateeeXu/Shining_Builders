@@ -1,117 +1,101 @@
 {
-  "generatedAt": "2026-12-23T04:15:59.711Z",
-  "sourceGeneratedAt": "2026-12-23T04:15:31.478Z",
+  "generatedAt": "2026-12-24T04:22:46.654Z",
+  "sourceGeneratedAt": "2026-12-24T04:22:20.242Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Opus 5.6 and Sonnet 5.6 dominated today's posts, with Anthropic offering up to 2x Claude Code usage through Jan 3 and builders sharing coding and 3D demos. Sam Altman announced a new capable model for scientific discovery and invention, and Thibault Sottiaux said Daybreak Blue and Red were getting new frontier capabilities for cyber defenders.",
+  "brief": "Posts today center on AI agents inside companies and AI coding, including a METR study of agents at Anthropic. The most notable item beyond that is a No Priors interview with Jensen Huang on NVIDIA's recent difficulties.",
   "themes": [
     {
-      "label": "Claude Opus 5.6 and Sonnet 5.6",
-      "summary": "Builders shared Opus 5.6 and Sonnet 5.6 launch details, Claude Code usage promotions, and demos such as a racing sim and a 3D watch.",
+      "label": "Agents inside companies",
+      "summary": "Builders discussed Anthropic's internal agents with root VM access, METR's two-month study there, and how organizations may need to run large shadow fleets of agents.",
       "postIds": [
-        "tweet-2135104183485501802",
-        "tweet-2135145214217965960",
-        "tweet-2135145212263690320",
-        "tweet-2135145210166251836",
-        "tweet-2135115179168072052",
-        "tweet-2135156368684495254",
-        "tweet-2135134970553528709"
+        "tweet-2135570305913651466",
+        "tweet-2135623135399653613",
+        "tweet-2135460476347924791",
+        "tweet-2135519181600866401"
       ]
     },
     {
-      "label": "Swarms and agent-driven coding",
-      "summary": "Builders argued that coding-shaped work will be automated fastest and pointed to agent swarms gaining ground.",
+      "label": "Shifting bottlenecks in software",
+      "summary": "Aaron Levie and Garry Tan argued that coding is no longer the main bottleneck, with value now depending on choosing what to build and on delivery.",
       "postIds": [
-        "tweet-2135220766698537062",
-        "tweet-2135163067411640469",
-        "tweet-2135060042953224206"
+        "tweet-2135395649890009359",
+        "tweet-2135385866281607333"
       ]
     },
     {
-      "label": "Daybreak cyber defense tools",
-      "summary": "Thibault Sottiaux announced new frontier capabilities for Daybreak Blue and Red and asked users for improvement feedback.",
+      "label": "ChatGPT Astra 6.3",
+      "summary": "Builders praised the new ChatGPT Astra 6.3 model, with Nikunj Kothari using it for a multi-hour family history project.",
       "postIds": [
-        "tweet-2135116346262430156",
-        "tweet-2135243751832363451"
+        "tweet-2135597714704670741",
+        "tweet-2135398419107889281"
       ]
     }
   ],
   "builders": [
     {
+      "name": "Amjad Masad",
+      "summary": "Shared his view that Anthropic's METR-studied internal agents show lessons for every company, and noted Replit ran Apollo 11 guidance code. He also promoted an Agentic Security Summit DC on Jan 26."
+    },
+    {
+      "name": "No Priors",
+      "summary": "Published a long-form conversation with Jensen Huang on NVIDIA, trust, and the AI stack's role in national security."
+    },
+    {
       "name": "Aaron Levie",
-      "summary": "Argued that coding will become most work because AI works best on code-adjacent tasks, so coding-shaped domains will automate faster."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Described the difficulty of separating his own intent from the model's added last-mile choices when prototyping with agents."
-    },
-    {
-      "name": "Boris Cherny",
-      "summary": "Offered up to 2x Claude Code usage through Jan 3 for building with Opus 5.6 and Sonnet 5.6, and reflected on changing software eras."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Shared a podcast with Jared Friedman on how Y Combinator is adapting to AI, including fast revenue growth and agent economics."
-    },
-    {
-      "name": "Sam Altman",
-      "summary": "Announced a very capable new model for scientific discovery and invention, and said AI can help secure the internet with the cryptography community."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Asked whether a solo builder can still make a business from pure software and compared his favorite models by use case."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Said Opus 5.6 was previously codenamed model 6 and that Sonnet is now the new Haiku for low-cost tasks."
-    },
-    {
-      "name": "Amanda Askell",
-      "summary": "Announced a shorter update to Claude's constitution covering autonomous behavior and opened a feedback form."
+      "summary": "Argued that coding is becoming less of a bottleneck, shifting limits to deciding what to build and delivering it. He also said Anthropic's shadow company of agents previews how organizations will need to operate."
     },
     {
       "name": "Claude",
-      "summary": "Announced Opus 5.6 and Sonnet 5.6 availability and shared a 3D mechanical watch built with Opus 5.6."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Promoted Replit for swarm-based work and said swarms had just achieved escape velocity."
-    },
-    {
-      "name": "Alex Albert",
-      "summary": "Shared a racing sim Opus 5.6 built in one shot and a rendering prompt with tips for high-quality outputs."
-    },
-    {
-      "name": "Google Labs",
-      "summary": "Corrected an announced country count to 113 for an available-countries list."
-    },
-    {
-      "name": "Zara Zhang",
-      "summary": "Shared tips for Pomelo, a visual redesign tool, and offered free website redesigns."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Argued builders should adopt the model that most enhances their intelligence and control, and sponsored a chess grandmaster for Vercel."
-    },
-    {
-      "name": "Thibault Sottiaux",
-      "summary": "Announced new frontier capabilities for Daybreak Blue and Red and asked Daybreak users what to improve."
-    },
-    {
-      "name": "Peter Steinberger",
-      "summary": "Posted a short remark that taste is out, with no further detail."
+      "summary": "Announced Claude 3D Builds in beta for Pro, Max, and Ultra users. Also shared design examples, including a wall-mounted LED display case and a chess set based on The Odyssey."
     },
     {
       "name": "Garry Tan",
-      "summary": "Argued that ASI could help many flowers bloom if open weights and competition are supported."
+      "summary": "Noted that a new AI model found many bugs in code he wrote months ago. Otherwise his posts were personal or minor."
     },
     {
-      "name": "Aditya Agarwal",
-      "summary": "Shared a single link with no commentary."
+      "name": "Peter Steinberger",
+      "summary": "Argued that a personal fleet of 34 agents seems odd and that usage drops when agents message each other. He prefers a mono-dot plus agents-for-teams setup."
     },
     {
-      "name": "Dan Shipper",
-      "summary": "Posted a Vibe Check on Opus 5.6 and a few personal or light posts."
+      "name": "Nikunj Kothari",
+      "summary": "Used ChatGPT Astra 6.3 to translate family memoirs, build a short film, a 3D town model, and a family tree in a few hours. His other post was a light joke about AI agents."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Congratulated Pigment on its acquisition by SAP and argued it is a European company despite US customers and investors. He also shared his blog post and earlier MAD Podcast conversation with Pigment's Eleonore."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Urged people to spend holidays with family rather than running agent swarms. He also praised ChatGPT's suggested replies and recommended Huis Ten Bosch in Japan."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Described AI Gateway's batch inference as a limit order offering up to 50% off, moving closer to a global token exchange."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted a single short line about not having tried 6.3 Astra yet."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Said neuralese is much stronger than chain of thought and warned alignment researchers will not like what follows."
+    },
+    {
+      "name": "Google Labs",
+      "summary": "Announced Tabletop upgrades including recurring tasks, web images in tabs, and a cleaner mobile chat view, with a waitlist."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Posted three links with no accompanying text."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Offered free website de-slopping for 24 hours and shared a deck link and a YouTube video. Posts were minor."
+    },
+    {
+      "name": "Nan Yu",
+      "summary": "Posted a short tier list naming ChatGPT as S+ tier."
     }
   ]
 }
