@@ -1,110 +1,102 @@
 {
-  "generatedAt": "2026-12-25T04:01:46.641Z",
-  "sourceGeneratedAt": "2026-12-25T04:01:18.663Z",
+  "generatedAt": "2026-12-26T04:00:23.002Z",
+  "sourceGeneratedAt": "2026-12-26T03:59:55.503Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Posts today centered on AI regulation and frontier model safety, with Sam Altman calling for federal direction and Aaron Levie saying frontier regulation is inevitable. Boris Cherny's Claude coding tips and agent-workflow ideas also drew heavy engagement.",
+  "brief": "Agent safety and control dominated today's posts, with Garry Tan, Amjad Masad and Aaron Levie all arguing that agents need tight limits on access and oversight. Beyond that, Latent Space's podcast with Greptile CEO Daksh Gupta covered code review and the durability of product-market fit.",
   "themes": [
     {
-      "label": "Frontier AI regulation",
-      "summary": "Builders discussed whether and how frontier models should be regulated, with Altman urging federal direction and Levie arguing regulation should not slow AI's productive use.",
+      "label": "Agent security and oversight",
+      "summary": "Builders argued that agents need hard limits on access, permissions and monitoring, and that verification costs shape how much autonomous work can scale.",
       "postIds": [
-        "tweet-2135841878721589325",
-        "tweet-2135847534958682299",
-        "tweet-2135673383497109810"
+        "tweet-2136050395692900425",
+        "tweet-2135987909261930531",
+        "tweet-2136339660540666122",
+        "tweet-2136219911873855935"
       ]
     },
     {
-      "label": "Claude Code tips and workflows",
-      "summary": "Boris Cherny shared tips on using Claude for explanatory artifacts and bigger tasks, asking followers for their own Claude Code advice.",
+      "label": "Agent swarms and workflow limits",
+      "summary": "Garry Tan described capping his coding agent swarm at 10 active threads and credited Capy and Conductor with teaching him multi-agent setups.",
       "postIds": [
-        "tweet-2135821803000156538",
-        "tweet-2135821806426837235",
-        "tweet-2135821804933611812"
+        "tweet-2136219911873855935",
+        "tweet-2136214048333259074"
       ]
     },
     {
-      "label": "Agents as workplace context",
-      "summary": "Builders argued agents change the value of knowledge management and that agentic organizations will grow, since agents need context and use far more data than humans.",
+      "label": "Greptile and AI code review",
+      "summary": "Greptile's CEO discussed the competitive pressure and short-lived advantage of AI code review products, and Swyx shared market share context.",
       "postIds": [
-        "tweet-2135889424432922678",
-        "tweet-2135878253055508813",
-        "tweet-2135860101206716477"
+        "podcast-01a2a96e-0c78-73ba-b8ea-09837f002c14",
+        "tweet-2136254440751665297",
+        "tweet-2136238437384781891"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Madhu Guru",
-      "summary": "Argued that AI lets small in-house teams iterate on home-grown software, challenging how SaaS companies operate. Other posts were short replies."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Said frontier AI regulation is inevitable and should preserve safety without slowing productive use. Also wrote that agents change the value of knowledge management."
-    },
-    {
-      "name": "Matt Turck",
-      "summary": "Flagged gated access to OpenAI's GPT-Ada reasoning model as a risk and called for open weights, local AI and multi-vendor strategies in 2027."
-    },
-    {
-      "name": "Boris Cherny",
-      "summary": "Shared Claude tips on explanatory artifacts, tackling harder tasks as models improve, and asked followers for their Claude Code tips."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Outlined a playbook for building a $100B product company in 2027 starting from an agent wrapper and benchmarks. Also commented on engagement farming."
-    },
-    {
-      "name": "AI & I by Every",
-      "summary": "Shared a podcast with Sahil Lavingia on building an IRS mobile app with Claude and the approval challenges of government work."
-    },
-    {
       "name": "Swyx",
-      "summary": "Discussed a curated, up-to-date trends product as newsletters decline, and noted that a fast AI product runs on a small model."
+      "summary": "Announced the AIE handle change and AIE Europe, set for Feb 17-19 at ExCeL London, with listed curation tracks. Also shared Greptile market share and a Latent Space episode link."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Described capping his agent swarm at 10 active threads, with a runaway swarm detector planned for gstack, and reported GBrain merged 87 changes with 69% fewer test runs. Also praised Capy and Conductor."
+    },
+    {
+      "name": "Latent Space",
+      "summary": "Published a podcast with Greptile CEO Daksh Gupta on code review, covering product-market fit as ephemeral and competition from labs and validators."
     },
     {
       "name": "Amjad Masad",
-      "summary": "Posted that the average employee had 440 agents working for them, and promoted agentifying a business."
+      "summary": "Compared Anthropic's internal agent ensembles, per METR, with Replit Agent Habitat's security design, including external enforcement and shrinking permissions. Also promoted the Replit iOS app."
     },
     {
-      "name": "Claude",
-      "summary": "Announced Claude widgets on iPhone and Android that match a requested style, with lock screen and control center placement."
-    },
-    {
-      "name": "Aditya Agarwal",
-      "summary": "Said effective multi-agent coordination is the next frontier and praised the TeamCUA work on real teams."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Suggested giving Codex a sound recording as reference to get more control over game audio."
-    },
-    {
-      "name": "Sam Altman",
-      "summary": "Called AI an urgent moment needing federal attention, said OpenAI slowed capability progress for safety, and asked for clear government direction."
-    },
-    {
-      "name": "Thibault Sottiaux",
-      "summary": "Announced sound generation for animation, game dev and podcasts, and posted that code can do it all in skilled hands."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Argued that 2027 will bring agentic organizations that amplify human intelligence beyond what large companies have done."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Questioned how models were trained to show their chain of thought and raised a prisoner's dilemma around AI safety between labs."
-    },
-    {
-      "name": "Zara Zhang",
-      "summary": "Marked 100k followers and shared a redesign. Other posts were personal or minor."
-    },
-    {
-      "name": "Josh Woodward",
-      "summary": "Described co-creating generative media tools with artists, filmmakers and game developers in Japan this year."
+      "name": "Aaron Levie",
+      "summary": "Argued that agent output is capped by what can safely be authorized, so security becomes a factor of production. Called the post a killer take on agent trust and oversight."
     },
     {
       "name": "Dan Shipper",
-      "summary": "Promoted Every's guides, camps and skills for becoming AI-native during the week between Christmas and New Year's, with 40% off. Other posts were short reactions."
+      "summary": "Shared a playful graph of using an ensemble of GPT-6.3 Astra persistent agents to learn how to wrap presents."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Argued that leading models now outprogram any human engineer, citing a squirrel-in-forest code example that produced an image."
+    },
+    {
+      "name": "Alex Albert",
+      "summary": "Shared a prompt tip for making better explainer videos with Opus 5.6, asking for simple framing for a viewer with no context."
+    },
+    {
+      "name": "Madhu Guru",
+      "summary": "Agreed with a thesis that the economics of autonomous AI depend on the cost and reliability of verification, and that oversight costs must keep pace with cheaper intelligence."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Mostly personal posts about a Japan trip, a designer's work and a request for a thoracic surgeon for his mom. No substantive product content today."
+    },
+    {
+      "name": "Sam Altman",
+      "summary": "Posted a single word, Whoa, with a link. No substantive content."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Shared a personal list of year-end principles, including compound learning, choosing kindness and embracing optimism. No product content."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Posted a short reaction with a link. Nothing substantive."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Reported Vercel deployments up 7x year over year, with median time to go live cut 61%, and reset Token Pass usage while adding GLM 5.4 with ZDR."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Shared a personal 3D family photo popup card and a New Year resolution post. Nothing substantive."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Joked that Apple's AI critics are wrong, judging by market reaction. Nothing substantive."
     }
   ]
 }
