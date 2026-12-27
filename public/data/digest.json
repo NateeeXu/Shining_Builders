@@ -1,102 +1,69 @@
 {
-  "generatedAt": "2026-12-26T04:00:23.002Z",
-  "sourceGeneratedAt": "2026-12-26T03:59:55.503Z",
+  "generatedAt": "2026-12-27T03:43:19.418Z",
+  "sourceGeneratedAt": "2026-12-27T03:42:54.683Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Agent safety and control dominated today's posts, with Garry Tan, Amjad Masad and Aaron Levie all arguing that agents need tight limits on access and oversight. Beyond that, Latent Space's podcast with Greptile CEO Daksh Gupta covered code review and the durability of product-market fit.",
+  "brief": "Today's posts were mostly holiday messages and casual Christmas content from builders. The most notable substance came from Peter Yang's Claude Code tips and a No Priors podcast on what's next in AI for 2027.",
   "themes": [
     {
-      "label": "Agent security and oversight",
-      "summary": "Builders argued that agents need hard limits on access, permissions and monitoring, and that verification costs shape how much autonomous work can scale.",
+      "label": "Agent swarms and workflows",
+      "summary": "Builders discussed rating and steering agent swarms, and a New Year's shift toward iterating on fewer projects.",
       "postIds": [
-        "tweet-2136050395692900425",
-        "tweet-2135987909261930531",
-        "tweet-2136339660540666122",
-        "tweet-2136219911873855935"
+        "tweet-2136540370943246390",
+        "tweet-2136540637625475343",
+        "tweet-2136690975393407070"
       ]
     },
     {
-      "label": "Agent swarms and workflow limits",
-      "summary": "Garry Tan described capping his coding agent swarm at 10 active threads and credited Capy and Conductor with teaching him multi-agent setups.",
+      "label": "Pomelo redesigns",
+      "summary": "Zara Zhang shared several quick redesigns made in Pomelo for the holidays.",
       "postIds": [
-        "tweet-2136219911873855935",
-        "tweet-2136214048333259074"
-      ]
-    },
-    {
-      "label": "Greptile and AI code review",
-      "summary": "Greptile's CEO discussed the competitive pressure and short-lived advantage of AI code review products, and Swyx shared market share context.",
-      "postIds": [
-        "podcast-01a2a96e-0c78-73ba-b8ea-09837f002c14",
-        "tweet-2136254440751665297",
-        "tweet-2136238437384781891"
+        "tweet-2136572171413786818",
+        "tweet-2136570383969173978",
+        "tweet-2136569067909869642"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Swyx",
-      "summary": "Announced the AIE handle change and AIE Europe, set for Feb 17-19 at ExCeL London, with listed curation tracks. Also shared Greptile market share and a Latent Space episode link."
+      "name": "Peter Yang",
+      "summary": "Shared 35 tips from a free Claude Code video course, saying verifying work and defining done matter most. Also posted on iterating on a few projects and using an LLM to clean up iPhone photos."
     },
     {
       "name": "Garry Tan",
-      "summary": "Described capping his agent swarm at 10 active threads, with a runaway swarm detector planned for gstack, and reported GBrain merged 87 changes with 69% fewer test runs. Also praised Capy and Conductor."
+      "summary": "Posted a prompt that rates an agent swarm from 1 to 10 against startup speed, and said the swarm can fix itself with the right prompting. Other posts were brief."
     },
     {
-      "name": "Latent Space",
-      "summary": "Published a podcast with Greptile CEO Daksh Gupta on code review, covering product-market fit as ephemeral and competition from labs and validators."
+      "name": "Thibault Sottiaux",
+      "summary": "Posted that a change has mostly propagated and a second reset lands tomorrow by 4pm PST. Other posts were personal holiday remarks."
     },
     {
-      "name": "Amjad Masad",
-      "summary": "Compared Anthropic's internal agent ensembles, per METR, with Replit Agent Habitat's security design, including external enforcement and shrinking permissions. Also promoted the Replit iOS app."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Argued that agent output is capped by what can safely be authorized, so security becomes a factor of production. Called the post a killer take on agent trust and oversight."
-    },
-    {
-      "name": "Dan Shipper",
-      "summary": "Shared a playful graph of using an ensemble of GPT-6.3 Astra persistent agents to learn how to wrap presents."
-    },
-    {
-      "name": "Aditya Agarwal",
-      "summary": "Argued that leading models now outprogram any human engineer, citing a squirrel-in-forest code example that produced an image."
-    },
-    {
-      "name": "Alex Albert",
-      "summary": "Shared a prompt tip for making better explainer videos with Opus 5.6, asking for simple framing for a viewer with no context."
-    },
-    {
-      "name": "Madhu Guru",
-      "summary": "Agreed with a thesis that the economics of autonomous AI depend on the cost and reliability of verification, and that oversight costs must keep pace with cheaper intelligence."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Mostly personal posts about a Japan trip, a designer's work and a request for a thoracic surgeon for his mom. No substantive product content today."
-    },
-    {
-      "name": "Sam Altman",
-      "summary": "Posted a single word, Whoa, with a link. No substantive content."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Shared a personal list of year-end principles, including compound learning, choosing kindness and embracing optimism. No product content."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Posted a short reaction with a link. Nothing substantive."
+      "name": "Boris Cherny",
+      "summary": "Said it has never been easier to build the small tools you always wished existed. One short post."
     },
     {
       "name": "Guillermo Rauch",
-      "summary": "Reported Vercel deployments up 7x year over year, with median time to go live cut 61%, and reset Token Pass usage while adding GLM 5.4 with ZDR."
+      "summary": "Holiday post about a run in San Francisco and the number of self-driving cars seen on Christmas Day."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Only a personal greeting posted from Udaipur."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Posted a joke call to pause toast production and a short reply. Personal and minor."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Praised a scientist's attitude toward AI-driven progress in math. One short post."
     },
     {
       "name": "Zara Zhang",
-      "summary": "Shared a personal 3D family photo popup card and a New Year resolution post. Nothing substantive."
+      "summary": "Posted three quick redesigns made in Pomelo, with holiday greetings. Minor and personal."
     },
     {
-      "name": "Matt Turck",
-      "summary": "Joked that Apple's AI critics are wrong, judging by market reaction. Nothing substantive."
+      "name": "No Priors",
+      "summary": "Shared a podcast episode, What's Next in AI for 2027, covering RSI, biology, robotics and cybersecurity. Speakers argue AI's impact will split between a small group who accelerate and most users who are largely unaffected."
     }
   ]
 }
