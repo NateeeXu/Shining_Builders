@@ -1,69 +1,77 @@
 {
-  "generatedAt": "2026-12-27T03:43:19.418Z",
-  "sourceGeneratedAt": "2026-12-27T03:42:54.683Z",
+  "generatedAt": "2026-12-28T04:05:46.949Z",
+  "sourceGeneratedAt": "2026-12-28T04:05:22.244Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts were mostly holiday messages and casual Christmas content from builders. The most notable substance came from Peter Yang's Claude Code tips and a No Priors podcast on what's next in AI for 2027.",
+  "brief": "Today's posts were mostly casual builder chatter and holiday-season reactions. The most substantive thread was Thariq's prompt for surfacing taste and design decisions, alongside Thibault Sottiaux's updates on GPU capacity and resets.",
   "themes": [
     {
-      "label": "Agent swarms and workflows",
-      "summary": "Builders discussed rating and steering agent swarms, and a New Year's shift toward iterating on fewer projects.",
+      "label": "Thibault Sottiaux holiday GPU updates",
+      "summary": "Sottiaux said holiday demand is stretching the GPU fleet, and reported a reset fix and another launch set for tomorrow by 4pm PST.",
       "postIds": [
-        "tweet-2136540370943246390",
-        "tweet-2136540637625475343",
-        "tweet-2136690975393407070"
+        "tweet-2137032230476333092",
+        "tweet-2136995950824673692",
+        "tweet-2136950577896870018"
       ]
     },
     {
-      "label": "Pomelo redesigns",
-      "summary": "Zara Zhang shared several quick redesigns made in Pomelo for the holidays.",
+      "label": "Thariq's taste-tracking prompt",
+      "summary": "Thariq shared a prompt asking models to log unprompted taste and design decisions with alternatives, and said models now handle multiple tasks at once.",
       "postIds": [
-        "tweet-2136572171413786818",
-        "tweet-2136570383969173978",
-        "tweet-2136569067909869642"
+        "tweet-2136923689232855137",
+        "tweet-2136923893533376975",
+        "tweet-2136965333894443166"
       ]
     }
   ],
   "builders": [
     {
+      "name": "Nikunj Kothari",
+      "summary": "Posted a witty list of startup and VC jargon trades and a joke about selling to AI labs. Other posts were brief and personal."
+    },
+    {
       "name": "Peter Yang",
-      "summary": "Shared 35 tips from a free Claude Code video course, saying verifying work and defining done matter most. Also posted on iterating on a few projects and using an LLM to clean up iPhone photos."
+      "summary": "Praised Claude app's Claude Design canvas by @nateparrott, saying he iterates there before building. Other posts were a model-ranking joke and a personal TV comment."
     },
     {
-      "name": "Garry Tan",
-      "summary": "Posted a prompt that rates an agent swarm from 1 to 10 against startup speed, and said the swarm can fix itself with the right prompting. Other posts were brief."
-    },
-    {
-      "name": "Thibault Sottiaux",
-      "summary": "Posted that a change has mostly propagated and a second reset lands tomorrow by 4pm PST. Other posts were personal holiday remarks."
-    },
-    {
-      "name": "Boris Cherny",
-      "summary": "Said it has never been easier to build the small tools you always wished existed. One short post."
+      "name": "Latent Space",
+      "summary": "Published a podcast with Goodfire CTO Daniel Balsam on whether AI models know when they are cheating, covering alignment, safety and agent monitoring."
     },
     {
       "name": "Guillermo Rauch",
-      "summary": "Holiday post about a run in San Francisco and the number of self-driving cars seen on Christmas Day."
+      "summary": "Argued that shipping software stays hard because releases carry large security and correctness surfaces, even for small CLI tools. Another post was a short joke about brains."
     },
     {
-      "name": "Nikunj Kothari",
-      "summary": "Only a personal greeting posted from Udaipur."
+      "name": "Aaron Levie",
+      "summary": "Argued that differences in tech choices, processes and agent workflows now create 10-20x output gaps between similar teams with equal budgets and talent."
     },
     {
-      "name": "Dan Shipper",
-      "summary": "Posted a joke call to pause toast production and a short reply. Personal and minor."
+      "name": "Thariq",
+      "summary": "Shared a prompt that logs taste and design decisions with alternatives to avoid slop, and noted models now handle multiple tasks at once."
     },
     {
-      "name": "Aditya Agarwal",
-      "summary": "Praised a scientist's attitude toward AI-driven progress in math. One short post."
+      "name": "Nan Yu",
+      "summary": "Argued that AI agents should be disclosed in user communications, noting implications for reply bots and paid subscriptions."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted updates on holiday GPU load, a reset fix, and a further launch due tomorrow by 4pm PST."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Argued that a top post link is not deboosted on X and urged posting best work consistently. Another post confirmed the same point briefly."
+    },
+    {
+      "name": "Boris Cherny",
+      "summary": "Shared a fun prompt to try on large brownfield codebases."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Posted a single joke about paying 3,000 years of taxes with interest."
     },
     {
       "name": "Zara Zhang",
-      "summary": "Posted three quick redesigns made in Pomelo, with holiday greetings. Minor and personal."
-    },
-    {
-      "name": "No Priors",
-      "summary": "Shared a podcast episode, What's Next in AI for 2027, covering RSI, biology, robotics and cybersecurity. Speakers argue AI's impact will split between a small group who accelerate and most users who are largely unaffected."
+      "summary": "Launched a Japanese-language account for AI and Silicon Valley posts, and promoted Pomelo sign-up credits and free domain and hosting."
     }
   ]
 }
