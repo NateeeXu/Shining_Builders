@@ -1,77 +1,63 @@
 {
-  "generatedAt": "2026-12-28T04:05:46.949Z",
-  "sourceGeneratedAt": "2026-12-28T04:05:22.244Z",
+  "generatedAt": "2026-12-29T05:27:19.020Z",
+  "sourceGeneratedAt": "2026-12-29T05:26:55.974Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts were mostly casual builder chatter and holiday-season reactions. The most substantive thread was Thariq's prompt for surfacing taste and design decisions, alongside Thibault Sottiaux's updates on GPU capacity and resets.",
+  "brief": "Today's posts were mostly casual, with a few agent and product threads. The most notable item was Thibault Sottiaux's cryptic post about something pressed at 4pm PST, which drew 22,716 likes.",
   "themes": [
     {
-      "label": "Thibault Sottiaux holiday GPU updates",
-      "summary": "Sottiaux said holiday demand is stretching the GPU fleet, and reported a reset fix and another launch set for tomorrow by 4pm PST.",
+      "label": "Agent scaffolding and model progress",
+      "summary": "Aaron Levie argued that agent architecture changes every 3-6 months as model capabilities remove the need for many constraints.",
       "postIds": [
-        "tweet-2137032230476333092",
-        "tweet-2136995950824673692",
-        "tweet-2136950577896870018"
+        "tweet-2137398295471509893",
+        "tweet-2137315027711643712"
       ]
     },
     {
-      "label": "Thariq's taste-tracking prompt",
-      "summary": "Thariq shared a prompt asking models to log unprompted taste and design decisions with alternatives, and said models now handle multiple tasks at once.",
+      "label": "Claude Projects for work",
+      "summary": "Peter Yang said Claude Projects suits coding apps and games but is less useful for knowledge work where he wants to go deep on one thread.",
       "postIds": [
-        "tweet-2136923689232855137",
-        "tweet-2136923893533376975",
-        "tweet-2136965333894443166"
+        "tweet-2137393998381953215",
+        "tweet-2137398295471509893"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Nikunj Kothari",
-      "summary": "Posted a witty list of startup and VC jargon trades and a joke about selling to AI labs. Other posts were brief and personal."
+      "name": "Aaron Levie",
+      "summary": "Argued that agent scaffolding has a very short half-life, so agent teams now focus on expanding what agents can do safely. Also a post on agent architecture changing every 3-6 months."
     },
     {
       "name": "Peter Yang",
-      "summary": "Praised Claude app's Claude Design canvas by @nateparrott, saying he iterates there before building. Other posts were a model-ranking joke and a personal TV comment."
-    },
-    {
-      "name": "Latent Space",
-      "summary": "Published a podcast with Goodfire CTO Daniel Balsam on whether AI models know when they are cheating, covering alignment, safety and agent monitoring."
+      "summary": "Said Claude Projects works well for coding apps and games but less so for knowledge work. Also posted about AI and gamers on Reddit."
     },
     {
       "name": "Guillermo Rauch",
-      "summary": "Argued that shipping software stays hard because releases carry large security and correctness surfaces, even for small CLI tools. Another post was a short joke about brains."
-    },
-    {
-      "name": "Aaron Levie",
-      "summary": "Argued that differences in tech choices, processes and agent workflows now create 10-20x output gaps between similar teams with equal budgets and talent."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Shared a prompt that logs taste and design decisions with alternatives to avoid slop, and noted models now handle multiple tasks at once."
-    },
-    {
-      "name": "Nan Yu",
-      "summary": "Argued that AI agents should be disclosed in user communications, noting implications for reply bots and paid subscriptions."
-    },
-    {
-      "name": "Thibault Sottiaux",
-      "summary": "Posted updates on holiday GPU load, a reset fix, and a further launch due tomorrow by 4pm PST."
+      "summary": "Teased Vercel's 2027 product lineup, saying it will ship soon. Also posted a joke about Mountain Dew and P vs NP."
     },
     {
       "name": "Swyx",
-      "summary": "Argued that a top post link is not deboosted on X and urged posting best work consistently. Another post confirmed the same point briefly."
-    },
-    {
-      "name": "Boris Cherny",
-      "summary": "Shared a fun prompt to try on large brownfield codebases."
+      "summary": "Shared that Hacker News runs on a single box architecture unchanged in 10 years, now handling 70M visits per day. Also posted a hotel funding request."
     },
     {
       "name": "Amjad Masad",
-      "summary": "Posted a single joke about paying 3,000 years of taxes with interest."
+      "summary": "Posted a joke comment about a virtual H1-B body shop, his most-liked post of the day."
     },
     {
       "name": "Zara Zhang",
-      "summary": "Launched a Japanese-language account for AI and Silicon Valley posts, and promoted Pomelo sign-up credits and free domain and hosting."
+      "summary": "Shared a walkthrough of how she built her portfolio and a Japanese video about a dashboard she made in Muse. Mostly personal posts."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted a cryptic note that something was pressed at 4pm PST and the world would notice in 10-15 minutes. The post had 22,716 likes."
+    },
+    {
+      "name": "Dan Shipper",
+      "summary": "Posted a personal remark about how the new Harry Potter actors look to him. Personal and minor."
+    },
+    {
+      "name": "Unsupervised Learning",
+      "summary": "Released Episode 100 with Sail CEO Neil Movva on the state of compute, including NVIDIA's role in supporting a diverse ecosystem and smaller neo clouds."
     }
   ]
 }
