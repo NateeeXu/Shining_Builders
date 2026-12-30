@@ -1,63 +1,84 @@
 {
-  "generatedAt": "2026-12-29T05:27:19.020Z",
-  "sourceGeneratedAt": "2026-12-29T05:26:55.974Z",
+  "generatedAt": "2026-12-30T04:24:38.103Z",
+  "sourceGeneratedAt": "2026-12-30T04:24:13.137Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts were mostly casual, with a few agent and product threads. The most notable item was Thibault Sottiaux's cryptic post about something pressed at 4pm PST, which drew 22,716 likes.",
+  "brief": "Today's posts centered on Anthropic's recent changes and developer trust, with Thibault Sottiaux's announced reset by 4pm PST drawing the most engagement. Beyond that, Thariq and Nan Yu discussed Dot, and Aaron Levie argued that writing code is becoming the fastest part of building software.",
   "themes": [
     {
-      "label": "Agent scaffolding and model progress",
-      "summary": "Aaron Levie argued that agent architecture changes every 3-6 months as model capabilities remove the need for many constraints.",
+      "label": "Anthropic developer trust backlash",
+      "summary": "Builders criticized Anthropic's recent shipping decisions and said the company has lost developer trust, with Thibault Sottiaux announcing a reset by 4pm PST.",
       "postIds": [
-        "tweet-2137398295471509893",
-        "tweet-2137315027711643712"
+        "tweet-2137716606306504907",
+        "tweet-2137685978311720999",
+        "tweet-2137692204474978510"
       ]
     },
     {
-      "label": "Claude Projects for work",
-      "summary": "Peter Yang said Claude Projects suits coding apps and games but is less useful for knowledge work where he wants to go deep on one thread.",
+      "label": "Dot calls and AI companions",
+      "summary": "Thariq and Nan Yu described using Dot to talk through ideas, spin off work, and get direct answers.",
       "postIds": [
-        "tweet-2137393998381953215",
-        "tweet-2137398295471509893"
+        "tweet-2137611137617400167",
+        "tweet-2137764718588936513"
+      ]
+    },
+    {
+      "label": "Wrapped receipt website made with Pomelo",
+      "summary": "Zara Zhang shared a 2026 Wrapped receipt website built with Pomelo that went viral on Instagram.",
+      "postIds": [
+        "tweet-2137782433961726059",
+        "tweet-2137733242610708827"
       ]
     }
   ],
   "builders": [
     {
       "name": "Aaron Levie",
-      "summary": "Argued that agent scaffolding has a very short half-life, so agent teams now focus on expanding what agents can do safely. Also a post on agent architecture changing every 3-6 months."
+      "summary": "Argued that in under a year software creation has inverted, with writing code now the fastest part and planning and delivery struggling to keep up. He named knowing what to build as a key bottleneck."
     },
     {
       "name": "Peter Yang",
-      "summary": "Said Claude Projects works well for coding apps and games but less so for knowledge work. Also posted about AI and gamers on Reddit."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Teased Vercel's 2027 product lineup, saying it will ship soon. Also posted a joke about Mountain Dew and P vs NP."
-    },
-    {
-      "name": "Swyx",
-      "summary": "Shared that Hacker News runs on a single box architecture unchanged in 10 years, now handling 70M visits per day. Also posted a hotel funding request."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Posted a joke comment about a virtual H1-B body shop, his most-liked post of the day."
-    },
-    {
-      "name": "Zara Zhang",
-      "summary": "Shared a walkthrough of how she built her portfolio and a Japanese video about a dashboard she made in Muse. Mostly personal posts."
+      "summary": "Urged Anthropic leaders to listen to developers and protect trust, and shared the Kumamon bear as an example of letting others use your IP. Also posted personal travel notes from Japan."
     },
     {
       "name": "Thibault Sottiaux",
-      "summary": "Posted a cryptic note that something was pressed at 4pm PST and the world would notice in 10-15 minutes. The post had 22,716 likes."
+      "summary": "Announced that instead of shipping spyware, the team will ship a reset by 4pm PST. This was his most-liked post today."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Asked builders to show their best ship of 2026 and said auto routing now works well."
+    },
+    {
+      "name": "The MAD Podcast with Matt Turck",
+      "summary": "Published an episode with Kenneth Stanley on whether AI can truly invent, covering open-endedness and creativity beyond the training data."
+    },
+    {
+      "name": "Thariq",
+      "summary": "Praised Japanese vibe coders and noted an iOS-compatible browser runtime that removes the need for Xcode. Most engaged with a post on talking through ideas with Dot."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Criticized the new Big Tech for spying on users while charging for the product, comparing it unfavorably to the last generation."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Shared a 2026 Wrapped receipt website made with Pomelo that went viral on Instagram with 180k views."
+    },
+    {
+      "name": "Nan Yu",
+      "summary": "Described skydive as an anti-procrastination tool for computer-based admin tasks. Also shared a Dot reply that gave a hard truth."
+    },
+    {
+      "name": "Nikunj Kothari",
+      "summary": "Posted a personal photo from Ranakpur with no commentary."
+    },
+    {
+      "name": "Swyx",
+      "summary": "Commented on the Anthropic vibe shift, calling some of it overreaction while noting own goals. Other posts were brief and minor."
     },
     {
       "name": "Dan Shipper",
-      "summary": "Posted a personal remark about how the new Harry Potter actors look to him. Personal and minor."
-    },
-    {
-      "name": "Unsupervised Learning",
-      "summary": "Released Episode 100 with Sail CEO Neil Movva on the state of compute, including NVIDIA's role in supporting a diverse ecosystem and smaller neo clouds."
+      "summary": "Posted only short, personal reactions today with no substantive content."
     }
   ]
 }
