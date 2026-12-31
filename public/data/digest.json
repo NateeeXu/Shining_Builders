@@ -1,84 +1,75 @@
 {
-  "generatedAt": "2026-12-30T04:24:38.103Z",
-  "sourceGeneratedAt": "2026-12-30T04:24:13.137Z",
+  "generatedAt": "2026-12-31T04:35:04.936Z",
+  "sourceGeneratedAt": "2026-12-31T04:34:40.959Z",
   "model": "claude-haiku-5-5",
   "language": "English",
-  "brief": "Today's posts centered on Anthropic's recent changes and developer trust, with Thibault Sottiaux's announced reset by 4pm PST drawing the most engagement. Beyond that, Thariq and Nan Yu discussed Dot, and Aaron Levie argued that writing code is becoming the fastest part of building software.",
+  "brief": "Today's posts centered on real-time AI interaction, with Latent Space highlighting Google Gemini Live Duplex, Thinking Machines' interaction models and OpenAI's GPT Live 1.2 shipping within three days. Beyond that, Garry Tan argued AI will create more founders, and Guillermo Rauch predicted a Gentoo-like era of personalized, agent-built software.",
   "themes": [
     {
-      "label": "Anthropic developer trust backlash",
-      "summary": "Builders criticized Anthropic's recent shipping decisions and said the company has lost developer trust, with Thibault Sottiaux announcing a reset by 4pm PST.",
+      "label": "Real-time AI interaction launches",
+      "summary": "Builders pointed to Gemini Live, Thinking Machines' interaction models and OpenAI's SkyDive as a shift toward live, synchronous AI.",
       "postIds": [
-        "tweet-2137716606306504907",
-        "tweet-2137685978311720999",
-        "tweet-2137692204474978510"
+        "podcast-01a2c1c0-c9e7-7d68-8ce3-961d751cd86e",
+        "tweet-2138042198377803999"
       ]
     },
     {
-      "label": "Dot calls and AI companions",
-      "summary": "Thariq and Nan Yu described using Dot to talk through ideas, spin off work, and get direct answers.",
+      "label": "AI and the founder economy",
+      "summary": "Garry Tan argued AI will make more founders, while Guillermo Rauch argued expert engineers gain most from AI.",
       "postIds": [
-        "tweet-2137611137617400167",
-        "tweet-2137764718588936513"
-      ]
-    },
-    {
-      "label": "Wrapped receipt website made with Pomelo",
-      "summary": "Zara Zhang shared a 2026 Wrapped receipt website built with Pomelo that went viral on Instagram.",
-      "postIds": [
-        "tweet-2137782433961726059",
-        "tweet-2137733242610708827"
+        "tweet-2138039505995419876",
+        "tweet-2138007487752372594"
       ]
     }
   ],
   "builders": [
     {
-      "name": "Aaron Levie",
-      "summary": "Argued that in under a year software creation has inverted, with writing code now the fastest part and planning and delivery struggling to keep up. He named knowing what to build as a key bottleneck."
-    },
-    {
-      "name": "Peter Yang",
-      "summary": "Urged Anthropic leaders to listen to developers and protect trust, and shared the Kumamon bear as an example of letting others use your IP. Also posted personal travel notes from Japan."
-    },
-    {
-      "name": "Thibault Sottiaux",
-      "summary": "Announced that instead of shipping spyware, the team will ship a reset by 4pm PST. This was his most-liked post today."
-    },
-    {
-      "name": "Guillermo Rauch",
-      "summary": "Asked builders to show their best ship of 2026 and said auto routing now works well."
-    },
-    {
-      "name": "The MAD Podcast with Matt Turck",
-      "summary": "Published an episode with Kenneth Stanley on whether AI can truly invent, covering open-endedness and creativity beyond the training data."
-    },
-    {
-      "name": "Thariq",
-      "summary": "Praised Japanese vibe coders and noted an iOS-compatible browser runtime that removes the need for Xcode. Most engaged with a post on talking through ideas with Dot."
-    },
-    {
-      "name": "Amjad Masad",
-      "summary": "Criticized the new Big Tech for spying on users while charging for the product, comparing it unfavorably to the last generation."
-    },
-    {
-      "name": "Zara Zhang",
-      "summary": "Shared a 2026 Wrapped receipt website made with Pomelo that went viral on Instagram with 180k views."
-    },
-    {
-      "name": "Nan Yu",
-      "summary": "Described skydive as an anti-procrastination tool for computer-based admin tasks. Also shared a Dot reply that gave a hard truth."
-    },
-    {
-      "name": "Nikunj Kothari",
-      "summary": "Posted a personal photo from Ranakpur with no commentary."
+      "name": "Latent Space",
+      "summary": "Published a podcast with Kwindla Hultman Kramer of Deepgram on real-time AI and the future of computing as conversation, covering recent launches in multimodal interaction."
     },
     {
       "name": "Swyx",
-      "summary": "Commented on the Anthropic vibe shift, calling some of it overreaction while noting own goals. Other posts were brief and minor."
+      "summary": "Argued real-time intelligence is necessary for AGI and that input-blocking compaction in coding agents should end in 2027. Also praised recent live AI launches as a move in the right direction."
+    },
+    {
+      "name": "Guillermo Rauch",
+      "summary": "Compared the future of personal computing to Gentoo, with software personalized, built and verified by coding agents. Also argued AI results mostly come from expert engineers."
+    },
+    {
+      "name": "Garry Tan",
+      "summary": "Argued AI will make more founders by lowering the resources needed to start a company. Defended Alexandr Wang against a NYT headline taken out of context."
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "summary": "Posted short updates about a release rolling out by 6pm PST and asked followers what to improve first next year."
+    },
+    {
+      "name": "Amjad Masad",
+      "summary": "Posted provocative one-liners, including a comment on AI alignment and a joke about solving the Riemann Hypothesis, plus a note on 3D slop."
+    },
+    {
+      "name": "Zara Zhang",
+      "summary": "Shared a few minor links, including a printable Chinese-style 2027 calendar and a rabbit hole post."
+    },
+    {
+      "name": "Aditya Agarwal",
+      "summary": "Posted a single link with no commentary."
+    },
+    {
+      "name": "Matt Turck",
+      "summary": "Commented on France's outsized presence in online discussion relative to its share of world population."
+    },
+    {
+      "name": "Nan Yu",
+      "summary": "Posted light, personal jokes about Skydive clearing old autofill data and about Luka."
     },
     {
       "name": "Dan Shipper",
-      "summary": "Posted only short, personal reactions today with no substantive content."
+      "summary": "Argued that taste stops being taste once it becomes a defined thing. Other posts were personal or minor."
+    },
+    {
+      "name": "Peter Yang",
+      "summary": "Shared a personal anecdote about his daughters and etiquette in Japan."
     }
   ]
 }
